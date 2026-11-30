@@ -1,0 +1,50 @@
+[
+  {
+    "authors": [
+      "Shauryaraj Jilkar",
+      "Shoubhanik Nath",
+      "Ali Mesbah"
+    ],
+    "base_id": "2611.35567",
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": "Submitted to nature Machine Intelligence",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2611.35567v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.35567v1",
+    "primary_category": "cs.LG",
+    "published": "2026-11-26T05:23:22+00:00",
+    "short_id": "2611.35567v1",
+    "status": "new",
+    "summary": "Generative modeling offers a promising route to discovering crystalline materials beyond known databases, yet existing models often sample densely populated regions of composition-structure space, limiting novelty of the generated candidates. Here, we introduce GEM-x, a Gaussian mixture flow-matching framework that operates in a learned latent space and models the denoising velocity as a Gaussian mixture parametrized by a sparsely gated mixture-of-experts network, enabling multimodal, exploration-oriented sampling. We benchmark GEM-x against six leading generative models, including the All-atom Diffusion Transformer (ADiT), and assess the energetic plausibility of 1,000 generated candidates using r2SCAN density functional theory calculations. GEM-x generates stable or metastable, unique, and novel structures at a rate of 12.3%, compared with 9.6% for ADiT, representing a 28% relative improvement. This advantage is driven primarily by the generation of metastable, unique, and novel structures, for which GEM-x achieves a rate of 10.4% versus 7.1% for ADiT, a 46% relative improvement. Metastable phases are particularly attractive targets for materials discovery, as they can be experimentally realizable while offering functional properties superior to those of their thermodynamically stable counterparts. The findings suggest that exploration-driven generative modeling can expand the accessible materials landscape.",
+    "title": "GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning",
+    "updated": "2026-11-26T05:23:22+00:00",
+    "url": "https://arxiv.org/abs/2611.35567v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Zhe Shi"
+    ],
+    "base_id": "2611.35316",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2611.35316v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.35316v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-11-25T23:26:36+00:00",
+    "short_id": "2611.35316v1",
+    "status": "new",
+    "summary": "Deep elastic strain engineering (ESE) seeks the strain tensor that reaches a target electronic property at the least elastic energy. Machine-learning surrogates made this six-dimensional search tractable, but each campaign still needs an expert to pose the constrained problem and check the answer. We delegate that step to large-language-model (LLM) agents. A designer agent converts a one-sentence target into a constrained inverse problem and solves it through first-principles active learning on a valley-resolved, symmetry-equivariant surrogate. An independent verifier agent re-checks each candidate with valley-sampled hybrid-functional (HSE06) band edges and elastic stability. On pre-registered held-out tasks for Si and diamond, 8 of 10 agent runs and 8 of 9 runs of a scripted, LLM-free version of the same toolkit returned verified designs, whereas constrained Bayesian optimization, lacking a higher-fidelity check, never met the diamond 2 eV target at full HSE06. The verified states include a multiaxial diamond state that reaches 2 eV at about half the elastic energy of $\\langle 110 \\rangle$ uniaxial tension, and a phonon-stable direct-gap Si state that needs 35-40% less energy than the published triaxial route evaluated at the same level of theory. Because the LLM-free version matched the agent's success count, reliability in these runs came from the toolkit and the verification loop; the LLM's contribution was to turn a one-sentence goal into a correct constrained problem. Pairing a language model that formalizes the problem with deterministic search tools and an independent higher-fidelity verifier offers a template for verifiable autonomous inverse design beyond strain engineering.",
+    "title": "Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties",
+    "updated": "2026-11-25T23:26:36+00:00",
+    "url": "https://arxiv.org/abs/2611.35316v1",
+    "version": 1
+  }
+]
