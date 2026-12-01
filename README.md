@@ -131,39 +131,71 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (2)
+## New Papers (4)
 
-*Last checked: 2026-11-30 11:07:16 (SGT)*
+*Last checked: 2026-12-01 18:23:08 (SGT)*
 
-### 1. GEM-x: Exploration-driven Materials Discovery using Gaussian Mixtures and Ensemble Learning
+### 1. Attribute-Enriched Crystal Graph Learning for Optical-Spectrum Prediction and Photovoltaic Materials Discovery
 
-**Authors:** Shauryaraj Jilkar, Shoubhanik Nath, Ali Mesbah
+**Authors:** Quach Thi Thai Binh, Nguyen Tran Gia Bao, Vu Thi Hanh Thu, Mingda Li, Nguyen Tuan Hung
 
-**Published:** 2026-11-26
-
-**Category:** cs.LG
-
-**ID:** 2611.35567v1
-
-**Link:** [https://arxiv.org/abs/2611.35567v1](https://arxiv.org/abs/2611.35567v1)
-
-**Summary:** Generative modeling offers a promising route to discovering crystalline materials beyond known databases, yet existing models often sample densely populated regions of composition-structure space, limiting novelty of the generated candidates. Here, we introduce GEM-x, a Gaussian mixture flow-matching framework that operates in a learned latent space and models the denoising velocity as a Gaussian mixture parametrized by a sparsely gated mixture-of-experts network, enabling multimodal, exploration-oriented sampling. We benchmark GEM-x against six leading generative models, including the All-atom Diffusion Transformer (ADiT), and assess the energetic plausibility of 1,000 generated candidates using r2SCAN density functional theory calculations. GEM-x generates stable or metastable, unique, and novel structures at a rate of 12.3%, compared with 9.6% for ADiT, representing a 28% relative improvement. This advantage is driven primarily by the generation of metastable, unique, and novel structures, for which GEM-x achieves a rate of 10.4% versus 7.1% for ADiT, a 46% relative improvement. Metastable phases are particularly attractive targets for materials discovery, as they can be experimentally realizable while offering functional properties superior to those of their thermodynamically stable counterparts. The findings suggest that exploration-driven generative modeling can expand the accessible materials landscape.
-
----
-
-### 2. Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties
-
-**Authors:** Zhe Shi
-
-**Published:** 2026-11-25
+**Published:** 2026-11-29
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2611.35316v1
+**ID:** 2611.40041v1
 
-**Link:** [https://arxiv.org/abs/2611.35316v1](https://arxiv.org/abs/2611.35316v1)
+**Link:** [https://arxiv.org/abs/2611.40041v1](https://arxiv.org/abs/2611.40041v1)
 
-**Summary:** Deep elastic strain engineering (ESE) seeks the strain tensor that reaches a target electronic property at the least elastic energy. Machine-learning surrogates made this six-dimensional search tractable, but each campaign still needs an expert to pose the constrained problem and check the answer. We delegate that step to large-language-model (LLM) agents. A designer agent converts a one-sentence target into a constrained inverse problem and solves it through first-principles active learning on a valley-resolved, symmetry-equivariant surrogate. An independent verifier agent re-checks each candidate with valley-sampled hybrid-functional (HSE06) band edges and elastic stability. On pre-registered held-out tasks for Si and diamond, 8 of 10 agent runs and 8 of 9 runs of a scripted, LLM-free version of the same toolkit returned verified designs, whereas constrained Bayesian optimization, lacking a higher-fidelity check, never met the diamond 2 eV target at full HSE06. The verified states include a multiaxial diamond state that reaches 2 eV at about half the elastic energy of $\\langle 110 \\rangle$ uniaxial tension, and a phonon-stable direct-gap Si state that needs 35-40% less energy than the published triaxial route evaluated at the same level of theory. Because the LLM-free version matched the agent's success count, reliability in these runs came from the toolkit and the verification loop; the LLM's contribution was to turn a one-sentence goal into a correct constrained problem. Pairing a language model that formalizes the problem with deterministic search tools and an independent higher-fidelity verifier offers a template for verifiable autonomous inverse design beyond strain engineering.
+**Summary:** Accurate prediction of energy-dependent optical responses directly from crystal structures can accelerate the discovery of energy materials. This study develops attribute-enriched Graph Isomorphism Networks with Edge Features (AE-GINE) and a self-supervised variant (SAE-GINE) to predict dielectric spectra from periodic crystal structures. Explicit physicochemical node and edge descriptors distinguish chemically different neighboring atoms with similar geometric separations. Using 9,915 paired crystal-spectrum samples, AE-GINE reduces the test mean absolute error by approximately 10--12% relative to the basic GINE representation. Self-supervised initialization provides further improvements under selected optical-label conditions. A dedicated SAE-GINE directly predicts absorption-coefficient spectra for photovoltaic screening of 1,172 external Zintl-like and ternary $AB_2C_2$ structures ($C=\\mathrm{P}$ or $\\mathrm{N}$). The procedure identifies 50 Zintl-like and 16 $AB_2C_2$ candidates above a spectroscopic limited maximum efficiency threshold of 30%, corresponding to 65 unique structures after deduplication. First-principles optical calculations are used to assess the shortlisted candidates. The framework connects chemically informed crystal representations, optical-spectrum learning, and targeted photovoltaic materials screening.
+
+---
+
+### 2. Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks
+
+**Authors:** Michał Sanocki, Julija Zavadlav
+
+**Published:** 2026-11-28
+
+**Category:** cs.AI
+
+**ID:** 2611.38905v1
+
+**Link:** [https://arxiv.org/abs/2611.38905v1](https://arxiv.org/abs/2611.38905v1)
+
+**Summary:** Machine-learning models for metal-organic frameworks operate primarily at the atomic level, often overlooking their layered chemical and structural organization, spanning atoms and functional groups, organic linkers, inorganic nodes, and the three-dimensional porous framework. Here, we introduce hierMOF, a framework that captures this hierarchy by decomposing MOFs into their constituent building blocks and learning transferable representations at each structural level. These pretrained representations are integrated with atomic information through message passing and cross-level information exchange to predict MOF properties. Across band-gap, gas adsorption, and water stability, hierMOF achieves state-of-the-art predictive performance, consistently outperforming the corresponding atom-only baselines and reducing prediction errors by up to 55\\%. Furthermore, our explainable AI approach attributes model predictions to individual chemical building blocks, providing insights into their contributions to MOF properties. Our results establish chemically informed hierarchical learning as a promising approach for accurate, data-efficient, and interpretable property prediction for the design of porous materials and computational materials discovery.
+
+---
+
+### 3. Stacking-ratio-tuned interlayer coupling in $\\text{EuCu}_2\\text{ZnAs}_2$ and $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ intergrowths
+
+**Authors:** Zhiyu Zhou, Xiyu Chen, Xin-Yu Zhao, Yaran Duan, Shiran Tao, Guang-Han Cao, Shuai Dong, Zhi-Cheng Wang
+
+**Published:** 2026-11-28
+
+**Category:** cond-mat.mtrl-sci
+
+**ID:** 2611.38671v1
+
+**Link:** [https://arxiv.org/abs/2611.38671v1](https://arxiv.org/abs/2611.38671v1)
+
+**Summary:** Function-oriented materials design increasingly relies on modular construction. Using a bottom-up block-layer (BL) strategy, two layered intergrowth compounds, $\\text{EuCu}_2\\text{ZnAs}_2$ (1212 phase) and $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ (3446 phase), are designed and grown from Pb flux. Both structures stack alternating Zintl-type $[\\text{EuZn}_2\\text{As}_2]$ and metallic $[\\text{EuCu}_4\\text{As}_2]$ blocks along the $c$-axis and retain the rhombohedral symmetry ($R\\bar{3}m$) of the Cu-rich parent. Varying the BL stacking ratio from $1:1$ to $1:2$ tunes interlayer magnetic coupling and carrier density. $\\text{EuCu}_2\\text{ZnAs}_2$ orders antiferromagnetically at $T_{\\text{N}} = 22.5\\text{ K}$ and, on further cooling, undergoes an AFM-to-AFM spin reorientation, whereas $\\text{Eu}_3\\text{Cu}_4\\text{Zn}_4\\text{As}_6$ enters a canted AFM state at $T_{\\text{N}} = 20.5\\text{ K}$ that carries a weak ferromagnetic moment arising from inequivalent Eu sublattices. Both compounds show metallic transport dominated by the $[\\text{EuCu}_4\\text{As}_2]$ sublattices, with negative magnetoresistance above $T_{\\text{N}}$ that reverses to a large positive MR in the ordered state; the extra Zintl spacer in the 3446 phase dilutes the carrier concentration and lowers the conductivity. These results establish the block-layer stacking ratio as a direct, disorder-free control parameter for tuning magnetic order and carrier density, and point to a general route to functional magnetic intergrowths.
+
+---
+
+### 4. PolymerGPT: A Decoder-Based Generative Model for Inverse Polymer Design Conditioned on Properties and Scaffolds
+
+**Authors:** Charlie Pyle, Adarsh Gadari, C. Adrian Figg, Zhenquan Jia, Yaohang Li, Chunjiang Zhu
+
+**Published:** 2026-08-02
+
+**Category:** cs.AI
+
+**ID:** 2608.01431v2
+
+**Link:** [https://arxiv.org/abs/2608.01431v2](https://arxiv.org/abs/2608.01431v2)
+
+**Summary:** Polymer property prediction and inverse generative design targeting desired properties are important components of machine learning-assisted polymer design. Inverse design is particularly challenging when candidate materials must meet several property requirements. In this paper, we present PolymerGPT, a decoder-only generative pre-trained transformer (GPT) model that generates polymer repeat units conditioned on property targets and, optionally, a specified scaffold. The model incorporates property information into the generative process through learned conditioning prefixes and accepts up to 37 property inputs. We evaluate unconditional, property-conditioned, and scaffold-conditioned generation, as well as the effects of model size, training-set size, and generation size. PolymerGPT achieves superior performance for conditional and unconditional generations while usually maintaining high validity, uniqueness, and novelty. In a five-property design demonstration, we specify targets for glass-transition temperature, bulk and chain electronic band gaps, electron affinity, and crystallinity, while setting the remaining 32 property inputs to their training-set means. Top generated candidates show close agreement with the five targets according to surrogate predictions. The conditioning framework can be extended to investigate additional property combinations.
 
 ---
 
