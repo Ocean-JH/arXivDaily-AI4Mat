@@ -1,0 +1,52 @@
+[
+  {
+    "authors": [
+      "Michał Sanocki",
+      "Julija Zavadlav"
+    ],
+    "base_id": "2611.38905",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci",
+      "cs.CE"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2611.38905v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2611.38905v2",
+    "primary_category": "cs.AI",
+    "published": "2026-11-28T15:22:26+00:00",
+    "short_id": "2611.38905v2",
+    "status": "update",
+    "summary": "Machine-learning models for metal-organic frameworks operate primarily at the atomic level, often overlooking their layered chemical and structural organization, spanning atoms and functional groups, organic linkers, inorganic nodes, and the three-dimensional porous framework. Here, we introduce hierMOF, a framework that captures this hierarchy by decomposing MOFs into their constituent building blocks and learning transferable representations at each structural level. These pretrained representations are integrated with atomic information through message passing and cross-level information exchange to predict MOF properties. Across band-gap, gas adsorption, and water stability, hierMOF achieves state-of-the-art predictive performance, consistently outperforming the corresponding atom-only baselines and reducing prediction errors by up to 55 %. Furthermore, our explainable AI approach attributes model predictions to individual chemical building blocks, providing insights into their contributions to MOF properties. Our results establish chemically informed hierarchical learning as a promising approach for accurate, data-efficient, and interpretable property prediction for the design of porous materials and computational materials discovery.",
+    "title": "Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks",
+    "updated": "2026-12-01T10:07:17+00:00",
+    "url": "https://arxiv.org/abs/2611.38905v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Paul Z. Hanakata"
+    ],
+    "base_id": "2612.00034",
+    "categories": [
+      "cond-mat.soft",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "42 pages, 27 figures. Code: https://github.com/phanakata/kirismiles (release v0.2.0)",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.00034v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.00034v1",
+    "primary_category": "cond-mat.soft",
+    "published": "2026-11-24T18:50:45+00:00",
+    "short_id": "2612.00034v1",
+    "status": "new",
+    "summary": "Kirigami metamaterials, thin sheets architected with patterns of cuts, display a wide range of mechanical properties and have found many applications. Their designs, however, are typically shared as figures, design-specific parameters, or cut files, which makes them hard to compare, reuse, or collect into data sets. Motivated by the role of line notations such as SMILES in chemistry, we introduce KiriSMILES (kirigami simplified metamaterial-input line-entry system), a framework that encodes a kirigami cut pattern as a short string and computes its mechanical response from that string. In analogy with a crystal described by a Bravais lattice and a basis, a string describes a pattern as a motif of cuts repeated on a lattice, or as pieces combined by symmetry operations; every string maps to a well-defined finite pattern that can be checked for validity and assigned a canonical identity. We also introduce an open, end-to-end platform that writes and checks strings, generates figures and meshes, runs finite element simulations with FEniCSx through a job scheduler, exports designs to physics engines such as MuJoCo, and exposes these tools to AI agents through the Model Context Protocol (MCP). To demonstrate the framework, we encode 20 representative published designs, from single slits to hierarchical cuts, kirigami skins, multistable metamaterials, and kirigami shells, as strings, and show that their simulated responses are consistent with published experiments and simulations. KiriSMILES and its platform give researchers and engineers a common language for describing, storing, and simulating kirigami designs, and provide a foundation for surrogate modeling and inverse design.",
+    "title": "KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents",
+    "updated": "2026-11-24T18:50:45+00:00",
+    "url": "https://arxiv.org/abs/2612.00034v1",
+    "version": 1
+  }
+]
