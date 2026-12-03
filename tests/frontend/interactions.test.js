@@ -145,10 +145,11 @@ test('archive search loads its index lazily and links to the owning static page'
         .dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true }));
     await new Promise(resolve => setImmediate(resolve));
 
-    const link = dom.window.document.querySelector('.archive-search-item a');
+    const link = dom.window.document.querySelector('.archive-search-item .paper-link');
     assert.equal(fetchCount, 1);
     assert.equal(dom.window.document.getElementById('papers-content').hidden, true);
     assert.equal(dom.window.document.getElementById('archive-search-results').hidden, false);
+    assert.equal(link.textContent, 'Graph models for solid electrolytes');
     assert.equal(link.getAttribute('href'), 'archive/page-2.html#paper-2601.00001');
 });
 
