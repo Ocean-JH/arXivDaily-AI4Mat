@@ -133,37 +133,37 @@ arXiv's API access and attribution requirements.
 
 ## New Papers (2)
 
-*Last checked: 2026-12-03 01:14:23 (SGT)*
+*Last checked: 2026-12-03 13:56:02 (SGT)*
 
-### 1. Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks
+### 1. Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion
 
-**Authors:** Michał Sanocki, Julija Zavadlav
+**Authors:** Van Khoa Nguyen, Alexandros Kalousis
 
-**Published:** 2026-11-28
+**Published:** 2026-08-13
 
-**Category:** cs.AI
+**Category:** cs.LG
 
-**ID:** 2611.38905v2
+**ID:** 2608.13457v2
 
-**Link:** [https://arxiv.org/abs/2611.38905v2](https://arxiv.org/abs/2611.38905v2)
+**Link:** [https://arxiv.org/abs/2608.13457v2](https://arxiv.org/abs/2608.13457v2)
 
-**Summary:** Machine-learning models for metal-organic frameworks operate primarily at the atomic level, often overlooking their layered chemical and structural organization, spanning atoms and functional groups, organic linkers, inorganic nodes, and the three-dimensional porous framework. Here, we introduce hierMOF, a framework that captures this hierarchy by decomposing MOFs into their constituent building blocks and learning transferable representations at each structural level. These pretrained representations are integrated with atomic information through message passing and cross-level information exchange to predict MOF properties. Across band-gap, gas adsorption, and water stability, hierMOF achieves state-of-the-art predictive performance, consistently outperforming the corresponding atom-only baselines and reducing prediction errors by up to 55 %. Furthermore, our explainable AI approach attributes model predictions to individual chemical building blocks, providing insights into their contributions to MOF properties. Our results establish chemically informed hierarchical learning as a promising approach for accurate, data-efficient, and interpretable property prediction for the design of porous materials and computational materials discovery.
+**Summary:** Generating crystals has recently attracted significant interest due to their broad applications in materials science. However, existing generative models struggle to produce complete crystallographic specifications, limiting their ability to capture full crystal symmetries and structural dependencies. In particular, current state-of-the-art approaches generate crystals only up to site symmetries and rely on sampling space groups from empirical distributions during inference. Inspired by \\emph{spontaneous symmetry breaking} in physics, where crystals break symmetries of the underlying system, we propose a novel diffusion-based framework that generates full crystallographic specifications by reversing from the lowest-symmetry priors. Our method leverages a Markovian jump-diffusion process to model these symmetry-breaking dynamics, enabling it to traverse different space groups in a physically motivated manner. Our model, dubbed \\emph{Symmetry-breaking Crystal Diffusion} (SbCD), introduces a principled approach to explicitly incorporate inter-space-group transitions into the generative process. In de novo crystal generation experiments, SbCD substantially outperforms its symmetry-preserving counterpart and performs competitively on thermodynamic stability on MPTS-52, offering a promising perspective for generative modeling of crystalline materials. Our code and model weights are publicly available: https://github.com/v18nguye/SbCD.
 
 ---
 
-### 2. KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents
+### 2. LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material
 
-**Authors:** Paul Z. Hanakata
+**Authors:** Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov
 
-**Published:** 2026-11-24
+**Published:** 2026-12-02
 
-**Category:** cond-mat.soft
+**Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.00034v1
+**ID:** 2612.03485v1
 
-**Link:** [https://arxiv.org/abs/2612.00034v1](https://arxiv.org/abs/2612.00034v1)
+**Link:** [https://arxiv.org/abs/2612.03485v1](https://arxiv.org/abs/2612.03485v1)
 
-**Summary:** Kirigami metamaterials, thin sheets architected with patterns of cuts, display a wide range of mechanical properties and have found many applications. Their designs, however, are typically shared as figures, design-specific parameters, or cut files, which makes them hard to compare, reuse, or collect into data sets. Motivated by the role of line notations such as SMILES in chemistry, we introduce KiriSMILES (kirigami simplified metamaterial-input line-entry system), a framework that encodes a kirigami cut pattern as a short string and computes its mechanical response from that string. In analogy with a crystal described by a Bravais lattice and a basis, a string describes a pattern as a motif of cuts repeated on a lattice, or as pieces combined by symmetry operations; every string maps to a well-defined finite pattern that can be checked for validity and assigned a canonical identity. We also introduce an open, end-to-end platform that writes and checks strings, generates figures and meshes, runs finite element simulations with FEniCSx through a job scheduler, exports designs to physics engines such as MuJoCo, and exposes these tools to AI agents through the Model Context Protocol (MCP). To demonstrate the framework, we encode 20 representative published designs, from single slits to hierarchical cuts, kirigami skins, multistable metamaterials, and kirigami shells, as strings, and show that their simulated responses are consistent with published experiments and simulations. KiriSMILES and its platform give researchers and engineers a common language for describing, storing, and simulating kirigami designs, and provide a foundation for surrogate modeling and inverse design.
+**Summary:** We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $Δn$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$π$-conjugated DUV NLO materials.
 
 ---
 
