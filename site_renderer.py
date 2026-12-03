@@ -185,7 +185,7 @@ class SiteRenderer:
             ),
             page_type="latest",
             page_file="index.html",
-            title="AI4Mat Research Monitor — Latest Papers",
+            title="Latest arXiv Papers — AI for Materials Science",
             description=(
                 "The latest arXiv research connecting artificial intelligence, "
                 "materials discovery, inverse design, and crystal structure prediction."
@@ -276,7 +276,7 @@ class SiteRenderer:
                 content="\n".join(content),
                 page_type="archive",
                 page_file=filename,
-                title=f"AI4Mat Research Monitor — Archive page {page}",
+                title=f"Paper Archive, Page {page} — AI for Materials Science",
                 description=(
                     f"Browse page {page} of the AI4Mat arXiv research archive, "
                     "covering machine learning and materials science."

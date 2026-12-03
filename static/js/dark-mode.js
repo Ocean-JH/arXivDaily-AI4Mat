@@ -49,7 +49,7 @@
         }
 
         if (themeColor) {
-            themeColor.setAttribute('content', isDark ? '#111416' : '#f4f1ea');
+            themeColor.setAttribute('content', isDark ? '#111917' : '#f5f7f4');
         }
     }
 

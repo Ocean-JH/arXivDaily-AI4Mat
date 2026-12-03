@@ -21,6 +21,6 @@
 
     var themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) {
-        themeColor.setAttribute('content', theme === 'dark' ? '#111416' : '#f4f1ea');
+        themeColor.setAttribute('content', theme === 'dark' ? '#111917' : '#f5f7f4');
     }
 }());

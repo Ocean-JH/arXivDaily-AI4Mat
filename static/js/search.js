@@ -164,6 +164,7 @@
             var metaParts = [];
 
             item.className = 'archive-search-item';
+            link.className = 'paper-link';
             link.href = archivePageHref(paper);
             link.textContent = paper.title || paper.id || 'Untitled paper';
 

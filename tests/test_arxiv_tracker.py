@@ -160,6 +160,8 @@ def test_first_seen_v2_is_new_and_uses_safe_https_url(tmp_path: Path) -> None:
     assert records[0]["status"] == "new"
     assert records[0]["url"] == "https://arxiv.org/abs/2607.00001v2"
     rendered = tracker.renderer.render_paper(records[0], 1)
+    assert rendered.count("<a ") == 1
+    assert 'class="paper-link" href="https://arxiv.org/abs/2607.00001v2"' in rendered
     assert ">New<" in rendered
     assert ">Updated<" not in rendered
     assert "javascript:" not in rendered

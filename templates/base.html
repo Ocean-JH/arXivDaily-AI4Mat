@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{description}">
-    <meta name="theme-color" content="#f7f4ee">
+    <meta name="theme-color" content="#f5f7f4">
 
     <title>{title}</title>
     <link rel="canonical" href="{canonical_url}">
@@ -51,12 +51,8 @@
                target="_blank"
                rel="noopener noreferrer"
                class="brand-link">
-                <img src="{site_root}static/favicon_io/logo.png"
-                     width="38"
-                     height="38"
-                     alt=""
-                     class="blog-logo">
-                <span>AI4Mat Research Monitor</span>
+                <strong>AI4Mat</strong>
+                <span>Research Monitor</span>
             </a>
 
             <div class="topbar-actions">
@@ -73,33 +69,14 @@
         </div>
 
         <div class="hero">
-            <div class="hero-copy">
-                <p class="eyebrow">Daily arXiv signal</p>
-                <h1>AI for Materials <span>research monitor</span></h1>
-                <p class="hero-lede">A focused stream of machine learning, generative design, crystal structure,
-                    and materials discovery research.</p>
-            </div>
-
-            <dl class="hero-notes" aria-label="Site summary">
-                <div>
-                    <dt>Source</dt>
-                    <dd>arXiv</dd>
-                </div>
-                <div>
-                    <dt>Refresh</dt>
-                    <dd>Daily</dd>
-                </div>
-                <div>
-                    <dt>Focus</dt>
-                    <dd>AI + materials</dd>
-                </div>
-            </dl>
+            <p class="eyebrow">Daily arXiv papers</p>
+            <h1>AI for <em>Materials Science</em></h1>
+            <p class="hero-lede">Machine learning, generative design, and crystal structure
+                prediction for materials discovery.</p>
         </div>
     </header>
 
     <main id="main-content" class="content-shell" tabindex="-1">
-        <div class="status-notice" role="status" aria-live="polite">{status_notice}</div>
-
         <section class="research-tools" aria-labelledby="search-label">
             <form id="paper-search" class="search-form" role="search" method="get">
                 <div class="search-heading">
@@ -110,7 +87,7 @@
                     <input type="search"
                            id="search-input"
                            name="q"
-                           placeholder="Try “graph neural network”"
+                           placeholder="Try “diffusion”"
                            autocomplete="off"
                            aria-describedby="search-help search-results-info">
                     <button id="search-button" type="submit">Search</button>
@@ -123,6 +100,8 @@
                aria-atomic="true"
                hidden></p>
         </section>
+
+        <div class="status-notice" role="status" aria-live="polite">{status_notice}</div>
 
         <section id="archive-search-results"
                  class="archive-search-results"
