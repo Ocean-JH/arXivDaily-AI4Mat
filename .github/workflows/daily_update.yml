@@ -7,6 +7,8 @@ on:
   schedule:
     # 06:00 Singapore time (22:00 UTC on the previous day).
     - cron: "0 22 * * *"
+    # 12:17 Singapore time. Retry only if the saved refresh status is stale.
+    - cron: "17 4 * * *"
   workflow_dispatch:
 
 permissions: {}
@@ -19,8 +21,37 @@ env:
   PYTHON_VERSION: "3.13"
 
 jobs:
+  plan:
+    name: Check whether a refresh is needed
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      commit: ${{ steps.snapshot.outputs.commit }}
+      recovery_status: ${{ steps.recovery.outputs.status }}
+    steps:
+      - name: Select the snapshot to refresh
+        id: snapshot
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          # A scheduled run may have queued behind an earlier refresh.
+          ref: ${{ github.event_name == 'schedule' && github.ref || github.sha }}
+          persist-credentials: false
+          sparse-checkout: site-status.json
+          sparse-checkout-cone-mode: false
+
+      - name: Read status for the midday recovery
+        id: recovery
+        if: github.event.schedule == '17 4 * * *'
+        run: |
+          status=$(jq -er '.status | select(. == "ok" or . == "stale")' site-status.json)
+          echo "Recorded refresh status is $status."
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+
   update:
     name: Generate and package
+    needs: plan
+    if: needs.plan.outputs.recovery_status != 'ok'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -32,6 +63,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ needs.plan.outputs.commit }}
 
       - name: Verify GitHub Actions Pages publishing
         if: github.ref == 'refs/heads/main'

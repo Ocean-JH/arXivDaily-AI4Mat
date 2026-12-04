@@ -100,7 +100,10 @@ Pull requests and pushes to `main` run these checks without write permissions.
 ## Updates and deployment
 
 The daily workflow runs at 06:00 Singapore time, on pushes to `main`, and when
-manually dispatched. It tests the project before generation, commits generated
+manually dispatched. A second schedule at 12:17 Singapore time retries the
+refresh if the saved status is still `stale`. A healthy status skips that
+recovery run before it queries arXiv or deploys. The workflow tests the
+project before generation, commits generated
 changes with the GitHub Actions bot, packages only public files, and deploys
 them through the protected `github-pages` environment. A final smoke check
 compares the deployed `site-status.json` timestamp with the artifact from the
