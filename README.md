@@ -134,9 +134,11 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (2)
+## Latest Papers (2)
 
-*Last checked: 2026-12-03 13:56:02 (SGT)*
+_No new papers were found in the latest check; showing the most recent additions._
+
+*Last checked: 2026-12-04 11:24:05 (SGT)*
 
 ### 1. Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion
 
