@@ -134,41 +134,23 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (2)
+## New Papers (1)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2026-12-04 18:55:19 (SGT)*
 
-*Last checked: 2026-12-04 11:24:05 (SGT)*
+### 1. Fourier Neural Operators for Composition-Driven Crystal Structure Discovery
 
-### 1. Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion
+**Authors:** Zhijie Yu, Jingyu Li, Yang Huang, Jingrun Chen
 
-**Authors:** Van Khoa Nguyen, Alexandros Kalousis
-
-**Published:** 2026-08-13
-
-**Category:** cs.LG
-
-**ID:** 2608.13457v2
-
-**Link:** [https://arxiv.org/abs/2608.13457v2](https://arxiv.org/abs/2608.13457v2)
-
-**Summary:** Generating crystals has recently attracted significant interest due to their broad applications in materials science. However, existing generative models struggle to produce complete crystallographic specifications, limiting their ability to capture full crystal symmetries and structural dependencies. In particular, current state-of-the-art approaches generate crystals only up to site symmetries and rely on sampling space groups from empirical distributions during inference. Inspired by \\emph{spontaneous symmetry breaking} in physics, where crystals break symmetries of the underlying system, we propose a novel diffusion-based framework that generates full crystallographic specifications by reversing from the lowest-symmetry priors. Our method leverages a Markovian jump-diffusion process to model these symmetry-breaking dynamics, enabling it to traverse different space groups in a physically motivated manner. Our model, dubbed \\emph{Symmetry-breaking Crystal Diffusion} (SbCD), introduces a principled approach to explicitly incorporate inter-space-group transitions into the generative process. In de novo crystal generation experiments, SbCD substantially outperforms its symmetry-preserving counterpart and performs competitively on thermodynamic stability on MPTS-52, offering a promising perspective for generative modeling of crystalline materials. Our code and model weights are publicly available: https://github.com/v18nguye/SbCD.
-
----
-
-### 2. LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material
-
-**Authors:** Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov
-
-**Published:** 2026-12-02
+**Published:** 2026-09-01
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.03485v1
+**ID:** 2609.00900v2
 
-**Link:** [https://arxiv.org/abs/2612.03485v1](https://arxiv.org/abs/2612.03485v1)
+**Link:** [https://arxiv.org/abs/2609.00900v2](https://arxiv.org/abs/2609.00900v2)
 
-**Summary:** We combine evolutionary crystal structure prediction with first-principles calculations to determine the ground-state structure of the equiatomic Li-P-N-O-F composition and identify LiPNOF, a mixed-anion compound that is predicted to be dynamically and thermodynamically stable and to exhibit promising NLO properties. LiPNOF crystallizes in the noncentrosymmetric monoclinic space group Cc (No. 9) and forms a three-dimensional framework of PN$_2$OF and LiO$_2$FN tetrahedra that share anions and alternate throughout the structure. HSE06 calculations yield an indirect band gap of 7.0 eV and a nearly equal direct gap, corresponding to a band-gap-derived cutoff wavelength of approximately 177 nm. The largest second-harmonic generation coefficient, $|d_{33}|$ = 1.61-1.66 pm V$^{-1}$, is about three times the value obtained for KDP within the same computational scheme, and the maximum birefringence reaches $Δn$ = 0.105 at 1064 nm. The calculated refractive-index dispersion further indicates that phase matching is possible at a fundamental wavelength of 378.9 nm, corresponding to second-harmonic generation at 189.5 nm in the DUV region. Relative to a broad NLO dataset, LiPNOF lies on the three-dimensional Pareto front of cutoff edge, birefringence, and SHG coefficient --- three mutually competing figures of merit, so that no compound in the dataset is simultaneously better in all of them, and data-driven models predict it to be synthesizable. These results indicate that phosphorus-centered P-N-O-F units may serve as building blocks for Be-free non-$π$-conjugated DUV NLO materials.
+**Summary:** Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in periodic crystal fields beyond conventional local convolutions. Building on this solver, we construct a coupled generation-solving framework in which a conditional variational autoencoder generates diverse candidate lattice parameters in a low-dimensional basis-coefficient space, followed by density-field prediction and atomic reconstruction through peak detection, position optimization, and weight optimization. The reconstructed structures are further screened using voxel-level filtering and machine-learning interatomic-potential relaxation. The framework generates structures not present in the Materials Project across 104 chemical formulas from the test set. Beyond the test set, the framework was applied to 3,000 chemical formulas absent from the training, validation, and test splits and from three reference databases; it produced 29,910 valid structures, of which 24,582 converged under DPA3 relaxation and 18,363 exhibit formation energies below $-0.2$ eV atom$^{-1}$. By extending Fourier neural operators to periodic crystal fields and coupling them with composition-conditioned lattice generation, our approach provides a scalable route to crystal structure discovery from prescribed chemical compositions.
 
 ---
 

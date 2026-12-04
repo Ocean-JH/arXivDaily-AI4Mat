@@ -1,0 +1,29 @@
+[
+  {
+    "authors": [
+      "Zhijie Yu",
+      "Jingyu Li",
+      "Yang Huang",
+      "Jingrun Chen"
+    ],
+    "base_id": "2609.00900",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "comment": "22 pages, 16 figures",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2609.00900v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2609.00900v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-09-01T08:24:32+00:00",
+    "short_id": "2609.00900v2",
+    "status": "update",
+    "summary": "Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in periodic crystal fields beyond conventional local convolutions. Building on this solver, we construct a coupled generation-solving framework in which a conditional variational autoencoder generates diverse candidate lattice parameters in a low-dimensional basis-coefficient space, followed by density-field prediction and atomic reconstruction through peak detection, position optimization, and weight optimization. The reconstructed structures are further screened using voxel-level filtering and machine-learning interatomic-potential relaxation. The framework generates structures not present in the Materials Project across 104 chemical formulas from the test set. Beyond the test set, the framework was applied to 3,000 chemical formulas absent from the training, validation, and test splits and from three reference databases; it produced 29,910 valid structures, of which 24,582 converged under DPA3 relaxation and 18,363 exhibit formation energies below $-0.2$ eV atom$^{-1}$. By extending Fourier neural operators to periodic crystal fields and coupling them with composition-conditioned lattice generation, our approach provides a scalable route to crystal structure discovery from prescribed chemical compositions.",
+    "title": "Fourier Neural Operators for Composition-Driven Crystal Structure Discovery",
+    "updated": "2026-12-03T12:57:47+00:00",
+    "url": "https://arxiv.org/abs/2609.00900v2",
+    "version": 2
+  }
+]
