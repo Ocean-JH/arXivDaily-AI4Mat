@@ -138,7 +138,7 @@ arXiv's API access and attribution requirements.
 
 _No new papers were found in the latest check; showing the most recent additions._
 
-*Last checked: 2026-12-05 11:19:59 (SGT)*
+*Last checked: 2026-12-06 10:57:52 (SGT)*
 
 ### 1. Fourier Neural Operators for Composition-Driven Crystal Structure Discovery
 
