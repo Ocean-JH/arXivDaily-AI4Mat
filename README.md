@@ -134,25 +134,39 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (1)
+## New Papers (2)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2026-12-07 10:59:43 (SGT)*
 
-*Last checked: 2026-12-06 10:57:52 (SGT)*
+### 1. Predicting molecular crystal stability to experimental accuracy
 
-### 1. Fourier Neural Operators for Composition-Driven Crystal Structure Discovery
+**Authors:** Benjamin X. Shi, Kristina M. Herman, Flaviano Della Pia, Venkat Kapil, Andrea Zen, Peter R. Nagy, Sotiris Xantheas, Angelos Michaelides
 
-**Authors:** Zhijie Yu, Jingyu Li, Yang Huang, Jingrun Chen
-
-**Published:** 2026-09-01
+**Published:** 2026-03-02
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2609.00900v2
+**ID:** 2603.02180v2
 
-**Link:** [https://arxiv.org/abs/2609.00900v2](https://arxiv.org/abs/2609.00900v2)
+**Link:** [https://arxiv.org/abs/2603.02180v2](https://arxiv.org/abs/2603.02180v2)
 
-**Summary:** Crystalline materials discovery is essential for energy, electronics, and catalysis, but the vast chemical and structural space makes exhaustive screening infeasible. Existing voxel-based methods are limited by the local receptive fields of three-dimensional convolutional neural networks and the posterior collapse of high-dimensional variational autoencoders. Here, we develop a Fourier Neural Operator (FNO)-based crystal-field solver that maps a prescribed chemical formula and lattice parameters to periodic number-density and electron-density fields. By operating on global Fourier modes, the solver captures long-range correlations in periodic crystal fields beyond conventional local convolutions. Building on this solver, we construct a coupled generation-solving framework in which a conditional variational autoencoder generates diverse candidate lattice parameters in a low-dimensional basis-coefficient space, followed by density-field prediction and atomic reconstruction through peak detection, position optimization, and weight optimization. The reconstructed structures are further screened using voxel-level filtering and machine-learning interatomic-potential relaxation. The framework generates structures not present in the Materials Project across 104 chemical formulas from the test set. Beyond the test set, the framework was applied to 3,000 chemical formulas absent from the training, validation, and test splits and from three reference databases; it produced 29,910 valid structures, of which 24,582 converged under DPA3 relaxation and 18,363 exhibit formation energies below $-0.2$ eV atom$^{-1}$. By extending Fourier neural operators to periodic crystal fields and coupling them with composition-conditioned lattice generation, our approach provides a scalable route to crystal structure discovery from prescribed chemical compositions.
+**Summary:** The crystal structure adopted by a molecule determines its performance across applications from pharmaceuticals to organic electronics. Predicting this structure remains a formidable challenge, requiring sub-kilojoule-per-mole accuracy that necessitates gold standard wavefunction methods from quantum chemistry. However, their high cost --- orders of magnitude higher than density functional theory --- has limited these methods to crystals of small model molecules, far from the large ($&gt;$20-heavy-atom) molecules typical of pharmaceuticals. Here, we introduce LNO-MBE-CCSD(T), making high-accuracy wavefunction theory routinely applicable to technologically relevant molecular crystals. This is enabled by new developments to local correlation and many-body expansion techniques that reduce the equivalent CPU cost to a level comparable with periodic hybrid density functional theory using plane-waves. These advances allow us to predict crystal stability within experimental uncertainty across diverse molecular crystals, including the X23 organic crystals and ICE13 ice polymorphs as well as seven polymorphs of ROY, five of axitinib, and two of rotigotine. Axitinib and rotigotine are both marketed pharmaceuticals exemplifying extensive conjugation and conformational flexibility, respectively, whose late-emerging polymorphs caused costly disruptions that reliable computational screening could help prevent. This diverse set of high-quality reference data also enabled us to optimize a new density functional (B86bPBE50-revXDM) that overcomes quantitative and qualitative failures of established workhorse functionals. More broadly, our work provides a practical, open-source route to high-accuracy electronic-structure modeling of previously inaccessible large, flexible molecules for organic crystal structure prediction.
+
+---
+
+### 2. Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts
+
+**Authors:** Jianan Nie, Peiyao Xiao, Kaiyi Ji, Peng Gao
+
+**Published:** 2026-12-03
+
+**Category:** cs.LG
+
+**ID:** 2612.06549v1
+
+**Link:** [https://arxiv.org/abs/2612.06549v1](https://arxiv.org/abs/2612.06549v1)
+
+**Summary:** Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL), training one model per property. The cost of characterizing a material thus scales linearly with the number of properties, and the physical coupling among properties is ignored. Multi-task learning (MTL) is the principled alternative, yet it has not been systematically explored for crystalline materials. To the best of our knowledge, we present the first systematic study of MTL for crystal multi-property prediction, covering representative scalarization, gradient-manipulation, and Mixture-of-Experts (MoE) methods on three major benchmarks (SNUMAT, JARVIS-DFT, and Materials Project) spanning 18 properties. Our study reveals a pronounced efficiency-performance trade-off among existing MTL methods. Scalarization methods do not perform reliably across datasets, while gradient-manipulation methods incur substantial computational costs without consistently achieving better accuracy. MoE, although architecturally the best fit for scaling to many properties, underdelivers because its purely data-driven routing is blind to task relations. We analyze inter-property relationships from both physical-chemical principles and label-space correlations, and encode the resulting physical knowledge into MoE routing through a hierarchical grouping strategy. GroupMoE is a plug-and-play architecture that routes each property through a group-specific sub-MoE complemented by shared experts. It consistently outperforms the evaluated MTL methods across all three benchmarks, achieving the lowest overall performance degradation relative to STL, measured by $Δm\\%$ (1.92 on SNUMAT, 25.60 on JARVIS-DFT, and 35.99 on Materials Project), while training over $3\\times$ faster than separate per-property models.
 
 ---
 
