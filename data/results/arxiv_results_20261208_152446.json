@@ -1,0 +1,111 @@
+[
+  {
+    "authors": [
+      "Wendi Cai",
+      "Fanyang Mo"
+    ],
+    "base_id": "2612.11138",
+    "categories": [
+      "physics.chem-ph",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.11138v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.11138v1",
+    "primary_category": "physics.chem-ph",
+    "published": "2026-12-07T13:58:59+00:00",
+    "short_id": "2612.11138v1",
+    "status": "new",
+    "summary": "Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models--a multimodal crystallographic symmetry predictor and a symmetry-manifold flow-matching crystal generator guided by real-time forward diffraction--within a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD in 53 s, rescues misranked symmetries beyond open-loop generation, responds causally to diffraction cues across pattern distortions and polymorphs, and reaches 69.3% without retraining when external symmetry is supplied. On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solves 44.7% of structures--3.8-fold higher than GALLOP-Pawley and 7.1-fold higher than FOX parallel tempering--reaches up to 50.5% with known space groups and identifies reliable solutions with 100.0% precision at 10% coverage (95.1% at 20%). By replacing black-box prediction with verifiable, symmetry-aware physical reasoning, PRISM provides a rapid, self-auditing platform for pharmaceutical solid-form screening, functional-material discovery and expert-guided crystallography.",
+    "title": "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework",
+    "updated": "2026-12-07T13:58:59+00:00",
+    "url": "https://arxiv.org/abs/2612.11138v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Xin-De Wang",
+      "Ze-Feng Gao",
+      "Zhong-Yi Lu"
+    ],
+    "base_id": "2612.07421",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.07421v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.07421v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-04T12:58:42+00:00",
+    "short_id": "2612.07421v2",
+    "status": "new",
+    "summary": "Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.",
+    "title": "InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals",
+    "updated": "2026-12-07T12:26:02+00:00",
+    "url": "https://arxiv.org/abs/2612.07421v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Yingheng Wang",
+      "Shufeng Kong",
+      "John M. Gregoire",
+      "Carla P. Gomes"
+    ],
+    "base_id": "2612.10046",
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": "Code and data are available on the project page: https://yingheng-wang.com/CrystalFormer; accepted by AAAI 2024",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.10046v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.10046v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-06T22:03:19+00:00",
+    "short_id": "2612.10046v1",
+    "status": "new",
+    "summary": "Machine learning techniques, especially in materials design, hold immense promise for predicting the properties of crystal materials and accelerating the discovery of novel crystals with desirable traits. However, crystals obey unique geometric symmetries that must be faithfully encoded in crystal representations. Although prior work has explored various graph constructions for periodic invariance, their robustness under structural perturbations remains limited. Moreover, effectively capturing 3D angular information in graph-based crystal models remains challenging. We address both challenges in this work. First, we introduce a physically weighted graph construction on the Niggli-reduced cell that robustly encodes periodic invariance, together with a conformal angle-preservation strategy: each bond angle is encoded by a learnable harmonic map on its intrinsic two-dimensional chart, regularized toward conformality by a scale-invariant discrete Dirichlet energy. Second, we propose CrystalFormer, a graph transformer that is exactly E(3)- and periodically invariant. It applies a unified identity-residual attention convolution to both the atom graph and a chemistry-weighted bond-angle line graph, and incorporates long-range periodic interactions via cell-size-normalized attention over infinite lattice sums of interatomic potentials. Evaluated across five JARVIS-DFT crystal property prediction benchmarks, CrystalFormer achieves the lowest test MAE on all five tasks, reducing prediction error by 4% to 42% relative to the strongest prior baselines, even with a compact 1.55M-parameter variant.",
+    "title": "Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance",
+    "updated": "2026-12-06T22:03:19+00:00",
+    "url": "https://arxiv.org/abs/2612.10046v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Qi-Dong Hao",
+      "Hao Wang",
+      "Hong-Xing Song",
+      "Xiang-Rong Chen",
+      "Hua Y. Geng"
+    ],
+    "base_id": "2612.07473",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.other",
+      "physics.app-ph",
+      "physics.chem-ph",
+      "physics.comp-ph"
+    ],
+    "comment": "30 pages, 12 figures, with Supplementary Information",
+    "doi": "10.1016/j.jnucmat.2026.157277",
+    "id": "https://arxiv.org/abs/2612.07473v1",
+    "journal_ref": "Journal of Nuclear Materials 635, 157277 (2027)",
+    "pdf_url": "https://arxiv.org/pdf/2612.07473v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-04T13:38:20+00:00",
+    "short_id": "2612.07473v1",
+    "status": "new",
+    "summary": "Beryllium (Be) are essential materials in advanced technologies due to their low density, high specific stiffness, and excellent thermal properties. As a common impurity and alloying element in Be, iron (Fe) not only forms a variety of intermetallics with Be but also significantly influences the physical properties of Be-based materials. In this work, crystal structure prediction combined with first-principles calculations was employed to systematically investigate the structural stability, thermodynamic properties, and mechanical behavior of Be-Fe intermetallics over the pressure range of 0-300 GPa. The results reveal a rich pressure-dependent phase diagram. Thermodynamic calculations show that Fe incorporation preserves the favorable thermal characteristics of Be while suppressing thermal expansion and improving high-temperature stability. In addition, Fe incorporation significantly enhances the mechanical rigidity and incompressibility of Be-based intermetallics, with Fe-rich phases exhibiting superior resistance to volume compression under extreme pressure conditions. These findings provide important theoretical guidance for the design of Be-based materials, deepen the understanding of the structure-property relationships of Be-Fe intermetallics, and highlight their potential applications under extreme conditions.",
+    "title": "High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics",
+    "updated": "2026-12-04T13:38:20+00:00",
+    "url": "https://arxiv.org/abs/2612.07473v1",
+    "version": 1
+  }
+]
