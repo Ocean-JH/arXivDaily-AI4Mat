@@ -5,7 +5,21 @@
     <link>https://ocean-jh.github.io/arXivDaily-AI4Mat/</link>
     <description>Recent arXiv papers on artificial intelligence for materials science.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 15:24:46 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:25:08 +0800</lastBuildDate>
+    <item>
+      <title>Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties</title>
+      <link>https://arxiv.org/abs/2612.13390v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13390v1</guid>
+      <pubDate>Tue, 08 Dec 2026 15:43:47 +0000</pubDate>
+      <description>Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10~eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$~eV\,Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.</description>
+    </item>
+    <item>
+      <title>Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$</title>
+      <link>https://arxiv.org/abs/2612.13319v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.13319v1</guid>
+      <pubDate>Tue, 08 Dec 2026 14:57:11 +0000</pubDate>
+      <description>Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducible manner requires microscopic control of Fe stoichiometry and vacancy ordering, which can modify crystal symmetry, magnetic interactions, and electronic states. Here, we combine atomic-resolution scanning tunnelling microscopy with spatially resolved core-level and angle-resolved photoemission spectroscopy to reveal the phase-resolved electronic structure of nominal Fe$_{5-x}$GeTe$_2$ for the first time. We show that Fe deficiency is accommodated through spatially segregated domains with distinct structural and electronic fingerprints. The Fe$_{5}$GeTe$_2$ phase exhibits a reconstruction of its electronic structure associated with Fe(1)-sublattice ordering, whereas Fe$_{4}$GeTe$_2$ is unchanged over the same temperature range. These findings identify local Fe stoichiometry and Fe-sublattice organization as key microscopic parameters governing the electronic states from which spin-orbit torques and chiral magnetic interactions can emerge. Spatial control of these phases therefore provides a materials-design pathway toward reproducible spintronic devices with room-temperature van der Waals magnets.</description>
+    </item>
     <item>
       <title>Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework</title>
       <link>https://arxiv.org/abs/2612.11138v1</link>
@@ -341,21 +355,6 @@
       <guid isPermaLink="true">https://arxiv.org/abs/2610.14429v1</guid>
       <pubDate>Sat, 10 Oct 2026 00:49:16 +0000</pubDate>
       <description>Two-dimensional (2D) polar oxides with built-in electric fields offer promising opportunities for nanoscale electronics, optoelectronics, and surface charge engineering. However, their discovery remains challenging due to the enormous structural complexity of nonlayered oxide networks. Here, we combine inverse structural design with a machine-learning interatomic potential and first-principles calculations to explore 2D oxide configurations. Using Bi2O3 as a representative system, we identify two previously unreported polar monolayers with tetragonal and orthorhombic symmetries. Both structures exhibit vertically separated Bi and O sublayers, giving rise to pronounced intrinsic polarity with Berry-phase 2D polarizations of 34.12 and 37.15 pC/m, respectively. Notably, the o-Bi2O3 monolayer exhibits one of the largest reported out-of-plane polarizations among 2D oxides. Both monolayers exhibit dynamical stability, finite-temperature structural integrity, and wide band gaps (~3.8 eV). The large polarization originates from dimensionality-induced reconstruction of the nonlayered Bi-O network, which breaks local coordination symmetry and produces out-of-plane charge redistribution, while the stereochemically active Bi 6s2 lone pair further favors asymmetric Bi-O bonding. These findings suggest dimensionality-induced local-coordination symmetry breaking as a promising design motif for high-polarization 2D oxides, and demonstrate the utility of combining inverse design with machine-learning-assisted screening to explore unconventional polar phases in nonlayered oxide networks.</description>
-    </item>
-    <item>
-      <title>Necessary conditions for benchmarking next-generation AI in materials discovery</title>
-      <link>https://arxiv.org/abs/2610.13885v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2610.13885v1</guid>
-      <pubDate>Fri, 09 Oct 2026 17:30:08 +0000</pubDate>
-      <description>Current AI predicts materials by speeding up energy minimisation and training on large databases. However, scaling data generation prevents manual analysis by domain experts. If novelty is evaluated by chemical compositions or traditional representations in Crystallographic Information Files, or standard structure matchers based on manually chosen thresholds, one can easily generate millions of ``new'' compositions or files without discovering truly novel materials.
-  This paper uses a hierarchy of crystal invariants to continuously trace and quantify structural novelty based on the new mathematical definition of a crystal structure and asymptotic guarantees for invariant descriptors. The invariant-based analysis through cascade computations on a modest computer exposes the unexpected scale of duplication in the world's largest materials databases, shown here in the high-profile case of GNoME datasets. To prevent current ``embarrassment of over-prediction'', we propose necessary conditions for next-generation AI that should be automatically enforced before claiming any new materials.</description>
-    </item>
-    <item>
-      <title>Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery</title>
-      <link>https://arxiv.org/abs/2610.13859v1</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2610.13859v1</guid>
-      <pubDate>Fri, 09 Oct 2026 17:07:34 +0000</pubDate>
-      <description>New physics emerges from new materials, which in turn rely on the development of new synthesis techniques. Identifying the enlargement of metastable synthesis window as enabling for realizing novel materials, we develop diffusion-activated epitaxy, a technique which combines two metastable synthesis methods of diffusion and epitaxy. We observe that within a narrow window of investigated synthesis space we can experimentally identify the stabilization of four distinct phases, three of which show X-ray diffraction and scanning transmission electron microscopy characterization data that are incompatible with the crystal structures registered in experimental and computational inorganic structure databases. These results suggest an enlarged metastable synthesis window is enabled by this synthesis approach, identifying doubly metastable synthesis as a promising method for exploration of quantum materials.</description>
     </item>
   </channel>
 </rss>

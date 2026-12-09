@@ -1,0 +1,96 @@
+[
+  {
+    "authors": [
+      "Ibrahim Buba Garba",
+      "Frew Gashaw Asefa",
+      "Saadi Chabane",
+      "Abdulgaffar Abdurrazaq",
+      "Abdullahi Lawal",
+      "Abdulsalam Aji Suleiman",
+      "Mukhtar Lawan Adam"
+    ],
+    "base_id": "2612.13390",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.other"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.13390v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.13390v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-08T15:43:47+00:00",
+    "short_id": "2612.13390v1",
+    "status": "new",
+    "summary": "Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10~eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$~eV\\,Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.",
+    "title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties",
+    "updated": "2026-12-08T15:43:47+00:00",
+    "url": "https://arxiv.org/abs/2612.13390v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Khadiza Ali",
+      "Craig Polley",
+      "Balasubramanian Thiagarajan",
+      "Gerardina Carbone",
+      "Tao Wang",
+      "Paula Angulo-Portugal",
+      "Frederik Schiller",
+      "Laura Fernández",
+      "Bing Zhao",
+      "Saroj P. Dash"
+    ],
+    "base_id": "2612.13319",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.13319v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.13319v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-08T14:57:11+00:00",
+    "short_id": "2612.13319v1",
+    "status": "new",
+    "summary": "Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducible manner requires microscopic control of Fe stoichiometry and vacancy ordering, which can modify crystal symmetry, magnetic interactions, and electronic states. Here, we combine atomic-resolution scanning tunnelling microscopy with spatially resolved core-level and angle-resolved photoemission spectroscopy to reveal the phase-resolved electronic structure of nominal Fe$_{5-x}$GeTe$_2$ for the first time. We show that Fe deficiency is accommodated through spatially segregated domains with distinct structural and electronic fingerprints. The Fe$_{5}$GeTe$_2$ phase exhibits a reconstruction of its electronic structure associated with Fe(1)-sublattice ordering, whereas Fe$_{4}$GeTe$_2$ is unchanged over the same temperature range. These findings identify local Fe stoichiometry and Fe-sublattice organization as key microscopic parameters governing the electronic states from which spin-orbit torques and chiral magnetic interactions can emerge. Spatial control of these phases therefore provides a materials-design pathway toward reproducible spintronic devices with room-temperature van der Waals magnets.",
+    "title": "Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$",
+    "updated": "2026-12-08T14:57:11+00:00",
+    "url": "https://arxiv.org/abs/2612.13319v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Kyuho Lee",
+      "Berit H. Goodge",
+      "Soonhyun Kwon",
+      "Yash Anand",
+      "Theo Manev",
+      "Maximilien F. Debbas",
+      "Weiliang Luo",
+      "Takehito Suzuki",
+      "Heather J. Kulik",
+      "Joseph G. Checkelsky"
+    ],
+    "base_id": "2610.13859",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2610.13859v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2610.13859v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-10-09T17:07:34+00:00",
+    "short_id": "2610.13859v2",
+    "status": "update",
+    "summary": "New physics emerges from new materials, which in turn rely on the development of new synthesis techniques. Identifying the enlargement of metastable synthesis window as enabling for realizing novel materials, we develop diffusion-activated epitaxy, a technique which combines two metastable synthesis methods of diffusion and epitaxy. We observe that within a narrow window of investigated synthesis space we can experimentally identify the stabilization of four distinct phases, three of which show X-ray diffraction and scanning transmission electron microscopy characterization data that are incompatible with the crystal structures registered in experimental and computational inorganic structure databases. These results suggest an enlarged metastable synthesis window is enabled by this synthesis approach, identifying doubly metastable synthesis as a promising method for exploration of quantum materials.",
+    "title": "Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery",
+    "updated": "2026-12-07T22:40:38+00:00",
+    "url": "https://arxiv.org/abs/2610.13859v2",
+    "version": 2
+  }
+]

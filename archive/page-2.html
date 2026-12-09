@@ -117,13 +117,87 @@
         <div id="papers-content">
             <div class="section-heading">
 <h2 id="archive-papers">Paper archive</h2>
-<p>Page 2 of 49 · 1945 unique papers</p></div>
+<p>Page 2 of 49 · 1947 unique papers</p></div>
+<article class="paper"
+         id="paper-2610.34029"
+         data-paper-id="2610.34029"
+         aria-labelledby="title-paper-2610.34029"
+         tabindex="-1">
+    <div class="paper-index" aria-hidden="true">41</div>
+    <div class="paper-body">
+        <h3 id="title-paper-2610.34029" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.34029v1" target="_blank" rel="noopener noreferrer">TCSP3.0: Template-Based Crystal Structure Prediction with Coefficient-Preserving Element Substitution and Structural Diversity</a></h3>
+
+        <dl class="paper-authors">
+            <dt>Authors</dt>
+            <dd>Ying Feng, Jeffrey Hu, Lai Wei, Liang Tao, Madeline Miklos, Dipannoy Das Gupta, Hossein Erfanshekooh, Jianjun Hu</dd>
+        </dl>
+
+        <div class="paper-footer">
+            <dl class="paper-info">
+                <div class="paper-date">
+                    <dt>Published</dt>
+                    <dd><time datetime="2026-10-25">2026-10-25</time></dd>
+                </div>
+                <div class="paper-category">
+                    <dt>Category</dt>
+                    <dd>cond-mat.mtrl-sci</dd>
+                </div>
+                <div class="paper-id">
+                    <dt>arXiv ID</dt>
+                    <dd>2610.34029v1</dd>
+                </div>
+            </dl>
+            <details class="paper-summary">
+                <summary>Read abstract</summary>
+                <p>Template-based crystal structure prediction (CSP) transfers a known crystal structure to a new composition by element substitution, so its accuracy depends on retrieving suitable templates, mapping elements and ranking the resulting candidates correctly. Auditing the original TCSP2.0 implementation on the T180 benchmark, we found that 469 of its 2,347 selected structures (20%) have the wrong composition, caused by element mappings that ignore stoichiometric coefficients and by sequential text substitution that cascades or corrupts element symbols. We propose TCSP3.0, which enforces coefficient-preserving mappings, substitutes species simultaneously on parsed structures and validates every candidate&#x27;s composition and cell. It further adds periodic-number retrieval, soft oxidation-state evidence, radius-compatibility scoring, structural deduplication, and ORB-v3 machine-learning-potential relaxation and energy ranking of its candidates, as used by deep generative CSP baselines. TCSP3.0 achieves Top-1 and Top-20 match rates of 72.2% and 90.6% on T180, compared with 28.3% and 45.6% for TCSP2.0, and a Top-20 match rate of 74.0% on a new 800-target benchmark (T800). On T180 it also outperforms PNcsp+ and deep generative models CrystalFlow and MaskGXT (Top-1 72.2% versus at most 63.9%). Even without relaxation, TCSP3.0 reaches 67.8% at Top-1 and 90.6% at Top-20 in a median of 28 s per target on two CPU cores, about ten times faster than CrystalFlow. Paired ten-arm ablations on T180 and T800 show that most of the improvement comes from the correctness fixes; structural deduplication significantly improves the Top-5 match rate, embedding-based retrieval is required for coverage, and the remaining scoring features have small or null effects.</p>
+            </details>
+        </div>
+    </div>
+</article>
+
+<article class="paper"
+         id="paper-2610.33310"
+         data-paper-id="2610.33310"
+         aria-labelledby="title-paper-2610.33310"
+         tabindex="-1">
+    <div class="paper-index" aria-hidden="true">42</div>
+    <div class="paper-body">
+        <h3 id="title-paper-2610.33310" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.33310v1" target="_blank" rel="noopener noreferrer">Exploring Joint-Embedding Predictive Architectures for Self-Supervised Representation Learning of Powder X-ray Diffraction Patterns</a></h3>
+
+        <dl class="paper-authors">
+            <dt>Authors</dt>
+            <dd>Ming-Chiang Chang, Brian DeCost</dd>
+        </dl>
+
+        <div class="paper-footer">
+            <dl class="paper-info">
+                <div class="paper-date">
+                    <dt>Published</dt>
+                    <dd><time datetime="2026-10-23">2026-10-23</time></dd>
+                </div>
+                <div class="paper-category">
+                    <dt>Category</dt>
+                    <dd>cond-mat.mtrl-sci</dd>
+                </div>
+                <div class="paper-id">
+                    <dt>arXiv ID</dt>
+                    <dd>2610.33310v1</dd>
+                </div>
+            </dl>
+            <details class="paper-summary">
+                <summary>Read abstract</summary>
+                <p>Powder X-ray diffraction (XRD) is the primary high-throughput method for resolving crystal structures, a cornerstone of materials science. As high-throughput synthesis and self-driving laboratories advance, automated XRD pattern analysis has become vital for accelerating materials discovery. However, traditional matrix factorization methods fail when lattice variations cause non-linear peak shifts. At the same time, supervised learning approaches face a combinatorial explosion when handling multi-phase mixtures. To overcome these challenges, we adopt a self-supervised Joint Embedding Predictive Architecture (JEPA) to learn representation embeddings from 1D diffraction patterns. By optimizing a masked self-prediction loss directly within the latent space, the framework captures high-level crystallographic semantics. Downstream evaluations show that lightweight attentive probes trained on frozen JEPA representations achieve space group classification and lattice parameter estimation accuracy close to much larger supervised vision transformers. Furthermore, latent probing reveals that the learned representation space naturally organizes physical transformations, isolating smooth trajectories for peak broadening. Interestingly, decoding along latent paths between single-phase crystal representations yields realistic multi-phase mixture patterns, demonstrating an emergent continuous structure learned without explicit multi-phase supervision.</p>
+            </details>
+        </div>
+    </div>
+</article>
+
 <article class="paper"
          id="paper-2610.32678"
          data-paper-id="2610.32678"
          aria-labelledby="title-paper-2610.32678"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">41</div>
+    <div class="paper-index" aria-hidden="true">43</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.32678" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.32678v2" target="_blank" rel="noopener noreferrer">Probing the limits of materials design via a comprehensive crystal database of 14.6 million structures with 140 properties</a></h3>
 
@@ -160,7 +234,7 @@
          data-paper-id="2610.30086"
          aria-labelledby="title-paper-2610.30086"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">42</div>
+    <div class="paper-index" aria-hidden="true">44</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.30086" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.30086v2" target="_blank" rel="noopener noreferrer">Orbitol: Crystal Generation on Wyckoff Orbits</a></h3>
 
@@ -197,7 +271,7 @@
          data-paper-id="2610.27762"
          aria-labelledby="title-paper-2610.27762"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">43</div>
+    <div class="paper-index" aria-hidden="true">45</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.27762" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.27762v2" target="_blank" rel="noopener noreferrer">CrystalAR: Autoregressive Modeling for Symmetric Crystal Generation</a></h3>
 
@@ -234,7 +308,7 @@
          data-paper-id="2610.22600"
          aria-labelledby="title-paper-2610.22600"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">44</div>
+    <div class="paper-index" aria-hidden="true">46</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.22600" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.22600v1" target="_blank" rel="noopener noreferrer">A Comprehensive Survey of Crystal Structural Prototypes: Construction, Classification, and Applications</a></h3>
 
@@ -271,7 +345,7 @@
          data-paper-id="2610.19630"
          aria-labelledby="title-paper-2610.19630"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">45</div>
+    <div class="paper-index" aria-hidden="true">47</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.19630" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.19630v1" target="_blank" rel="noopener noreferrer">Risk-Controlled DFT Selection for Machine-Learned Interatomic Potentials</a></h3>
 
@@ -308,7 +382,7 @@
          data-paper-id="2610.15603"
          aria-labelledby="title-paper-2610.15603"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">46</div>
+    <div class="paper-index" aria-hidden="true">48</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.15603" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.15603v1" target="_blank" rel="noopener noreferrer">CondMSP: Condition-Informed and Resource-Aware Inorganic Materials Synthesis Planning</a></h3>
 
@@ -345,7 +419,7 @@
          data-paper-id="2610.14761"
          aria-labelledby="title-paper-2610.14761"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">47</div>
+    <div class="paper-index" aria-hidden="true">49</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.14761" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.14761v1" target="_blank" rel="noopener noreferrer">Inverse Designing Reconfigurable Piezoelectric Tensors via Architectural and Modal Programming</a></h3>
 
@@ -382,7 +456,7 @@
          data-paper-id="2610.14429"
          aria-labelledby="title-paper-2610.14429"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">48</div>
+    <div class="paper-index" aria-hidden="true">50</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.14429" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.14429v1" target="_blank" rel="noopener noreferrer">Large Out-of-plane Polarization in Two-dimensional Bi2O3 Monolayers Predicted by an AI-driven Inverse-design Workflow</a></h3>
 
@@ -419,7 +493,7 @@
          data-paper-id="2610.13885"
          aria-labelledby="title-paper-2610.13885"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">49</div>
+    <div class="paper-index" aria-hidden="true">51</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.13885" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.13885v1" target="_blank" rel="noopener noreferrer">Necessary conditions for benchmarking next-generation AI in materials discovery</a></h3>
 
@@ -457,9 +531,9 @@
          data-paper-id="2610.13859"
          aria-labelledby="title-paper-2610.13859"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">50</div>
+    <div class="paper-index" aria-hidden="true">52</div>
     <div class="paper-body">
-        <h3 id="title-paper-2610.13859" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.13859v1" target="_blank" rel="noopener noreferrer">Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery</a></h3>
+        <h3 id="title-paper-2610.13859" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.13859v2" target="_blank" rel="noopener noreferrer">Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery</a></h3>
 
         <dl class="paper-authors">
             <dt>Authors</dt>
@@ -478,7 +552,7 @@
                 </div>
                 <div class="paper-id">
                     <dt>arXiv ID</dt>
-                    <dd>2610.13859v1</dd>
+                    <dd>2610.13859v2</dd>
                 </div>
             </dl>
             <details class="paper-summary">
@@ -494,7 +568,7 @@
          data-paper-id="2610.12739"
          aria-labelledby="title-paper-2610.12739"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">51</div>
+    <div class="paper-index" aria-hidden="true">53</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.12739" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.12739v1" target="_blank" rel="noopener noreferrer">Predictive Synthesis of MOFs and COFs</a></h3>
 
@@ -531,7 +605,7 @@
          data-paper-id="2610.08296"
          aria-labelledby="title-paper-2610.08296"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">52</div>
+    <div class="paper-index" aria-hidden="true">54</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.08296" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.08296v1" target="_blank" rel="noopener noreferrer">OxiGen: Oxidation-State-Aware Crystal Generation</a></h3>
 
@@ -568,7 +642,7 @@
          data-paper-id="2610.04510"
          aria-labelledby="title-paper-2610.04510"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">53</div>
+    <div class="paper-index" aria-hidden="true">55</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.04510" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.04510v3" target="_blank" rel="noopener noreferrer">ManifoldCache: Training-Free Diffusion Acceleration via Constraint Manifold Caching</a></h3>
 
@@ -605,7 +679,7 @@
          data-paper-id="2610.04193"
          aria-labelledby="title-paper-2610.04193"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">54</div>
+    <div class="paper-index" aria-hidden="true">56</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.04193" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.04193v1" target="_blank" rel="noopener noreferrer">Molecular Crystal Structure Prediction from Conditional Flow on the Unit Cells</a></h3>
 
@@ -642,7 +716,7 @@
          data-paper-id="2610.03880"
          aria-labelledby="title-paper-2610.03880"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">55</div>
+    <div class="paper-index" aria-hidden="true">57</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.03880" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.03880v1" target="_blank" rel="noopener noreferrer">Reinforcement Learning on the Discrete Composition Channel of a Crystal Generator: Validated Gains and Reward Hacking</a></h3>
 
@@ -679,7 +753,7 @@
          data-paper-id="2610.02671"
          aria-labelledby="title-paper-2610.02671"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">56</div>
+    <div class="paper-index" aria-hidden="true">58</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.02671" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.02671v1" target="_blank" rel="noopener noreferrer">LATHE: LAnguage-driven Toolkit for Hypothesis-based crystal Editing</a></h3>
 
@@ -716,7 +790,7 @@
          data-paper-id="2610.01898"
          aria-labelledby="title-paper-2610.01898"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">57</div>
+    <div class="paper-index" aria-hidden="true">59</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.01898" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.01898v2" target="_blank" rel="noopener noreferrer">GEODE: Symmetry-Preserving Cartesian Diffusion for Crystal Generation</a></h3>
 
@@ -753,7 +827,7 @@
          data-paper-id="2610.01315"
          aria-labelledby="title-paper-2610.01315"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">58</div>
+    <div class="paper-index" aria-hidden="true">60</div>
     <div class="paper-body">
         <h3 id="title-paper-2610.01315" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2610.01315v1" target="_blank" rel="noopener noreferrer">EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations</a></h3>
 
@@ -790,7 +864,7 @@
          data-paper-id="2609.39773"
          aria-labelledby="title-paper-2609.39773"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">59</div>
+    <div class="paper-index" aria-hidden="true">61</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.39773" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.39773v1" target="_blank" rel="noopener noreferrer">Riemannian Flow Models with Reinforcement Learning for Molecular Crystal Structure Prediction</a></h3>
 
@@ -827,7 +901,7 @@
          data-paper-id="2609.36398"
          aria-labelledby="title-paper-2609.36398"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">60</div>
+    <div class="paper-index" aria-hidden="true">62</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.36398" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.36398v1" target="_blank" rel="noopener noreferrer">Where Should Physics Enter a Molecular Crystal Generator?</a></h3>
 
@@ -864,7 +938,7 @@
          data-paper-id="2609.33407"
          aria-labelledby="title-paper-2609.33407"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">61</div>
+    <div class="paper-index" aria-hidden="true">63</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.33407" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.33407v2" target="_blank" rel="noopener noreferrer">Let CSP Be Your ANCHOR: Adaptive Crystal Search over Frozen Structure Priors</a></h3>
 
@@ -901,7 +975,7 @@
          data-paper-id="2609.31888"
          aria-labelledby="title-paper-2609.31888"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">62</div>
+    <div class="paper-index" aria-hidden="true">64</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.31888" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.31888v1" target="_blank" rel="noopener noreferrer">Knowledge-Driven XRD Phase Identification via Multi-View Retrieval and Explanation</a></h3>
 
@@ -938,7 +1012,7 @@
          data-paper-id="2609.26547"
          aria-labelledby="title-paper-2609.26547"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">63</div>
+    <div class="paper-index" aria-hidden="true">65</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.26547" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.26547v1" target="_blank" rel="noopener noreferrer">Topology-Stratified Materials Discovery with A Flow-Based Generative Model</a></h3>
 
@@ -975,7 +1049,7 @@
          data-paper-id="2609.26502"
          aria-labelledby="title-paper-2609.26502"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">64</div>
+    <div class="paper-index" aria-hidden="true">66</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.26502" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.26502v2" target="_blank" rel="noopener noreferrer">Deep Generative Crystal Structure Prediction: A Benchmark Study and a Controlled Test of Prototype Dependence</a></h3>
 
@@ -1012,7 +1086,7 @@
          data-paper-id="2609.26402"
          aria-labelledby="title-paper-2609.26402"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">65</div>
+    <div class="paper-index" aria-hidden="true">67</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.26402" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.26402v1" target="_blank" rel="noopener noreferrer">OMatG-flash: An All-Atom Flow Map with Reinforce Adjoint Matching for Scalable Materials Discovery</a></h3>
 
@@ -1049,7 +1123,7 @@
          data-paper-id="2609.17646"
          aria-labelledby="title-paper-2609.17646"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">66</div>
+    <div class="paper-index" aria-hidden="true">68</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.17646" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.17646v1" target="_blank" rel="noopener noreferrer">Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction</a></h3>
 
@@ -1089,7 +1163,7 @@
          data-paper-id="2609.16545"
          aria-labelledby="title-paper-2609.16545"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">67</div>
+    <div class="paper-index" aria-hidden="true">69</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.16545" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.16545v1" target="_blank" rel="noopener noreferrer">Exotic centrosymmetric phase of acentric urea under high pressure</a></h3>
 
@@ -1126,7 +1200,7 @@
          data-paper-id="2609.14348"
          aria-labelledby="title-paper-2609.14348"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">68</div>
+    <div class="paper-index" aria-hidden="true">70</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.14348" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.14348v1" target="_blank" rel="noopener noreferrer">Multi4D: an end-to-end neural network for structural determination at complex material interfaces</a></h3>
 
@@ -1163,7 +1237,7 @@
          data-paper-id="2609.13468"
          aria-labelledby="title-paper-2609.13468"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">69</div>
+    <div class="paper-index" aria-hidden="true">71</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.13468" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.13468v1" target="_blank" rel="noopener noreferrer">Symmetry- and Property-Aware Crystal Generation with Reinforcement Learning for Inverse Materials Design</a></h3>
 
@@ -1200,7 +1274,7 @@
          data-paper-id="2609.09799"
          aria-labelledby="title-paper-2609.09799"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">70</div>
+    <div class="paper-index" aria-hidden="true">72</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.09799" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.09799v1" target="_blank" rel="noopener noreferrer">uFlowCSP: Crystal Structure Prediction using Mean flow generative models</a></h3>
 
@@ -1239,7 +1313,7 @@
          data-paper-id="2609.07477"
          aria-labelledby="title-paper-2609.07477"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">71</div>
+    <div class="paper-index" aria-hidden="true">73</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.07477" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.07477v1" target="_blank" rel="noopener noreferrer">Benchmarking Universal Machine Learning Force Fields for Crystal Structure Prediction of High-Energy Molecular Systems</a></h3>
 
@@ -1276,7 +1350,7 @@
          data-paper-id="2609.06159"
          aria-labelledby="title-paper-2609.06159"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">72</div>
+    <div class="paper-index" aria-hidden="true">74</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.06159" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.06159v1" target="_blank" rel="noopener noreferrer">Altermagnetism from the viewpoint of chemistry</a></h3>
 
@@ -1313,7 +1387,7 @@
          data-paper-id="2609.05163"
          aria-labelledby="title-paper-2609.05163"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">73</div>
+    <div class="paper-index" aria-hidden="true">75</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.05163" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.05163v1" target="_blank" rel="noopener noreferrer">Neural-field design of broadband Rayleigh-wave carpet cloaks under microstructure realisability constraints</a></h3>
 
@@ -1350,7 +1424,7 @@
          data-paper-id="2609.22233"
          aria-labelledby="title-paper-2609.22233"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">74</div>
+    <div class="paper-index" aria-hidden="true">76</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.22233" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.22233v1" target="_blank" rel="noopener noreferrer">SCALE: Simulation-Calibrated Amortized Learning for Energy Materials (A hybrid architecture connecting deterministic modeling, real-world data, and transformer-scale inference for accelerated energy-materials discovery)</a></h3>
 
@@ -1387,7 +1461,7 @@
          data-paper-id="2609.01209"
          aria-labelledby="title-paper-2609.01209"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">75</div>
+    <div class="paper-index" aria-hidden="true">77</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.01209" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.01209v2" target="_blank" rel="noopener noreferrer">Autonomous discovery of new structure-plausibility laws for explainable and rapid crystal diagnosis and screening</a></h3>
 
@@ -1424,7 +1498,7 @@
          data-paper-id="2609.01076"
          aria-labelledby="title-paper-2609.01076"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">76</div>
+    <div class="paper-index" aria-hidden="true">78</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.01076" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.01076v2" target="_blank" rel="noopener noreferrer">Text-guided flow matching enables sample-efficient crystal structure generation</a></h3>
 
@@ -1461,7 +1535,7 @@
          data-paper-id="2609.00900"
          aria-labelledby="title-paper-2609.00900"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">77</div>
+    <div class="paper-index" aria-hidden="true">79</div>
     <div class="paper-body">
         <h3 id="title-paper-2609.00900" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2609.00900v2" target="_blank" rel="noopener noreferrer">Fourier Neural Operators for Composition-Driven Crystal Structure Discovery</a></h3>
 
@@ -1498,7 +1572,7 @@
          data-paper-id="2608.28492"
          aria-labelledby="title-paper-2608.28492"
          tabindex="-1">
-    <div class="paper-index" aria-hidden="true">78</div>
+    <div class="paper-index" aria-hidden="true">80</div>
     <div class="paper-body">
         <h3 id="title-paper-2608.28492" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2608.28492v1" target="_blank" rel="noopener noreferrer">Wyckoff-Resolved Oxidation-State Atlas and Anion-Conditioned Priors for Materials Discovery</a></h3>
 
@@ -1530,80 +1604,6 @@
     </div>
 </article>
 
-<article class="paper"
-         id="paper-2608.26962"
-         data-paper-id="2608.26962"
-         aria-labelledby="title-paper-2608.26962"
-         tabindex="-1">
-    <div class="paper-index" aria-hidden="true">79</div>
-    <div class="paper-body">
-        <h3 id="title-paper-2608.26962" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2608.26962v1" target="_blank" rel="noopener noreferrer">Packora: Systematic Design for Generative Molecular Crystal Structure Prediction</a></h3>
-
-        <dl class="paper-authors">
-            <dt>Authors</dt>
-            <dd>Nayoung Kim, Kiyoung Seong, Sungsoo Ahn</dd>
-        </dl>
-
-        <div class="paper-footer">
-            <dl class="paper-info">
-                <div class="paper-date">
-                    <dt>Published</dt>
-                    <dd><time datetime="2026-08-27">2026-08-27</time></dd>
-                </div>
-                <div class="paper-category">
-                    <dt>Category</dt>
-                    <dd>cs.LG</dd>
-                </div>
-                <div class="paper-id">
-                    <dt>arXiv ID</dt>
-                    <dd>2608.26962v1</dd>
-                </div>
-            </dl>
-            <details class="paper-summary">
-                <summary>Read abstract</summary>
-                <p>Molecular crystal structure prediction (CSP) is important in pharmaceuticals, agrochemicals, and organic electronics, where subtle differences in molecular conformation and packing can strongly affect material properties. We present Packora, a flow-based generative model for molecular CSP that jointly predicts atomic coordinates and the lattice from molecular graphs. Packora supports multi-component and organometallic crystals and can condition on any subset of molecular conformers, stereochemical labels, and space-group information within a single model. Inspired by the CCDC CSP blind test, we evaluate generation and ranking separately, using generation to isolate generator quality and ranking to measure end-to-end performance under a common relaxation and ranking pipeline. We also systematically study architecture, training, conditioning, inference, and scaling, identifying an effective design based on cacheable pairwise reasoning, training objective and numerical solver choices, conditioning dropout, and balanced scaling of pairwise and single representations. Packora outperforms the baselines on both structure generation and ranking benchmarks, achieving the best matched-budget coverage across all six generation benchmarks, as well as higher experimental-form recovery, lower experimental-form ranks, and faster convergence in ranking.</p>
-            </details>
-        </div>
-    </div>
-</article>
-
-<article class="paper"
-         id="paper-2608.25392"
-         data-paper-id="2608.25392"
-         aria-labelledby="title-paper-2608.25392"
-         tabindex="-1">
-    <div class="paper-index" aria-hidden="true">80</div>
-    <div class="paper-body">
-        <h3 id="title-paper-2608.25392" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2608.25392v1" target="_blank" rel="noopener noreferrer">Interpretable physics-informed retrieval-augmented generation language model for end-to-end inorganic crystal synthesis planning</a></h3>
-
-        <dl class="paper-authors">
-            <dt>Authors</dt>
-            <dd>Wei-Jian Jiang, Ye-Nan Sha, Hui Guo, Jie Chen, Yu-Cai Liang, Ke Zhou, Qi-Long Gao, Dong-Lin Han, Xin-Gao Gong, Wan-Jian Yin</dd>
-        </dl>
-
-        <div class="paper-footer">
-            <dl class="paper-info">
-                <div class="paper-date">
-                    <dt>Published</dt>
-                    <dd><time datetime="2026-08-26">2026-08-26</time></dd>
-                </div>
-                <div class="paper-category">
-                    <dt>Category</dt>
-                    <dd>cond-mat.mtrl-sci</dd>
-                </div>
-                <div class="paper-id">
-                    <dt>arXiv ID</dt>
-                    <dd>2608.25392v1</dd>
-                </div>
-            </dl>
-            <details class="paper-summary">
-                <summary>Read abstract</summary>
-                <p>Synthesis planning for inorganic materials requires predicting both synthesizability and viable routes by linking microscopic thermodynamic stability with macroscopic synthesis methods, precursors, and processing conditions. Here, we develop an interpretable Physics-Informed Retrieval-Augmented Generation Language Model (PIRAG-LM) for end-to-end inorganic crystal synthesis planning. We construct a material-centered Structured Synthesis Knowledge Base (SSKB) containing route-level records for 13,820 experimentally synthesized inorganic crystals. PIRAG-LM retrieves historical precedents using chemical, structural, and thermodynamic similarity, then employs a structured LLM reasoning module to propose routes, precursors, and processing conditions and assess thermodynamic feasibility, kinetics, and accessibility. It achieves 91.4% accuracy in synthesis-method prediction, compared with 72.1% for the LLM alone, and generalizes to materials reported after the knowledge cutoff. Because the framework relies on retrieval rather than parametric memorization, its performance can be improved by expanding the SSKB without retraining the language model. Guided by PIRAG-LM, we experimentally synthesize five new compounds: BaMo0.3In0.7O2.95, BaNb0.4In0.6O2.9, Hg[B(CN)4]2, CoCo(CN)6, and SrNb2Fe2(PO4)6, via solid-state and solution routes. These results demonstrate an interpretable machine-learning approach that helps bridge computational materials discovery and experimental realization.</p>
-            </details>
-        </div>
-    </div>
-</article>
-
 <nav class="archive-pagination" aria-label="Archive pages">
 <a href="../archive.html" rel="prev">← Previous</a>
 <a href="../archive.html" aria-label="Page 1">1</a>
@@ -1618,7 +1618,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>Last updated <time datetime="2026-12-08T15:24:46.028199+08:00">2026-12-08 15:24:46 SGT</time></p>
+        <p>Last updated <time datetime="2026-12-09T14:25:08.126786+08:00">2026-12-09 14:25:08 SGT</time></p>
         <p>© 2026 <a href="https://ocean-jh.github.io/"
                               target="_blank"
                               rel="noopener noreferrer">Wang Jianghai</a>

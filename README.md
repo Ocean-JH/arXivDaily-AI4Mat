@@ -134,71 +134,55 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (4)
+## New Papers (3)
 
-*Last checked: 2026-12-08 15:24:46 (SGT)*
+*Last checked: 2026-12-09 14:25:08 (SGT)*
 
-### 1. Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework
+### 1. Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl$_2$: Competing Phases and Optoelectronic Properties
 
-**Authors:** Wendi Cai, Fanyang Mo
+**Authors:** Ibrahim Buba Garba, Frew Gashaw Asefa, Saadi Chabane, Abdulgaffar Abdurrazaq, Abdullahi Lawal, Abdulsalam Aji Suleiman, Mukhtar Lawan Adam
 
-**Published:** 2026-12-07
-
-**Category:** physics.chem-ph
-
-**ID:** 2612.11138v1
-
-**Link:** [https://arxiv.org/abs/2612.11138v1](https://arxiv.org/abs/2612.11138v1)
-
-**Summary:** Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models--a multimodal crystallographic symmetry predictor and a symmetry-manifold flow-matching crystal generator guided by real-time forward diffraction--within a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD in 53 s, rescues misranked symmetries beyond open-loop generation, responds causally to diffraction cues across pattern distortions and polymorphs, and reaches 69.3% without retraining when external symmetry is supplied. On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solves 44.7% of structures--3.8-fold higher than GALLOP-Pawley and 7.1-fold higher than FOX parallel tempering--reaches up to 50.5% with known space groups and identifies reliable solutions with 100.0% precision at 10% coverage (95.1% at 20%). By replacing black-box prediction with verifiable, symmetry-aware physical reasoning, PRISM provides a rapid, self-auditing platform for pharmaceutical solid-form screening, functional-material discovery and expert-guided crystallography.
-
----
-
-### 2. InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals
-
-**Authors:** Xin-De Wang, Ze-Feng Gao, Zhong-Yi Lu
-
-**Published:** 2026-12-04
+**Published:** 2026-12-08
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.07421v2
+**ID:** 2612.13390v1
 
-**Link:** [https://arxiv.org/abs/2612.07421v2](https://arxiv.org/abs/2612.07421v2)
+**Link:** [https://arxiv.org/abs/2612.13390v1](https://arxiv.org/abs/2612.13390v1)
 
-**Summary:** Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.
-
----
-
-### 3. Conformal Crystal Graph Transformer with Robust Encoding of Periodic Invariance
-
-**Authors:** Yingheng Wang, Shufeng Kong, John M. Gregoire, Carla P. Gomes
-
-**Published:** 2026-12-06
-
-**Category:** cs.LG
-
-**ID:** 2612.10046v1
-
-**Link:** [https://arxiv.org/abs/2612.10046v1](https://arxiv.org/abs/2612.10046v1)
-
-**Summary:** Machine learning techniques, especially in materials design, hold immense promise for predicting the properties of crystal materials and accelerating the discovery of novel crystals with desirable traits. However, crystals obey unique geometric symmetries that must be faithfully encoded in crystal representations. Although prior work has explored various graph constructions for periodic invariance, their robustness under structural perturbations remains limited. Moreover, effectively capturing 3D angular information in graph-based crystal models remains challenging. We address both challenges in this work. First, we introduce a physically weighted graph construction on the Niggli-reduced cell that robustly encodes periodic invariance, together with a conformal angle-preservation strategy: each bond angle is encoded by a learnable harmonic map on its intrinsic two-dimensional chart, regularized toward conformality by a scale-invariant discrete Dirichlet energy. Second, we propose CrystalFormer, a graph transformer that is exactly E(3)- and periodically invariant. It applies a unified identity-residual attention convolution to both the atom graph and a chemistry-weighted bond-angle line graph, and incorporates long-range periodic interactions via cell-size-normalized attention over infinite lattice sums of interatomic potentials. Evaluated across five JARVIS-DFT crystal property prediction benchmarks, CrystalFormer achieves the lowest test MAE on all five tasks, reducing prediction error by 4% to 42% relative to the strongest prior baselines, even with a compact 1.55M-parameter variant.
+**Summary:** Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10~eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$~eV\\,Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.
 
 ---
 
-### 4. High-Pressure Structural Evolution, Thermodynamic Behavior, and Mechanical Properties of Be-Fe Intermetallics
+### 2. Phase-Resolved Electronic Structure of van der Waals ferromagnet Fe$_{5-x}$GeTe$_2$
 
-**Authors:** Qi-Dong Hao, Hao Wang, Hong-Xing Song, Xiang-Rong Chen, Hua Y. Geng
+**Authors:** Khadiza Ali, Craig Polley, Balasubramanian Thiagarajan, Gerardina Carbone, Tao Wang, Paula Angulo-Portugal, Frederik Schiller, Laura Fernández, Bing Zhao, Saroj P. Dash
 
-**Published:** 2026-12-04
+**Published:** 2026-12-08
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.07473v1
+**ID:** 2612.13319v1
 
-**Link:** [https://arxiv.org/abs/2612.07473v1](https://arxiv.org/abs/2612.07473v1)
+**Link:** [https://arxiv.org/abs/2612.13319v1](https://arxiv.org/abs/2612.13319v1)
 
-**Summary:** Beryllium (Be) are essential materials in advanced technologies due to their low density, high specific stiffness, and excellent thermal properties. As a common impurity and alloying element in Be, iron (Fe) not only forms a variety of intermetallics with Be but also significantly influences the physical properties of Be-based materials. In this work, crystal structure prediction combined with first-principles calculations was employed to systematically investigate the structural stability, thermodynamic properties, and mechanical behavior of Be-Fe intermetallics over the pressure range of 0-300 GPa. The results reveal a rich pressure-dependent phase diagram. Thermodynamic calculations show that Fe incorporation preserves the favorable thermal characteristics of Be while suppressing thermal expansion and improving high-temperature stability. In addition, Fe incorporation significantly enhances the mechanical rigidity and incompressibility of Be-based intermetallics, with Fe-rich phases exhibiting superior resistance to volume compression under extreme pressure conditions. These findings provide important theoretical guidance for the design of Be-based materials, deepen the understanding of the structure-property relationships of Be-Fe intermetallics, and highlight their potential applications under extreme conditions.
+**Summary:** Van der Waals magnets with broken inversion symmetry provide a route to generate self-spin-orbit torque and chiral magnetic interactions that can stabilize topological spin textures. The Fe-rich Fe$_N$GeTe$_2$ family (N=3,4,5) is particularly promising for such devices because it combines high-temperature ferromagnetism, strong spin-orbit coupling, and structurally tunable Fe sublattices, offering opportunities for new spintronic devices. However, realizing these functionalities in a reproducible manner requires microscopic control of Fe stoichiometry and vacancy ordering, which can modify crystal symmetry, magnetic interactions, and electronic states. Here, we combine atomic-resolution scanning tunnelling microscopy with spatially resolved core-level and angle-resolved photoemission spectroscopy to reveal the phase-resolved electronic structure of nominal Fe$_{5-x}$GeTe$_2$ for the first time. We show that Fe deficiency is accommodated through spatially segregated domains with distinct structural and electronic fingerprints. The Fe$_{5}$GeTe$_2$ phase exhibits a reconstruction of its electronic structure associated with Fe(1)-sublattice ordering, whereas Fe$_{4}$GeTe$_2$ is unchanged over the same temperature range. These findings identify local Fe stoichiometry and Fe-sublattice organization as key microscopic parameters governing the electronic states from which spin-orbit torques and chiral magnetic interactions can emerge. Spatial control of these phases therefore provides a materials-design pathway toward reproducible spintronic devices with room-temperature van der Waals magnets.
+
+---
+
+### 3. Doubly Metastable Synthesis for Accelerated Quantum Materials Discovery
+
+**Authors:** Kyuho Lee, Berit H. Goodge, Soonhyun Kwon, Yash Anand, Theo Manev, Maximilien F. Debbas, Weiliang Luo, Takehito Suzuki, Heather J. Kulik, Joseph G. Checkelsky
+
+**Published:** 2026-10-09
+
+**Category:** cond-mat.mtrl-sci
+
+**ID:** 2610.13859v2
+
+**Link:** [https://arxiv.org/abs/2610.13859v2](https://arxiv.org/abs/2610.13859v2)
+
+**Summary:** New physics emerges from new materials, which in turn rely on the development of new synthesis techniques. Identifying the enlargement of metastable synthesis window as enabling for realizing novel materials, we develop diffusion-activated epitaxy, a technique which combines two metastable synthesis methods of diffusion and epitaxy. We observe that within a narrow window of investigated synthesis space we can experimentally identify the stabilization of four distinct phases, three of which show X-ray diffraction and scanning transmission electron microscopy characterization data that are incompatible with the crystal structures registered in experimental and computational inorganic structure databases. These results suggest an enlarged metastable synthesis window is enabled by this synthesis approach, identifying doubly metastable synthesis as a promising method for exploration of quantum materials.
 
 ---
 
