@@ -1,0 +1,31 @@
+[
+  {
+    "authors": [
+      "Thilini M. Dinamithra",
+      "Avinash Pathapati",
+      "Raman Mishra",
+      "J. N. Hohman",
+      "Menka Jain",
+      "Alexander V. Balatsky"
+    ],
+    "base_id": "2612.14927",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.AI"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.14927v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.14927v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-09T13:01:46+00:00",
+    "short_id": "2612.14927v1",
+    "status": "new",
+    "summary": "We report the synthesis and magnetic characterization of a mixed-metal Fe2Ni terephthalate metal-organic framework (MOF), Fe2NiH12(C8O5)3, that was proposed by the Doublet Labs AI materials-discovery platform as a magnetic candidate and selected by the Hohman group for experimental testing. The compound was prepared solvothermally from Fe(III) and Ni(II) salts and terephthalic acid in DMF, with and without HCl modulation. No magnetic data have previously been reported for this framework, and the measurements presented here are the first characterization of its magnetism. Magnetometry (1.8-400 K, $\\leq$ 5 T), corrected for a separately measured empty-holder background, shows a strongly reduced paramagnetic moment and no long-range order or intrinsic hysteresis above 1.8 K. A joint fit of the susceptibility and of magnetization isotherms at 1.8, 2 and 10 K with an exact 108-state model of isolated Fe(III)2Ni(II)($μ_3$-O) trimers gives antiferromagnetic $J_1$(Fe-Ni) = $-143 \\pm 15$ K and $J_2$(Fe-Fe) = $-72 \\pm 8$ K. The ratio $J_2/J_1 = 0.503$ places each cluster at a spin-frustration crossover: the ground state is a spin singlet with a triplet only $Δ\\approx 1.5$ K above it, instead of the $S = 4$ ferrimagnetic state expected from collinear moment counting. Symmetry-allowed Dzyaloshinskii-Moriya exchange, which would mix the singlet and triplet, does not improve the description and is bounded to $|D| < 0.12$ K. Following the classification of MOF magnets by Thorarinsdottir and Harris, we discuss why this framework is a gapped cluster paramagnet rather than an ordered magnet, predict a field-induced singlet-triplet crossing near 1.1 T, and identify near-degenerate, field-switchable trimer states as a new target for AI-guided screening.",
+    "title": "AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework",
+    "updated": "2026-12-09T13:01:46+00:00",
+    "url": "https://arxiv.org/abs/2612.14927v1",
+    "version": 1
+  }
+]
