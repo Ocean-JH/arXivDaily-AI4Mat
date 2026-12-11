@@ -1,0 +1,112 @@
+[
+  {
+    "authors": [
+      "Daniel Zügner",
+      "Andrew Fowler",
+      "Max Großmann",
+      "Daniel de Souza",
+      "Bastiaan S. Veeling",
+      "Cristiana Diaconu",
+      "Arnab Mondal",
+      "Yuhyun Cha",
+      "Rui Jiao",
+      "Yeqi Bai",
+      "Fabian L. Thiemann",
+      "Rafał Karczewski",
+      "Rianne van den Berg",
+      "Luigi Carratino",
+      "Maik Riechert",
+      "Hannes Schulz",
+      "Deniz Gunceler",
+      "Ryota Tomioka",
+      "Roberto Sordillo",
+      "Rosa De Rosa",
+      "Shoko Ueda",
+      "Tian Xie",
+      "Claudio Zeni",
+      "Robert Pinsler"
+    ],
+    "base_id": "2612.17224",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.17224v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.17224v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-10T18:06:46+00:00",
+    "short_id": "2612.17224v1",
+    "status": "new",
+    "summary": "Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to other generative models, MatterGen2 generates structures with more than 20 atoms of which, on average, 20% meet our stability, uniqueness, and novelty criteria. These criteria require symmetry and reduce overcounting of alloys of known structures as novel. We also demonstrate that MatterGen2 explores materials beyond the reach of element substitution by proposing stable structures from more than 8,000 novel structure prototypes. Finally, we show that MatterGen2's performance in unconditional generation transfers to inverse design. When steered towards materials with both a wide band gap and a high dielectric constant, the model generates 260 structures that meet our criteria and satisfy the targets when validated with first-principles calculations. This results in a nine-fold increase over the number of structures we found by screening our training data.",
+    "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
+    "updated": "2026-12-10T18:06:46+00:00",
+    "url": "https://arxiv.org/abs/2612.17224v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Michael D. Randle",
+      "Omar Concepción",
+      "Patrick Zellekens",
+      "Marti Cabre Crawford",
+      "Prateek Kaul",
+      "Ambrishkumar J. Devaiya",
+      "Jonas Buchhorn",
+      "Koji Ishibashi",
+      "Thomas Schäpers",
+      "Detlev Grützmacher",
+      "Norio Kumada",
+      "Dan Buca"
+    ],
+    "base_id": "2612.16474",
+    "categories": [
+      "cond-mat.mes-hall",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": "10.1002/adma.75727",
+    "id": "https://arxiv.org/abs/2612.16474v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.16474v1",
+    "primary_category": "cond-mat.mes-hall",
+    "published": "2026-12-10T10:05:01+00:00",
+    "short_id": "2612.16474v1",
+    "status": "new",
+    "summary": "Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.",
+    "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
+    "updated": "2026-12-10T10:05:01+00:00",
+    "url": "https://arxiv.org/abs/2612.16474v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Jingyu Wu",
+      "Qibiao Li",
+      "Tengyu Luo",
+      "Youcheng Cai",
+      "Ligang Liu"
+    ],
+    "base_id": "2612.16335",
+    "categories": [
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.16335v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.16335v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-10T08:23:56+00:00",
+    "short_id": "2612.16335v1",
+    "status": "new",
+    "summary": "Inverse design of periodic truss metamaterials maps a target mechanical response to diverse, physically valid unit-cell topologies. Existing sequence representations repeat symmetry-equivalent elements, whereas paired supervision overlooks multiple valid structures matching the same stiffness target. We present TrussOrbit, a structural language model conditioned on nine effective-stiffness components for periodic truss metamaterial inverse design. Its Edge Orbit Truss Representation (EOTR) encodes node geometry and strut connectivity through Pmmm symmetry orbits, shortening autoregressive sequences and lowering invalid generation. A unified data pipeline consolidates four public sources into 1.49 million canonical structures relabeled under a common finite-element protocol. Setwise Marginal Credit Optimization (SMCO) assigns sequence-level marginal credit across fixed-size candidate groups using stiffness-matching and binary validity feedback. On the unified benchmark, TrussOrbit covers 100% of the canonical dataset, accelerates single-pass generation by more than sixfold over the fastest external baseline, and achieves leading stiffness-matching accuracy and structural validity among compared models under the same inference-time budget. Ablations confirm that EOTR and SMCO jointly improve structural validity and stiffness-matching accuracy over supervised fine-tuning. The code will be made publicly available upon acceptance.",
+    "title": "TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design",
+    "updated": "2026-12-10T08:23:56+00:00",
+    "url": "https://arxiv.org/abs/2612.16335v1",
+    "version": 1
+  }
+]

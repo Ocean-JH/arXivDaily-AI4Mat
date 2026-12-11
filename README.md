@@ -134,23 +134,55 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (1)
+## New Papers (3)
 
-*Last checked: 2026-12-10 18:08:27 (SGT)*
+*Last checked: 2026-12-11 19:22:53 (SGT)*
 
-### 1. AI-Guided Discovery of Magnetism in a Trinuclear Fe2Ni Metal-Organic Framework
+### 1. MatterGen2: Inverse design of inorganic materials with up to 100 atoms
 
-**Authors:** Thilini M. Dinamithra, Avinash Pathapati, Raman Mishra, J. N. Hohman, Menka Jain, Alexander V. Balatsky
+**Authors:** Daniel Zügner, Andrew Fowler, Max Großmann, Daniel de Souza, Bastiaan S. Veeling, Cristiana Diaconu, Arnab Mondal, Yuhyun Cha, Rui Jiao, Yeqi Bai, Fabian L. Thiemann, Rafał Karczewski, Rianne van den Berg, Luigi Carratino, Maik Riechert, Hannes Schulz, Deniz Gunceler, Ryota Tomioka, Roberto Sordillo, Rosa De Rosa, Shoko Ueda, Tian Xie, Claudio Zeni, Robert Pinsler
 
-**Published:** 2026-12-09
+**Published:** 2026-12-10
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.14927v1
+**ID:** 2612.17224v1
 
-**Link:** [https://arxiv.org/abs/2612.14927v1](https://arxiv.org/abs/2612.14927v1)
+**Link:** [https://arxiv.org/abs/2612.17224v1](https://arxiv.org/abs/2612.17224v1)
 
-**Summary:** We report the synthesis and magnetic characterization of a mixed-metal Fe2Ni terephthalate metal-organic framework (MOF), Fe2NiH12(C8O5)3, that was proposed by the Doublet Labs AI materials-discovery platform as a magnetic candidate and selected by the Hohman group for experimental testing. The compound was prepared solvothermally from Fe(III) and Ni(II) salts and terephthalic acid in DMF, with and without HCl modulation. No magnetic data have previously been reported for this framework, and the measurements presented here are the first characterization of its magnetism. Magnetometry (1.8-400 K, $\\leq$ 5 T), corrected for a separately measured empty-holder background, shows a strongly reduced paramagnetic moment and no long-range order or intrinsic hysteresis above 1.8 K. A joint fit of the susceptibility and of magnetization isotherms at 1.8, 2 and 10 K with an exact 108-state model of isolated Fe(III)2Ni(II)($μ_3$-O) trimers gives antiferromagnetic $J_1$(Fe-Ni) = $-143 \\pm 15$ K and $J_2$(Fe-Fe) = $-72 \\pm 8$ K. The ratio $J_2/J_1 = 0.503$ places each cluster at a spin-frustration crossover: the ground state is a spin singlet with a triplet only $Δ\\approx 1.5$ K above it, instead of the $S = 4$ ferrimagnetic state expected from collinear moment counting. Symmetry-allowed Dzyaloshinskii-Moriya exchange, which would mix the singlet and triplet, does not improve the description and is bounded to $|D| &lt; 0.12$ K. Following the classification of MOF magnets by Thorarinsdottir and Harris, we discuss why this framework is a gapped cluster paramagnet rather than an ordered magnet, predict a field-induced singlet-triplet crossing near 1.1 T, and identify near-degenerate, field-switchable trimer states as a new target for AI-guided screening.
+**Summary:** Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to other generative models, MatterGen2 generates structures with more than 20 atoms of which, on average, 20% meet our stability, uniqueness, and novelty criteria. These criteria require symmetry and reduce overcounting of alloys of known structures as novel. We also demonstrate that MatterGen2 explores materials beyond the reach of element substitution by proposing stable structures from more than 8,000 novel structure prototypes. Finally, we show that MatterGen2's performance in unconditional generation transfers to inverse design. When steered towards materials with both a wide band gap and a high dielectric constant, the model generates 260 structures that meet our criteria and satisfy the targets when validated with first-principles calculations. This results in a nine-fold increase over the number of structures we found by screening our training data.
+
+---
+
+### 2. Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor
+
+**Authors:** Michael D. Randle, Omar Concepción, Patrick Zellekens, Marti Cabre Crawford, Prateek Kaul, Ambrishkumar J. Devaiya, Jonas Buchhorn, Koji Ishibashi, Thomas Schäpers, Detlev Grützmacher, Norio Kumada, Dan Buca
+
+**Published:** 2026-12-10
+
+**Category:** cond-mat.mes-hall
+
+**ID:** 2612.16474v1
+
+**Link:** [https://arxiv.org/abs/2612.16474v1](https://arxiv.org/abs/2612.16474v1)
+
+**Summary:** Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.
+
+---
+
+### 3. TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design
+
+**Authors:** Jingyu Wu, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
+
+**Published:** 2026-12-10
+
+**Category:** cs.LG
+
+**ID:** 2612.16335v1
+
+**Link:** [https://arxiv.org/abs/2612.16335v1](https://arxiv.org/abs/2612.16335v1)
+
+**Summary:** Inverse design of periodic truss metamaterials maps a target mechanical response to diverse, physically valid unit-cell topologies. Existing sequence representations repeat symmetry-equivalent elements, whereas paired supervision overlooks multiple valid structures matching the same stiffness target. We present TrussOrbit, a structural language model conditioned on nine effective-stiffness components for periodic truss metamaterial inverse design. Its Edge Orbit Truss Representation (EOTR) encodes node geometry and strut connectivity through Pmmm symmetry orbits, shortening autoregressive sequences and lowering invalid generation. A unified data pipeline consolidates four public sources into 1.49 million canonical structures relabeled under a common finite-element protocol. Setwise Marginal Credit Optimization (SMCO) assigns sequence-level marginal credit across fixed-size candidate groups using stiffness-matching and binary validity feedback. On the unified benchmark, TrussOrbit covers 100% of the canonical dataset, accelerates single-pass generation by more than sixfold over the fastest external baseline, and achieves leading stiffness-matching accuracy and structural validity among compared models under the same inference-time budget. Ablations confirm that EOTR and SMCO jointly improve structural validity and stiffness-matching accuracy over supervised fine-tuning. The code will be made publicly available upon acceptance.
 
 ---
 
