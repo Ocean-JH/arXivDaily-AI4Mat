@@ -138,7 +138,7 @@ arXiv's API access and attribution requirements.
 
 _No new papers were found in the latest check; showing the most recent additions._
 
-*Last checked: 2026-12-12 19:42:27 (SGT)*
+*Last checked: 2026-12-13 17:25:38 (SGT)*
 
 ### 1. MatterGen2: Inverse design of inorganic materials with up to 100 atoms
 
