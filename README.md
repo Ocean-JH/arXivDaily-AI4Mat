@@ -134,57 +134,39 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (3)
+## New Papers (2)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2026-12-14 17:50:11 (SGT)*
 
-*Last checked: 2026-12-13 17:25:38 (SGT)*
+### 1. Packora: Systematic Design for Generative Molecular Crystal Structure Prediction
 
-### 1. MatterGen2: Inverse design of inorganic materials with up to 100 atoms
+**Authors:** Nayoung Kim, Kiyoung Seong, Sungsoo Ahn
 
-**Authors:** Daniel Zügner, Andrew Fowler, Max Großmann, Daniel de Souza, Bastiaan S. Veeling, Cristiana Diaconu, Arnab Mondal, Yuhyun Cha, Rui Jiao, Yeqi Bai, Fabian L. Thiemann, Rafał Karczewski, Rianne van den Berg, Luigi Carratino, Maik Riechert, Hannes Schulz, Deniz Gunceler, Ryota Tomioka, Roberto Sordillo, Rosa De Rosa, Shoko Ueda, Tian Xie, Claudio Zeni, Robert Pinsler
-
-**Published:** 2026-12-10
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.17224v1
-
-**Link:** [https://arxiv.org/abs/2612.17224v1](https://arxiv.org/abs/2612.17224v1)
-
-**Summary:** Generative models promise to accelerate materials discovery by directly proposing candidates that meet target properties. Yet most existing models struggle to generate stable, symmetric structures with more than 20 atoms, restricting the potential search space. We present MatterGen2, a diffusion model for generating highly symmetric structures with up to 100 atoms that is adaptable to inverse design tasks via iterative fine-tuning. Compared with MatterGen, our model is trained on 3.8 times as many structures and has a more expressive architecture with ten times as many parameters, yet generates structures almost 70 times faster. In contrast to other generative models, MatterGen2 generates structures with more than 20 atoms of which, on average, 20% meet our stability, uniqueness, and novelty criteria. These criteria require symmetry and reduce overcounting of alloys of known structures as novel. We also demonstrate that MatterGen2 explores materials beyond the reach of element substitution by proposing stable structures from more than 8,000 novel structure prototypes. Finally, we show that MatterGen2's performance in unconditional generation transfers to inverse design. When steered towards materials with both a wide band gap and a high dielectric constant, the model generates 260 structures that meet our criteria and satisfy the targets when validated with first-principles calculations. This results in a nine-fold increase over the number of structures we found by screening our training data.
-
----
-
-### 2. Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor
-
-**Authors:** Michael D. Randle, Omar Concepción, Patrick Zellekens, Marti Cabre Crawford, Prateek Kaul, Ambrishkumar J. Devaiya, Jonas Buchhorn, Koji Ishibashi, Thomas Schäpers, Detlev Grützmacher, Norio Kumada, Dan Buca
-
-**Published:** 2026-12-10
-
-**Category:** cond-mat.mes-hall
-
-**ID:** 2612.16474v1
-
-**Link:** [https://arxiv.org/abs/2612.16474v1](https://arxiv.org/abs/2612.16474v1)
-
-**Summary:** Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.
-
----
-
-### 3. TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design
-
-**Authors:** Jingyu Wu, Qibiao Li, Tengyu Luo, Youcheng Cai, Ligang Liu
-
-**Published:** 2026-12-10
+**Published:** 2026-08-27
 
 **Category:** cs.LG
 
-**ID:** 2612.16335v1
+**ID:** 2608.26962v2
 
-**Link:** [https://arxiv.org/abs/2612.16335v1](https://arxiv.org/abs/2612.16335v1)
+**Link:** [https://arxiv.org/abs/2608.26962v2](https://arxiv.org/abs/2608.26962v2)
 
-**Summary:** Inverse design of periodic truss metamaterials maps a target mechanical response to diverse, physically valid unit-cell topologies. Existing sequence representations repeat symmetry-equivalent elements, whereas paired supervision overlooks multiple valid structures matching the same stiffness target. We present TrussOrbit, a structural language model conditioned on nine effective-stiffness components for periodic truss metamaterial inverse design. Its Edge Orbit Truss Representation (EOTR) encodes node geometry and strut connectivity through Pmmm symmetry orbits, shortening autoregressive sequences and lowering invalid generation. A unified data pipeline consolidates four public sources into 1.49 million canonical structures relabeled under a common finite-element protocol. Setwise Marginal Credit Optimization (SMCO) assigns sequence-level marginal credit across fixed-size candidate groups using stiffness-matching and binary validity feedback. On the unified benchmark, TrussOrbit covers 100% of the canonical dataset, accelerates single-pass generation by more than sixfold over the fastest external baseline, and achieves leading stiffness-matching accuracy and structural validity among compared models under the same inference-time budget. Ablations confirm that EOTR and SMCO jointly improve structural validity and stiffness-matching accuracy over supervised fine-tuning. The code will be made publicly available upon acceptance.
+**Summary:** Molecular crystal structure prediction (CSP) is important in pharmaceuticals, agrochemicals, and organic electronics, where subtle differences in molecular conformation and packing can strongly affect material properties. We present Packora, a generative model for molecular CSP that jointly predicts atomic coordinates and the lattice from molecular graphs. To accommodate diverse crystal compositions and available structural information, Packora offers greater conditioning flexibility than existing approaches, accepting any subset of molecular conformers, stereochemical labels, and space-group information while supporting multi-component and organometallic crystals. Beyond this conditioning flexibility, Packora integrates effective design choices for atomistic generative modeling: cacheable pairwise refinement, effective training objectives and numerical solvers, conditioning dropout, and balanced scaling of pairwise and single representations. We also report systematic studies of architecture, training, conditioning, inference, and scaling that we conducted to make the design choices. Finally, we introduce a new evaluation suite for generative molecular CSP that separates generation and ranking, following the CCDC CSP blind test protocol. Packora outperforms baselines in both settings, achieving the highest coverage across all six generation benchmarks, higher experimental-form recovery, lower experimental-form ranks, and faster convergence in ranking.
+
+---
+
+### 2. Multiscale simulations guided advances for all-optical phase-change waveguides
+
+**Authors:** Hanyi Zhang, Wanting Ma, Wen Zhou, Xueqi Xing, Junying Zhang, Tiankuo Huang, Ding Xu, Xiaozhe Wang, Riccardo Mazzarello, En Ma, Jiang-Jing Wang, Wei Zhang
+
+**Published:** 2026-03-19
+
+**Category:** cond-mat.mtrl-sci
+
+**ID:** 2603.18468v3
+
+**Link:** [https://arxiv.org/abs/2603.18468v3](https://arxiv.org/abs/2603.18468v3)
+
+**Summary:** Photonic computing using chalcogenide phase-change materials (PCMs) is under active development for energy-efficient artificial intelligence (AI) applications. A key requirement is to enable as many optically programmable levels per device as possible, while maintaining relatively low optical loss. In this work, we carry out multiscale simulations using density functional theory and finite-difference time-domain methods, proposing a "the shorter the better" strategy to optimize the performance of Sb2Te photonic waveguide devices. Our subsequent experimental characterizations of Sb2Te thin films and optical device measurements fully verify our theoretical predictions, as a shorter Sb2Te thin film deposited on the waveguide indeed provides a better transmission contrast. We reveal the unconventional optical properties of metastable crystalline Sb2Te, and utilize these features for device design, yielding a simultaneous improvement in both the programming window and the optical loss. The number of distinguishable optical states using a single waveguide cell is much improved, while introducing no additional complexity to device engineering. Our work serves as a compelling example of computational material design, which demonstrates the predictive power of multiscale simulations in guiding the design of phase-change photonic devices for enhanced performance.
 
 ---
 
