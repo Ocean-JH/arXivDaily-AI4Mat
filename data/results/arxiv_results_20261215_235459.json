@@ -1,0 +1,56 @@
+[
+  {
+    "authors": [
+      "Shaswat Pathak",
+      "Vardhman Dwivedi",
+      "Albert Linda",
+      "Somnath Bhowmick"
+    ],
+    "base_id": "2612.20764",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.20764v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.20764v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-13T13:37:50+00:00",
+    "short_id": "2612.20764v1",
+    "status": "new",
+    "summary": "The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analytical scaling relation that recovers the established elastic Debye description while providing accurate predictions across chemically diverse materials and agreement with a broad experimental dataset. Guided by these design principles, targeted screening of the Open Quantum Materials Database identifies 23 dynamically stable high Debye temperature compounds (> 1000 K), including transition-metal ceramics and UHTCs. First-principles phonon calculations further reveal that high Debye temperature can coexist with either high or strongly suppressed lattice thermal conductivity, depending on optical phonon contributions and phonon scattering. This phonon diversity underlies a range of extreme thermal and mechanical properties across the predicted materials, including high thermal conductivity, superhardness, phonon glass thermal transport, and thermoelectric functionality. The results establish an interpretable route from macroscopic elastic properties to targeted discovery of materials with extreme vibrational and thermal characteristics.",
+    "title": "Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery",
+    "updated": "2026-12-13T13:37:50+00:00",
+    "url": "https://arxiv.org/abs/2612.20764v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Can Polat",
+      "Mustafa Kurban",
+      "Erchin Serpedin",
+      "Hasan Kurban"
+    ],
+    "base_id": "2612.20220",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "quant-ph"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.20220v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.20220v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-12T20:15:11+00:00",
+    "short_id": "2612.20220v1",
+    "status": "new",
+    "summary": "Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.",
+    "title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
+    "updated": "2026-12-12T20:15:11+00:00",
+    "url": "https://arxiv.org/abs/2612.20220v1",
+    "version": 1
+  }
+]

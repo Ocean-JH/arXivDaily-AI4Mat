@@ -116,63 +116,26 @@
 
         <div id="papers-content">
             <div class="section-heading"><h2 id="latest-papers">Latest papers (2)</h2>
-<p>Checked 2026-12-14 17:50 SGT</p></div>
+<p>Checked 2026-12-15 23:54 SGT</p></div>
 <article class="paper"
-         id="paper-2608.26962"
-         data-paper-id="2608.26962"
-         aria-labelledby="title-paper-2608.26962"
+         id="paper-2612.20764"
+         data-paper-id="2612.20764"
+         aria-labelledby="title-paper-2612.20764"
          tabindex="-1">
     <div class="paper-index" aria-hidden="true">1</div>
     <div class="paper-body">
-        <h3 id="title-paper-2608.26962" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2608.26962v2" target="_blank" rel="noopener noreferrer">Packora: Systematic Design for Generative Molecular Crystal Structure Prediction</a><span class="paper-badge updated">Updated</span></h3>
+        <h3 id="title-paper-2612.20764" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2612.20764v1" target="_blank" rel="noopener noreferrer">Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery</a><span class="paper-badge">New</span></h3>
 
         <dl class="paper-authors">
             <dt>Authors</dt>
-            <dd>Nayoung Kim, Kiyoung Seong, Sungsoo Ahn</dd>
+            <dd>Shaswat Pathak, Vardhman Dwivedi, Albert Linda, Somnath Bhowmick</dd>
         </dl>
 
         <div class="paper-footer">
             <dl class="paper-info">
                 <div class="paper-date">
                     <dt>Published</dt>
-                    <dd><time datetime="2026-08-27">2026-08-27</time></dd>
-                </div>
-                <div class="paper-category">
-                    <dt>Category</dt>
-                    <dd>cs.LG</dd>
-                </div>
-                <div class="paper-id">
-                    <dt>arXiv ID</dt>
-                    <dd>2608.26962v2</dd>
-                </div>
-            </dl>
-            <details class="paper-summary">
-                <summary>Read abstract</summary>
-                <p>Molecular crystal structure prediction (CSP) is important in pharmaceuticals, agrochemicals, and organic electronics, where subtle differences in molecular conformation and packing can strongly affect material properties. We present Packora, a generative model for molecular CSP that jointly predicts atomic coordinates and the lattice from molecular graphs. To accommodate diverse crystal compositions and available structural information, Packora offers greater conditioning flexibility than existing approaches, accepting any subset of molecular conformers, stereochemical labels, and space-group information while supporting multi-component and organometallic crystals. Beyond this conditioning flexibility, Packora integrates effective design choices for atomistic generative modeling: cacheable pairwise refinement, effective training objectives and numerical solvers, conditioning dropout, and balanced scaling of pairwise and single representations. We also report systematic studies of architecture, training, conditioning, inference, and scaling that we conducted to make the design choices. Finally, we introduce a new evaluation suite for generative molecular CSP that separates generation and ranking, following the CCDC CSP blind test protocol. Packora outperforms baselines in both settings, achieving the highest coverage across all six generation benchmarks, higher experimental-form recovery, lower experimental-form ranks, and faster convergence in ranking.</p>
-            </details>
-        </div>
-    </div>
-</article>
-
-<article class="paper"
-         id="paper-2603.18468"
-         data-paper-id="2603.18468"
-         aria-labelledby="title-paper-2603.18468"
-         tabindex="-1">
-    <div class="paper-index" aria-hidden="true">2</div>
-    <div class="paper-body">
-        <h3 id="title-paper-2603.18468" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2603.18468v3" target="_blank" rel="noopener noreferrer">Multiscale simulations guided advances for all-optical phase-change waveguides</a><span class="paper-badge updated">Updated</span></h3>
-
-        <dl class="paper-authors">
-            <dt>Authors</dt>
-            <dd>Hanyi Zhang, Wanting Ma, Wen Zhou, Xueqi Xing, Junying Zhang, Tiankuo Huang, Ding Xu, Xiaozhe Wang, Riccardo Mazzarello, En Ma, Jiang-Jing Wang, Wei Zhang</dd>
-        </dl>
-
-        <div class="paper-footer">
-            <dl class="paper-info">
-                <div class="paper-date">
-                    <dt>Published</dt>
-                    <dd><time datetime="2026-03-19">2026-03-19</time></dd>
+                    <dd><time datetime="2026-12-13">2026-12-13</time></dd>
                 </div>
                 <div class="paper-category">
                     <dt>Category</dt>
@@ -180,12 +143,49 @@
                 </div>
                 <div class="paper-id">
                     <dt>arXiv ID</dt>
-                    <dd>2603.18468v3</dd>
+                    <dd>2612.20764v1</dd>
                 </div>
             </dl>
             <details class="paper-summary">
                 <summary>Read abstract</summary>
-                <p>Photonic computing using chalcogenide phase-change materials (PCMs) is under active development for energy-efficient artificial intelligence (AI) applications. A key requirement is to enable as many optically programmable levels per device as possible, while maintaining relatively low optical loss. In this work, we carry out multiscale simulations using density functional theory and finite-difference time-domain methods, proposing a &quot;the shorter the better&quot; strategy to optimize the performance of Sb2Te photonic waveguide devices. Our subsequent experimental characterizations of Sb2Te thin films and optical device measurements fully verify our theoretical predictions, as a shorter Sb2Te thin film deposited on the waveguide indeed provides a better transmission contrast. We reveal the unconventional optical properties of metastable crystalline Sb2Te, and utilize these features for device design, yielding a simultaneous improvement in both the programming window and the optical loss. The number of distinguishable optical states using a single waveguide cell is much improved, while introducing no additional complexity to device engineering. Our work serves as a compelling example of computational material design, which demonstrates the predictive power of multiscale simulations in guiding the design of phase-change photonic devices for enhanced performance.</p>
+                <p>The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young&#x27;s modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analytical scaling relation that recovers the established elastic Debye description while providing accurate predictions across chemically diverse materials and agreement with a broad experimental dataset. Guided by these design principles, targeted screening of the Open Quantum Materials Database identifies 23 dynamically stable high Debye temperature compounds (&gt; 1000 K), including transition-metal ceramics and UHTCs. First-principles phonon calculations further reveal that high Debye temperature can coexist with either high or strongly suppressed lattice thermal conductivity, depending on optical phonon contributions and phonon scattering. This phonon diversity underlies a range of extreme thermal and mechanical properties across the predicted materials, including high thermal conductivity, superhardness, phonon glass thermal transport, and thermoelectric functionality. The results establish an interpretable route from macroscopic elastic properties to targeted discovery of materials with extreme vibrational and thermal characteristics.</p>
+            </details>
+        </div>
+    </div>
+</article>
+
+<article class="paper"
+         id="paper-2612.20220"
+         data-paper-id="2612.20220"
+         aria-labelledby="title-paper-2612.20220"
+         tabindex="-1">
+    <div class="paper-index" aria-hidden="true">2</div>
+    <div class="paper-body">
+        <h3 id="title-paper-2612.20220" class="paper-title"><a class="paper-link" href="https://arxiv.org/abs/2612.20220v1" target="_blank" rel="noopener noreferrer">Trustworthy materials discovery from machine learning at a fraction of ab initio cost</a><span class="paper-badge">New</span></h3>
+
+        <dl class="paper-authors">
+            <dt>Authors</dt>
+            <dd>Can Polat, Mustafa Kurban, Erchin Serpedin, Hasan Kurban</dd>
+        </dl>
+
+        <div class="paper-footer">
+            <dl class="paper-info">
+                <div class="paper-date">
+                    <dt>Published</dt>
+                    <dd><time datetime="2026-12-12">2026-12-12</time></dd>
+                </div>
+                <div class="paper-category">
+                    <dt>Category</dt>
+                    <dd>cs.LG</dd>
+                </div>
+                <div class="paper-id">
+                    <dt>arXiv ID</dt>
+                    <dd>2612.20220v1</dd>
+                </div>
+            </dl>
+            <details class="paper-summary">
+                <summary>Read abstract</summary>
+                <p>Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.</p>
             </details>
         </div>
     </div>
@@ -195,7 +195,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>Last updated <time datetime="2026-12-14T17:50:11.419864+08:00">2026-12-14 17:50:11 SGT</time></p>
+        <p>Last updated <time datetime="2026-12-15T23:54:59.135386+08:00">2026-12-15 23:54:59 SGT</time></p>
         <p>© 2026 <a href="https://ocean-jh.github.io/"
                               target="_blank"
                               rel="noopener noreferrer">Wang Jianghai</a>
