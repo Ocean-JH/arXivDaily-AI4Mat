@@ -134,9 +134,11 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (2)
+## Latest Papers (2)
 
-*Last checked: 2026-12-15 23:54:59 (SGT)*
+_No new papers were found in the latest check; showing the most recent additions._
+
+*Last checked: 2026-12-16 17:42:25 (SGT)*
 
 ### 1. Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery
 
