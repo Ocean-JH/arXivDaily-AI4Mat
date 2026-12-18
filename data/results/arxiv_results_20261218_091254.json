@@ -1,0 +1,91 @@
+[
+  {
+    "authors": [
+      "Ibrahim Buba Garba",
+      "Frew Gashaw Asefa",
+      "Saadi Chabane",
+      "Abdulgaffar Abdurrazaq",
+      "Abdullahi Lawal",
+      "Abdulsalam Aji Suleiman",
+      "Mukhtar Lawan Adam"
+    ],
+    "base_id": "2612.13390",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cond-mat.other"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.13390v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.13390v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-08T15:43:47+00:00",
+    "short_id": "2612.13390v2",
+    "status": "update",
+    "summary": "Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10 eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$ eV Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.",
+    "title": "Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl2: Competing Phases and Optoelectronic Properties",
+    "updated": "2026-12-16T18:49:22+00:00",
+    "url": "https://arxiv.org/abs/2612.13390v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Adam Lahouari",
+      "Hengyu Zhou",
+      "Nikolaos Galanakis",
+      "Michael Kilgour",
+      "Daisuke Kuroshima",
+      "Jihye Han",
+      "Bart Kahr",
+      "Mark E. Tuckerman",
+      "Alexander G. Shtukenberg",
+      "Jutta Rogal"
+    ],
+    "base_id": "2610.37597",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2610.37597v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2610.37597v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-10-27T17:31:07+00:00",
+    "short_id": "2610.37597v2",
+    "status": "update",
+    "summary": "Polymorphism in molecular crystals presents a major challenge for controlling crystallization. Here, we combine experiment and theory to characterize the polymorph landscape of acridine and investigate its selective control by additives. Melt crystallization experiments resolve the previously unknown structure of form VIII, while topological crystal structure prediction recovers all seven known unsolvated polymorphs with determined crystal structures. Combining a fine-tuned machine-learned interatomic potential with anharmonic free energy calculations reproduces the experimentally observed stability relationships and reveals a shallow free energy landscape. Finally, experimentally observed additive-induced polymorph preferences correlate with mixed-crystal substitutional defect energies and topological similarities between additive and acridine crystal structures. Together, these results provide a comprehensive picture of acridine polymorphism, linking crystal structure, thermodynamic stability, and additive-controlled crystallization.",
+    "title": "The Acridine Polymorph Landscape: Characterization and Selective Control by Additives",
+    "updated": "2026-12-16T17:24:26+00:00",
+    "url": "https://arxiv.org/abs/2610.37597v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Yi-Chun Hung",
+      "Ting-Wei Hsu",
+      "Qimin Yan",
+      "Arun Bansil"
+    ],
+    "base_id": "2612.26931",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "comment": "32 pages, 7 figures, 2 tables",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.26931v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.26931v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-16T16:45:12+00:00",
+    "short_id": "2612.26931v1",
+    "status": "new",
+    "summary": "Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing layer-group symmetries and prescribed structural motifs. We apply 2D-S$^{2}$CG to the CuO$_2$ plane, Lieb lattice, and kagome lattice motifs, identifying over 1,000 structurally valid, unique, and stable candidates through a seven-stage prescreening. Following structural relaxation using machine-learning interatomic potentials, subsequent density functional theory relaxation confirms 70 structures that preserve or even enhance their layer-group symmetry. Band-structure calculations for selected candidates from each motif recover the characteristic expected electronic features associated with the prescribed lattices, while also revealing additional emergent features in some cases, demonstrating the feasibility of symmetry-preserving motif realization in 2D materials. 2D-S$^{2}$CG provides a foundation for future engineering of motif-derived electronic structures, including heterostructures based on the stacking and twisting of 2D layers.",
+    "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+    "updated": "2026-12-16T16:45:12+00:00",
+    "url": "https://arxiv.org/abs/2612.26931v1",
+    "version": 1
+  }
+]

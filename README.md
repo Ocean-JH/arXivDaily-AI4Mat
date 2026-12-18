@@ -134,41 +134,55 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (2)
+## New Papers (3)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2026-12-18 09:12:54 (SGT)*
 
-*Last checked: 2026-12-17 10:01:31 (SGT)*
+### 1. Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl2: Competing Phases and Optoelectronic Properties
 
-### 1. Explainable Learning of Debye Temperature for Physics-Guided Materials Discovery
+**Authors:** Ibrahim Buba Garba, Frew Gashaw Asefa, Saadi Chabane, Abdulgaffar Abdurrazaq, Abdullahi Lawal, Abdulsalam Aji Suleiman, Mukhtar Lawan Adam
 
-**Authors:** Shaswat Pathak, Vardhman Dwivedi, Albert Linda, Somnath Bhowmick
-
-**Published:** 2026-12-13
+**Published:** 2026-12-08
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.20764v1
+**ID:** 2612.13390v2
 
-**Link:** [https://arxiv.org/abs/2612.20764v1](https://arxiv.org/abs/2612.20764v1)
+**Link:** [https://arxiv.org/abs/2612.13390v2](https://arxiv.org/abs/2612.13390v2)
 
-**Summary:** The Debye temperature provides a characteristic energy scale for lattice dynamics and is linked to a wide range of thermodynamic and transport phenomena. Here, we develop an interpretable machine learning framework to identify the material descriptors governing Debye temperature and translate these relationships into quantitative design principles. Using data from more than 11000 inorganic compounds, partial least squares regression first reduces more than 20 material properties to four governing descriptors: the shear modulus, Young's modulus, atomic volume, and density. The compact set enables symbolic regression using SISSO to yield an analytical scaling relation that recovers the established elastic Debye description while providing accurate predictions across chemically diverse materials and agreement with a broad experimental dataset. Guided by these design principles, targeted screening of the Open Quantum Materials Database identifies 23 dynamically stable high Debye temperature compounds (&gt; 1000 K), including transition-metal ceramics and UHTCs. First-principles phonon calculations further reveal that high Debye temperature can coexist with either high or strongly suppressed lattice thermal conductivity, depending on optical phonon contributions and phonon scattering. This phonon diversity underlies a range of extreme thermal and mechanical properties across the predicted materials, including high thermal conductivity, superhardness, phonon glass thermal transport, and thermoelectric functionality. The results establish an interpretable route from macroscopic elastic properties to targeted discovery of materials with extreme vibrational and thermal characteristics.
+**Summary:** Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10 eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$ eV Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.
 
 ---
 
-### 2. Trustworthy materials discovery from machine learning at a fraction of ab initio cost
+### 2. The Acridine Polymorph Landscape: Characterization and Selective Control by Additives
 
-**Authors:** Can Polat, Mustafa Kurban, Erchin Serpedin, Hasan Kurban
+**Authors:** Adam Lahouari, Hengyu Zhou, Nikolaos Galanakis, Michael Kilgour, Daisuke Kuroshima, Jihye Han, Bart Kahr, Mark E. Tuckerman, Alexander G. Shtukenberg, Jutta Rogal
 
-**Published:** 2026-12-12
+**Published:** 2026-10-27
 
-**Category:** cs.LG
+**Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.20220v1
+**ID:** 2610.37597v2
 
-**Link:** [https://arxiv.org/abs/2612.20220v1](https://arxiv.org/abs/2612.20220v1)
+**Link:** [https://arxiv.org/abs/2610.37597v2](https://arxiv.org/abs/2610.37597v2)
 
-**Summary:** Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce AuditMatML, an adaptive conformal framework combining pilot-guided screening with a fresh target-pool audit to control the false discovery rate (FDR). Across an evaluation spanning 1.27 million candidate entries in crystals, catalysts, frameworks, molecules and proteins, AuditMatML achieved state-of-the-art performance in comparison with ten alternatives, attaining the highest mean certified recall among FDR-controlling procedures and reaching 97.7-100% of empirical oracle-screen recall. By accounting for competing crystal phases and differences in energy references, AuditMatML connects statistical error control to reliable stability assessment. In a campaign evaluating crystal structures predicted by GNoME, AuditMatML confirmed 335 previously unverified stable crystals versus 21 for historical-prior screening, with the audit accounting for 17% of total audit-and-verification compute, enabling reliable AI-driven discovery.
+**Summary:** Polymorphism in molecular crystals presents a major challenge for controlling crystallization. Here, we combine experiment and theory to characterize the polymorph landscape of acridine and investigate its selective control by additives. Melt crystallization experiments resolve the previously unknown structure of form VIII, while topological crystal structure prediction recovers all seven known unsolvated polymorphs with determined crystal structures. Combining a fine-tuned machine-learned interatomic potential with anharmonic free energy calculations reproduces the experimentally observed stability relationships and reveals a shallow free energy landscape. Finally, experimentally observed additive-induced polymorph preferences correlate with mixed-crystal substitutional defect energies and topological similarities between additive and acridine crystal structures. Together, these results provide a comprehensive picture of acridine polymorphism, linking crystal structure, thermodynamic stability, and additive-controlled crystallization.
+
+---
+
+### 3. 2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design
+
+**Authors:** Yi-Chun Hung, Ting-Wei Hsu, Qimin Yan, Arun Bansil
+
+**Published:** 2026-12-16
+
+**Category:** cond-mat.mtrl-sci
+
+**ID:** 2612.26931v1
+
+**Link:** [https://arxiv.org/abs/2612.26931v1](https://arxiv.org/abs/2612.26931v1)
+
+**Summary:** Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing layer-group symmetries and prescribed structural motifs. We apply 2D-S$^{2}$CG to the CuO$_2$ plane, Lieb lattice, and kagome lattice motifs, identifying over 1,000 structurally valid, unique, and stable candidates through a seven-stage prescreening. Following structural relaxation using machine-learning interatomic potentials, subsequent density functional theory relaxation confirms 70 structures that preserve or even enhance their layer-group symmetry. Band-structure calculations for selected candidates from each motif recover the characteristic expected electronic features associated with the prescribed lattices, while also revealing additional emergent features in some cases, demonstrating the feasibility of symmetry-preserving motif realization in 2D materials. 2D-S$^{2}$CG provides a foundation for future engineering of motif-derived electronic structures, including heterostructures based on the stacking and twisting of 2D layers.
 
 ---
 
