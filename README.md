@@ -134,55 +134,23 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (3)
+## New Papers (1)
 
-*Last checked: 2026-12-18 09:12:54 (SGT)*
+*Last checked: 2026-12-19 09:00:30 (SGT)*
 
-### 1. Machine-Learning-Accelerated Crystal Structure Prediction of the Chalcohalide CuBiSeCl2: Competing Phases and Optoelectronic Properties
+### 1. InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals
 
-**Authors:** Ibrahim Buba Garba, Frew Gashaw Asefa, Saadi Chabane, Abdulgaffar Abdurrazaq, Abdullahi Lawal, Abdulsalam Aji Suleiman, Mukhtar Lawan Adam
+**Authors:** Xin-De Wang, Ze-Feng Gao, Zhong-Yi Lu
 
-**Published:** 2026-12-08
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.13390v2
-
-**Link:** [https://arxiv.org/abs/2612.13390v2](https://arxiv.org/abs/2612.13390v2)
-
-**Summary:** Metal chalcohalides are emerging as lead-free absorber materials for optoelectronic applications owing to their tunable band gaps and chemical stability. In mixed-cation systems such as CuBiSeCl$_2$, the stereo chemically active Bi$^{3+}$ lone pair and Cu$^{+}$ delocalisation make many local coordination environments energetically accessible, resulting in a complex and largely unexplored polymorph landscape. Here we combine symmetry-constrained random crystal structure prediction (CSP) using a foundation machine-learning interatomic potential with density functional theory validation to map this landscape for the recently synthesized CuBiSeCl$_2$. This framework recovers the experimental $Pnma$ phase and identifies eight previously unreported low-energy polymorphs within 100~meV/atom. Among these, the $Cmc2_1$ and $P2_12_12_1$ phases with direct, and indirect band gaps of 1.22 and 1.10 eV, respectively, with symmetry-allowed band-edge transitions, and optical absorption in the visible range, making them promising photovoltaic absorber candidates. The polar $P3m1$ phase shows sizable Rashba spin splitting at both the valence and conduction band edges, with sizeable $α_R = 1.71$ eV Å at the VBM, suggesting potential for spintronic applications. These results demonstrate that machine-learning-accelerated structure prediction can efficiently uncover functional chalcohalide polymorphs for optoelectronic and spintronic applications.
-
----
-
-### 2. The Acridine Polymorph Landscape: Characterization and Selective Control by Additives
-
-**Authors:** Adam Lahouari, Hengyu Zhou, Nikolaos Galanakis, Michael Kilgour, Daisuke Kuroshima, Jihye Han, Bart Kahr, Mark E. Tuckerman, Alexander G. Shtukenberg, Jutta Rogal
-
-**Published:** 2026-10-27
+**Published:** 2026-12-04
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2610.37597v2
+**ID:** 2612.07421v3
 
-**Link:** [https://arxiv.org/abs/2610.37597v2](https://arxiv.org/abs/2610.37597v2)
+**Link:** [https://arxiv.org/abs/2612.07421v3](https://arxiv.org/abs/2612.07421v3)
 
-**Summary:** Polymorphism in molecular crystals presents a major challenge for controlling crystallization. Here, we combine experiment and theory to characterize the polymorph landscape of acridine and investigate its selective control by additives. Melt crystallization experiments resolve the previously unknown structure of form VIII, while topological crystal structure prediction recovers all seven known unsolvated polymorphs with determined crystal structures. Combining a fine-tuned machine-learned interatomic potential with anharmonic free energy calculations reproduces the experimentally observed stability relationships and reveals a shallow free energy landscape. Finally, experimentally observed additive-induced polymorph preferences correlate with mixed-crystal substitutional defect energies and topological similarities between additive and acridine crystal structures. Together, these results provide a comprehensive picture of acridine polymorphism, linking crystal structure, thermodynamic stability, and additive-controlled crystallization.
-
----
-
-### 3. 2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design
-
-**Authors:** Yi-Chun Hung, Ting-Wei Hsu, Qimin Yan, Arun Bansil
-
-**Published:** 2026-12-16
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.26931v1
-
-**Link:** [https://arxiv.org/abs/2612.26931v1](https://arxiv.org/abs/2612.26931v1)
-
-**Summary:** Structural motifs and crystalline symmetry play a central role in determining electronic properties of quantum materials, yet systematically realizing prescribed motifs with compatible symmetries in experimentally viable two-dimensional (2D) crystals remains challenging. In this connection, we discuss our Structural and Symmetry-constrained Two-Dimensional Crystal Generation (2D-S$^{2}$CG) framework, which is a diffusion-based scheme that generates 2D crystals while simultaneously enforcing layer-group symmetries and prescribed structural motifs. We apply 2D-S$^{2}$CG to the CuO$_2$ plane, Lieb lattice, and kagome lattice motifs, identifying over 1,000 structurally valid, unique, and stable candidates through a seven-stage prescreening. Following structural relaxation using machine-learning interatomic potentials, subsequent density functional theory relaxation confirms 70 structures that preserve or even enhance their layer-group symmetry. Band-structure calculations for selected candidates from each motif recover the characteristic expected electronic features associated with the prescribed lattices, while also revealing additional emergent features in some cases, demonstrating the feasibility of symmetry-preserving motif realization in 2D materials. 2D-S$^{2}$CG provides a foundation for future engineering of motif-derived electronic structures, including heterostructures based on the stacking and twisting of 2D layers.
+**Summary:** Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.
 
 ---
 

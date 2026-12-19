@@ -1,0 +1,28 @@
+[
+  {
+    "authors": [
+      "Xin-De Wang",
+      "Ze-Feng Gao",
+      "Zhong-Yi Lu"
+    ],
+    "base_id": "2612.07421",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.07421v3",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.07421v3",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-04T12:58:42+00:00",
+    "short_id": "2612.07421v3",
+    "status": "update",
+    "summary": "Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.",
+    "title": "InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals",
+    "updated": "2026-12-17T08:06:36+00:00",
+    "url": "https://arxiv.org/abs/2612.07421v3",
+    "version": 3
+  }
+]
