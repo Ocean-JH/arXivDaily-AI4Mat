@@ -138,7 +138,7 @@ arXiv's API access and attribution requirements.
 
 _No new papers were found in the latest check; showing the most recent additions._
 
-*Last checked: 2026-12-20 08:28:21 (SGT)*
+*Last checked: 2026-12-21 08:55:00 (SGT)*
 
 ### 1. InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals
 
