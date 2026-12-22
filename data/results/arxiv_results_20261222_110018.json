@@ -1,0 +1,53 @@
+[
+  {
+    "authors": [
+      "Hengwei Luan",
+      "Ying Li",
+      "Hengtong Bu"
+    ],
+    "base_id": "2612.31364",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "15 pages, 3 figures, 2 tables",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.31364v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.31364v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-19T16:38:28+00:00",
+    "short_id": "2612.31364v1",
+    "status": "new",
+    "summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a château fort and give the experimental sciences lasting significance against the impact of AI.",
+    "title": "AI-resistance of materials science: the château fort in the AI era",
+    "updated": "2026-12-19T16:38:28+00:00",
+    "url": "https://arxiv.org/abs/2612.31364v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Haowei Hua",
+      "Wanyu Lin"
+    ],
+    "base_id": "2612.31873",
+    "categories": [
+      "cs.CE",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.31873v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.31873v1",
+    "primary_category": "cs.CE",
+    "published": "2026-12-19T03:07:43+00:00",
+    "short_id": "2612.31873v1",
+    "status": "new",
+    "summary": "Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source distribution that enables elemental family control through source selection. We further incorporate symmetry-constrained geometric modeling and group averaging to preserve the prescribed crystallographic symmetry throughout generation. FamilySpaceV2 integrates these two mechanisms into a unified framework, enabling flexible composition and structure control without additional model training or guidance. Experiments on MP-20 and MPTS-52 demonstrate competitive crystal generation performance, while comparisons with existing controllable generative models demonstrate superior performance in joint composition and structure control. Code is available at https://github.com/hhw11/FamilySpaceV2",
+    "title": "FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation",
+    "updated": "2026-12-19T03:07:43+00:00",
+    "url": "https://arxiv.org/abs/2612.31873v1",
+    "version": 1
+  }
+]

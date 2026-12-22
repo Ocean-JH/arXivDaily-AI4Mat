@@ -134,25 +134,39 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (1)
+## New Papers (2)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2026-12-22 11:00:18 (SGT)*
 
-*Last checked: 2026-12-21 08:55:00 (SGT)*
+### 1. AI-resistance of materials science: the château fort in the AI era
 
-### 1. InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals
+**Authors:** Hengwei Luan, Ying Li, Hengtong Bu
 
-**Authors:** Xin-De Wang, Ze-Feng Gao, Zhong-Yi Lu
+**Published:** 2026-12-19
 
-**Published:** 2026-12-04
+**Category:** cs.AI
 
-**Category:** cond-mat.mtrl-sci
+**ID:** 2612.31364v1
 
-**ID:** 2612.07421v3
+**Link:** [https://arxiv.org/abs/2612.31364v1](https://arxiv.org/abs/2612.31364v1)
 
-**Link:** [https://arxiv.org/abs/2612.07421v3](https://arxiv.org/abs/2612.07421v3)
+**Summary:** Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a château fort and give the experimental sciences lasting significance against the impact of AI.
 
-**Summary:** Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. We present InvDesTool, an open-source Python toolkit for composition-based crystal structure prediction and de novo generation. It validates user-defined cases, allocates a candidate budget, and dispatches sampling to the configured backend environment. The toolkit links exported structures and unsuccessful attempts to the original inputs and effective sampling settings. In a Ti$_2$O$_4$ study, all three generators recover rutile and DiffCSP also recovers anatase. In de novo generation, DiffCSP and CrystalFlow each export 32 structures from a shared dataset with three specified cell sizes. A pressure-conditioned SiO$_2$ example yields smaller cell volumes per atom at a target pressure of 50~GPa than at 0~GPa.
+---
+
+### 2. FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation
+
+**Authors:** Haowei Hua, Wanyu Lin
+
+**Published:** 2026-12-19
+
+**Category:** cs.CE
+
+**ID:** 2612.31873v1
+
+**Link:** [https://arxiv.org/abs/2612.31873v1](https://arxiv.org/abs/2612.31873v1)
+
+**Summary:** Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source distribution that enables elemental family control through source selection. We further incorporate symmetry-constrained geometric modeling and group averaging to preserve the prescribed crystallographic symmetry throughout generation. FamilySpaceV2 integrates these two mechanisms into a unified framework, enabling flexible composition and structure control without additional model training or guidance. Experiments on MP-20 and MPTS-52 demonstrate competitive crystal generation performance, while comparisons with existing controllable generative models demonstrate superior performance in joint composition and structure control. Code is available at https://github.com/hhw11/FamilySpaceV2
 
 ---
 
