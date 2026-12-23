@@ -1,0 +1,83 @@
+[
+  {
+    "authors": [
+      "Junfeng Qiao",
+      "Giovanni Pizzi",
+      "Nicola Marzari"
+    ],
+    "base_id": "2612.34988",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.comp-ph"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.34988v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.34988v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-21T15:13:26+00:00",
+    "short_id": "2612.34988v1",
+    "status": "new",
+    "summary": "Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.",
+    "title": "Charting the electronic structure of experimentally known inorganic crystals",
+    "updated": "2026-12-21T15:13:26+00:00",
+    "url": "https://arxiv.org/abs/2612.34988v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Ke-Xin Pang",
+      "Ze-Feng Gao",
+      "Yan Gao",
+      "Zhong-Yi Lu"
+    ],
+    "base_id": "2610.38195",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "12 pages, 3 figures, 1 dataset profile table. Revised dataset and expanded phonon benchmarks. Supplementary Information is not included in this version",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2610.38195v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2610.38195v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-10-28T02:41:14+00:00",
+    "short_id": "2610.38195v2",
+    "status": "update",
+    "summary": "Large-scale crystal databases have transformed materials discovery by making millions of structures and thermodynamic properties accessible to materials informatics. Yet dynamical stability remains sparsely characterized at a comparable scale because its evaluation is substantially more computationally demanding than conventional structure and energy calculations. This mismatch creates a critical gap between the rapidly expanding crystal-structure space and the physical information available for materials research and machine learning. Here we introduce Crystoria, a large-scale crystal dataset designed to bring dynamical stability to the scale of modern materials data. We construct Crystoria by systematically curating low-energy and metastable inorganic crystals, standardizing their structural identities, and combining machine-learning-accelerated structural relaxation with phonon-based dynamical screening. The resulting dataset contains 2,518,716 crystal structures, spanning 89 elements, 208 of the 230 space groups, and primitive cells containing 1-48 atoms. Among them, 1,733,459 structures (68.82%) are classified as dynamically stable, revealing substantial variation in dynamical stability across chemical and crystallographic space. By bringing dynamical stability to the scale of millions of crystal structures, Crystoria provides a physically grounded foundation for materials artificial intelligence (AI) and enables systematic exploration of the dynamical crystal landscape.",
+    "title": "Crystoria: A Large-Scale Crystal Dataset Linking Thermodynamic and Dynamical Stability for Materials AI",
+    "updated": "2026-12-21T06:57:46+00:00",
+    "url": "https://arxiv.org/abs/2610.38195v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Jiaqi Wan",
+      "Zhennan Zhang",
+      "Haoting Zhang",
+      "Junjie Wang",
+      "Jian Sun"
+    ],
+    "base_id": "2612.33361",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "comment": "35 pages (including Supplementary Information), 5 figures (3 main, 2 supplementary), 11 tables (3 main, 8 supplementary)",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.33361v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.33361v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-20T15:03:19+00:00",
+    "short_id": "2612.33361v1",
+    "status": "new",
+    "summary": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.",
+    "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+    "updated": "2026-12-20T15:03:19+00:00",
+    "url": "https://arxiv.org/abs/2612.33361v1",
+    "version": 1
+  }
+]

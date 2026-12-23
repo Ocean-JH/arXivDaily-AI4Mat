@@ -134,39 +134,55 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (2)
+## New Papers (3)
 
-*Last checked: 2026-12-22 11:00:18 (SGT)*
+*Last checked: 2026-12-23 09:57:15 (SGT)*
 
-### 1. AI-resistance of materials science: the château fort in the AI era
+### 1. Charting the electronic structure of experimentally known inorganic crystals
 
-**Authors:** Hengwei Luan, Ying Li, Hengtong Bu
+**Authors:** Junfeng Qiao, Giovanni Pizzi, Nicola Marzari
 
-**Published:** 2026-12-19
+**Published:** 2026-12-21
 
-**Category:** cs.AI
+**Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.31364v1
+**ID:** 2612.34988v1
 
-**Link:** [https://arxiv.org/abs/2612.31364v1](https://arxiv.org/abs/2612.31364v1)
+**Link:** [https://arxiv.org/abs/2612.34988v1](https://arxiv.org/abs/2612.34988v1)
 
-**Summary:** Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials science, however, AI has primarily accelerated screening and candidate proposal rather than resolving general fundamental problems, and its future role remains uncertain. In this work, we introduce the AI-resistance to describe problems in materials science that no known algorithm is guaranteed to solve every instance in polynomial steps, including AI. Although AI could exploit massive computing power, it may nonetheless be insufficient or not cost-effective to solve a broad class of fundamental problems in materials science, whereas experiments are not limited by computational complexity. Then, seven such AI-resistant problems are summarized, including multi-electron interactions, Ising model, atomic cluster optimization, crystal structure prediction, structure reconstruction, polymer conformation, and composition and processing parameters optimization. These problems are across electronic, atomic and macroscopic scales, indicating the wide span of AI-resistance in materials science. Further, the implications of AI-resistance for experiments and AI for materials science are discussed. AI-resistance may function like a château fort and give the experimental sciences lasting significance against the impact of AI.
+**Summary:** Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.
 
 ---
 
-### 2. FamilySpaceV2: Joint Composition and Structure Control for Crystal Generation
+### 2. Crystoria: A Large-Scale Crystal Dataset Linking Thermodynamic and Dynamical Stability for Materials AI
 
-**Authors:** Haowei Hua, Wanyu Lin
+**Authors:** Ke-Xin Pang, Ze-Feng Gao, Yan Gao, Zhong-Yi Lu
 
-**Published:** 2026-12-19
+**Published:** 2026-10-28
 
-**Category:** cs.CE
+**Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.31873v1
+**ID:** 2610.38195v2
 
-**Link:** [https://arxiv.org/abs/2612.31873v1](https://arxiv.org/abs/2612.31873v1)
+**Link:** [https://arxiv.org/abs/2610.38195v2](https://arxiv.org/abs/2610.38195v2)
 
-**Summary:** Material properties depend on both chemical composition and crystal structure, making joint control of these two aspects important for targeted materials discovery. However, existing generative models primarily focus on either composition or structure control, while their joint control remains relatively underexplored. In this work, we propose FamilySpaceV2, a flow matching framework for joint composition and structure control. We first observe that atomic species representations in different crystal generative models exhibit strong local agreement in elemental family membership. Motivated by this observation, we construct a multi-source distribution that enables elemental family control through source selection. We further incorporate symmetry-constrained geometric modeling and group averaging to preserve the prescribed crystallographic symmetry throughout generation. FamilySpaceV2 integrates these two mechanisms into a unified framework, enabling flexible composition and structure control without additional model training or guidance. Experiments on MP-20 and MPTS-52 demonstrate competitive crystal generation performance, while comparisons with existing controllable generative models demonstrate superior performance in joint composition and structure control. Code is available at https://github.com/hhw11/FamilySpaceV2
+**Summary:** Large-scale crystal databases have transformed materials discovery by making millions of structures and thermodynamic properties accessible to materials informatics. Yet dynamical stability remains sparsely characterized at a comparable scale because its evaluation is substantially more computationally demanding than conventional structure and energy calculations. This mismatch creates a critical gap between the rapidly expanding crystal-structure space and the physical information available for materials research and machine learning. Here we introduce Crystoria, a large-scale crystal dataset designed to bring dynamical stability to the scale of modern materials data. We construct Crystoria by systematically curating low-energy and metastable inorganic crystals, standardizing their structural identities, and combining machine-learning-accelerated structural relaxation with phonon-based dynamical screening. The resulting dataset contains 2,518,716 crystal structures, spanning 89 elements, 208 of the 230 space groups, and primitive cells containing 1-48 atoms. Among them, 1,733,459 structures (68.82%) are classified as dynamically stable, revealing substantial variation in dynamical stability across chemical and crystallographic space. By bringing dynamical stability to the scale of millions of crystal structures, Crystoria provides a physically grounded foundation for materials artificial intelligence (AI) and enables systematic exploration of the dynamical crystal landscape.
+
+---
+
+### 3. Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery
+
+**Authors:** Jiaqi Wan, Zhennan Zhang, Haoting Zhang, Junjie Wang, Jian Sun
+
+**Published:** 2026-12-20
+
+**Category:** cond-mat.mtrl-sci
+
+**ID:** 2612.33361v1
+
+**Link:** [https://arxiv.org/abs/2612.33361v1](https://arxiv.org/abs/2612.33361v1)
+
+**Summary:** Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.
 
 ---
 
