@@ -134,55 +134,23 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (3)
+## New Papers (1)
 
-*Last checked: 2026-12-23 09:57:15 (SGT)*
+*Last checked: 2026-12-24 19:29:52 (SGT)*
 
-### 1. Charting the electronic structure of experimentally known inorganic crystals
+### 1. Physics-Informed and Knowledge-Driven Generative AI for Autonomous Discovery of Porous Oxide Energy Materials: Opportunities and Challenges
 
-**Authors:** Junfeng Qiao, Giovanni Pizzi, Nicola Marzari
+**Authors:** Dibakar Datta
 
-**Published:** 2026-12-21
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.34988v1
-
-**Link:** [https://arxiv.org/abs/2612.34988v1](https://arxiv.org/abs/2612.34988v1)
-
-**Summary:** Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.
-
----
-
-### 2. Crystoria: A Large-Scale Crystal Dataset Linking Thermodynamic and Dynamical Stability for Materials AI
-
-**Authors:** Ke-Xin Pang, Ze-Feng Gao, Yan Gao, Zhong-Yi Lu
-
-**Published:** 2026-10-28
+**Published:** 2026-08-03
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2610.38195v2
+**ID:** 2608.02858v3
 
-**Link:** [https://arxiv.org/abs/2610.38195v2](https://arxiv.org/abs/2610.38195v2)
+**Link:** [https://arxiv.org/abs/2608.02858v3](https://arxiv.org/abs/2608.02858v3)
 
-**Summary:** Large-scale crystal databases have transformed materials discovery by making millions of structures and thermodynamic properties accessible to materials informatics. Yet dynamical stability remains sparsely characterized at a comparable scale because its evaluation is substantially more computationally demanding than conventional structure and energy calculations. This mismatch creates a critical gap between the rapidly expanding crystal-structure space and the physical information available for materials research and machine learning. Here we introduce Crystoria, a large-scale crystal dataset designed to bring dynamical stability to the scale of modern materials data. We construct Crystoria by systematically curating low-energy and metastable inorganic crystals, standardizing their structural identities, and combining machine-learning-accelerated structural relaxation with phonon-based dynamical screening. The resulting dataset contains 2,518,716 crystal structures, spanning 89 elements, 208 of the 230 space groups, and primitive cells containing 1-48 atoms. Among them, 1,733,459 structures (68.82%) are classified as dynamically stable, revealing substantial variation in dynamical stability across chemical and crystallographic space. By bringing dynamical stability to the scale of millions of crystal structures, Crystoria provides a physically grounded foundation for materials artificial intelligence (AI) and enables systematic exploration of the dynamical crystal landscape.
-
----
-
-### 3. Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery
-
-**Authors:** Jiaqi Wan, Zhennan Zhang, Haoting Zhang, Junjie Wang, Jian Sun
-
-**Published:** 2026-12-20
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.33361v1
-
-**Link:** [https://arxiv.org/abs/2612.33361v1](https://arxiv.org/abs/2612.33361v1)
-
-**Summary:** Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.
+**Summary:** The discovery of next-generation energy-storage materials is increasingly limited by the complexity of the underlying design problem rather than by computational capability alone. Porous transition-metal oxides represent a particularly challenging class of battery materials because their performance emerges from coupled interactions among crystal chemistry, pore architecture, ion transport, electrochemistry, electro-chemo-mechanics, synthesis, manufacturing, and battery-system operation. Recent advances in generative artificial intelligence (AI) have demonstrated remarkable capabilities for generating chemically plausible crystal structures. However, current approaches remain largely focused on crystallographic validity and thermodynamic stability. This perspective presents a roadmap for advancing generative AI beyond crystal generation toward physics-informed, application-aware, and synthesis-aware inverse design. Using porous oxide electrodes as a representative materials platform, we propose a seven-tier physics-informed inverse-design framework integrating chemistry, thermodynamics, transport, electrochemistry, durability, cell compatibility, and manufacturability. We further identify the "Missing Data Problem" as a fundamental bottleneck limiting application-aware AI and introduce an autonomous knowledge-generation framework supported by a Porous Oxide Energy Materials Ontology and a continuously evolving "Knowledge Base". Together, these concepts establish the foundation for Synthesis-Aware, Closed-Loop Autonomous Discovery, providing a general framework for AI-enabled autonomous materials discovery across energy-storage materials and other functional materials.
 
 ---
 
