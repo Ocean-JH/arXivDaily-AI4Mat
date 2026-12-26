@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-24T19:29:52+08:00",
+  "generated_at": "2026-12-26T10:01:10.606711+08:00",
   "papers": [
+    {
+      "anchor": "paper-2612.41067",
+      "authors": [
+        "Hanyu Gao",
+        "Bin Cao",
+        "Chenlin Chai",
+        "Qiang Liu"
+      ],
+      "base_id": "2612.41067",
+      "categories": [
+        "cs.LG",
+        "cond-mat.mtrl-sci",
+        "cs.AI"
+      ],
+      "id": "2612.41067v1",
+      "page": 1,
+      "primary_category": "cs.LG",
+      "published": "2026-12-24T14:43:06+00:00",
+      "summary": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.",
+      "title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion"
+    },
+    {
+      "anchor": "paper-2612.40808",
+      "authors": [
+        "Gianluca Balestra",
+        "Sergio Balestrieri",
+        "Laura Polimeno",
+        "David Maria Tobaldi",
+        "Iolena Tarantini",
+        "Massimo Cuscunà",
+        "Gianluigi Zito",
+        "Marco Esposito"
+      ],
+      "base_id": "2612.40808",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mtrl-sci"
+      ],
+      "id": "2612.40808v1",
+      "page": 1,
+      "primary_category": "physics.optics",
+      "published": "2026-12-24T11:25:02+00:00",
+      "summary": "Helicity-selective radiation zeros associated with quasi-bound states in the continuum (qBICs) are often engineered in particular geometries, whereas predictive control over their momentum-space trajectories and the extent of chiral radiation remains challenging. Here, we develop a symmetry-guided analytical inverse-design framework based on the simple radiation zeros and the momentum- and asymmetry-dependent leakage laws of parent BIC states. Crossing a simple zero reverses the complex radiation phase by \\ensuremathπ; in a phase-compatible common-pole TE/TM pair, this enables opposite quadrature relations at reciprocal momenta. In-plane asymmetry controls radiative-amplitude balance, while out-of-plane slant shifts the zero and thereby displaces the helicity-selective points. We implement this strategy in a monolithic silver metasurface containing three-dimensional nanohelical apertures. The geometry hybridizes otherwise polarization-separated resonances, producing common-pole radiation amplitudes and extended regions of complementary circular radiation. A multimode Hamiltonian and complex radiation operator, tested against full-wave simulations, Jones-matrix analysis and angle-resolved spectroscopy, separate photonic band hybridization from coherent leakage interference. Spectral alignment with the A-exciton of monolayer WS\\ensuremath{_2} transfers the engineered helicity--momentum texture to room-temperature photoluminescence, producing momentum-locked circular emission with local dissymmetry approaching the theoretical limit of 2. These results establish symmetry-derived radiation laws as a route to controlling chiral-domain extent, radiative loss and valley-linked light--matter interactions over extended energy--momentum regions.",
+      "title": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission"
+    },
     {
       "anchor": "paper-2612.34988",
       "authors": [
@@ -35,11 +80,11 @@
         "cs.LG",
         "physics.comp-ph"
       ],
-      "id": "2612.33361v1",
+      "id": "2612.33361v2",
       "page": 1,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-12-20T15:03:19+00:00",
-      "summary": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework that decouples crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules, using feature-wise linear modulation (FiLM) and cross-attention to unify crystal structure prediction and bandgap-guided design. Given composition alone, StageCrystal (about 65 M parameters, under one-third the size of 200 M-scale autoregressive baselines) exceeds an 80% match rate across 20 candidates on MP-20, outperforming 200 M-scale counterparts. For 3.0 eV wide-bandgap discovery, StageCrystal (about 42 M parameters) achieves a 6.3% overall yield of stability-, novelty-, and first-principles-verified target candidates. Ablations confirm that lattice FiLM conditioning and coordinate cross-attention drive these gains, establishing dependency-aware modular decoupling as a compact paradigm for crystal generation.",
+      "summary": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework decoupling crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules connected by feature-wise linear modulation (FiLM) and cross-attention, enabling targeted single-module upgrades across tasks. Bottleneck analysis shows that lattice prediction is the primary factor limiting structure recovery; replacing the lattice head with conditional flow matching yields StageCrystal-Flow (68.10 M parameters, roughly one-third the size of 200 M-scale baselines), exceeding an 82% 20-candidate match rate on MP-20 with markedly lower geometric error. For 3.0 eV wide-band-gap design, a 41.89 M configuration achieves a 6.3% yield of stability-, novelty-, and first-principles-verified candidates.",
       "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery"
     },
     {
@@ -814,7 +859,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2611.13611v2",
-      "page": 1,
+      "page": 2,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-11-10T05:40:10+00:00",
       "summary": "Mixed-anion lithium oxychlorides exhibit high Li conductivity, but the relationship between oxygen content, structural framework, and Li-ion transport remains unclear. Here, crystal structure prediction and molecular dynamics simulations with machine-learning interatomic potentials are used to examine $\\mathrm{Li}_yM\\mathrm{O}_x\\mathrm{Cl}_{6-2x}$ ($M$ = Nb and Ta [Group 5] and $M$ = Ti, Zr, and Hf [Group 4]). Increasing oxygen content changes isolated chloride-rich polyhedra into one-dimensional chains and subsequently more highly connected two- and three-dimensional frameworks. In the Group 5 series, fast Li diffusion occurs over $x \\approx 0.67$--1.5, where the Li sites form a three-dimensional percolating network. Potential of mean force maps and nudged elastic band calculations reveal that fast Li-ion transport requires a low-dimensional framework supporting long-range migration through undercoordinated Li sites with low barriers, together with similar energies across Li sites. Finally, we perform fine-grid compositional search, which identifies $\\mathrm{LiNbO}_{0.67}\\mathrm{Cl}_{4.67}$, $\\mathrm{LiTaO}_{0.75}\\mathrm{Cl}_{4.5}$, $\\mathrm{LiNbO}_{1.5}\\mathrm{Cl}_3$, and $\\mathrm{LiTaO}_{1.5}\\mathrm{Cl}_3$ as stable candidates with predicted room-temperature self-diffusivities of up to $\\sim 10^{-6}\\,\\mathrm{cm}^2/\\mathrm{s}$. These findings establish how oxygen content controls framework and Li-ion transport, guiding the design of lithium oxyhalide electrolytes.",
@@ -840,7 +885,7 @@
         "cs.AI"
       ],
       "id": "2611.10380v2",
-      "page": 1,
+      "page": 2,
       "primary_category": "cs.LG",
       "published": "2026-11-07T01:34:05+00:00",
       "summary": "Crystal Structure Prediction (CSP) aims to predict a material's 3D structure from its chemical composition, with applications from energy storage to biomedical devices. Despite its importance, existing evaluation frameworks suffer from key limitations: they rely on threshold-sensitive or incomparable metrics, focus predominantly on geometric performance while overlooking physical plausibility, and fail to account for polymorphism, where a chemical composition can crystallize into multiple stable structures. In parallel, recent Symmetry-Informed CSP (SICSP) methods often report results alongside standard CSP baselines while receiving crystallographic templates at inference, which constrain the search space and make SICSP a fundamentally different task. To address these limitations, we introduce an Orientation-invariant, Polymorph-Aware, Large Benchmark (OPAL-Bench) that evaluates CSP and SICSP as separate tasks. We evaluate 7 CSP and 2 SICSP methods under OPAL-Bench across 4 datasets using threshold-free geometric and physical distance metrics. Our results show that no method dominates across all metrics, and that geometric performance is not strongly correlated with physical plausibility. We also release OPAL-CSP, an SE(3)-equivariant flow-matching baseline for the CSP track that performs competitively on geometric metrics and ranks among the best on physical ones. By unifying geometric and physical metrics under a polymorph-aware protocol, OPAL-Bench enables a more comprehensive assessment of generative quality in CSP.",
@@ -1646,7 +1691,7 @@
         "cs.LG"
       ],
       "id": "2609.17646v1",
-      "page": 2,
+      "page": 3,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-09-15T15:15:21+00:00",
       "summary": "This thesis develops robust and efficient AI frameworks for accelerating crystalline materials discovery by addressing both major stages of the materials-design pipeline: crystal property prediction and crystal structure generation. Motivated by the high computational cost of Density Functional Theory (DFT) and the limited availability of labeled materials data, the thesis explores graph representation learning, pretraining, multimodal learning, and generative modeling for scalable materials design.\n  For property prediction, the thesis first introduces CrysXPP, which learns transferable crystal representations through unsupervised graph autoencoding, reducing dependence on large property-labeled datasets. It then proposes CrysGNN, a large-scale self-supervised graph pretraining framework that captures atomic connectivity, chemical attributes, and global structural information and transfers this knowledge to downstream property predictors through knowledge distillation. CrysMMNet further enriches crystal representations by jointly modeling graph structure and textual descriptions, thereby incorporating both local chemical and global structural knowledge.\n  For crystal generation, the thesis introduces TGDMat, a text-guided joint diffusion framework that jointly models lattice parameters, atomic types, and atomic coordinates while incorporating textual structural knowledge during denoising. This enables the generation of more valid and stable periodic materials while also supporting conditional generation from natural-language descriptions.\n  Overall, the thesis establishes a unified AI-based framework for data-efficient property prediction and controllable crystal generation, demonstrating how graph learning, multimodal representations, and generative models can reduce computational cost and improve the scalability of materials",
@@ -1670,7 +1715,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2609.16545v1",
-      "page": 2,
+      "page": 3,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-09-15T02:43:02+00:00",
       "summary": "Urea is a simple prototype supramolecular crystal that exhibits rich polymorphism at low pressure due to broken and restored N-H-O hydrogen bonds. The high pressure polymorph (phase V') of acentric urea crystallizes in a centrosymmetric structure, which presents an appealing target because of its potential exotic structure, analogous to the symmetric ice phase X. The pressure-induced polymorphism of urea was studied using powder X-ray diffraction, infrared and Raman spectroscopy, second harmonic generation (SHG) measurements up to 20 GPa and ab initio crystal structure prediction (CSP) based on the constrained evolutionary approach. A strong decrease of the SHG signal at the transition pressure 10 GPa reveals that the high-pressure polymorph is indeed centrosymmetric, further confirmed by the selection rules observed in the lattice vibration modes, in contrast to chemical intuition for acentric urea. The structural evolution sequence obtained from X-ray diffraction, SHG and CSP calculations is as follows: phase I (P421m; Z=2) from 0 to 0.5 GPa, Phase III (P212121; Z=4) from 0.5 to 5.2 GPa, and phase V' (P21/m; Z=6) beyond 10.0 GPa which is energetically competitive with the theoretically predicted phase V (Pnma; Z=4). A phase X with distinct spectral and diffraction features forms between 5.2 and 10.0 GPa, which could be explained by a quantum disorder intermediate state between phase III and V', that is ascribed to the difficulty to disrupt the H-bonding network under extremely compressed environment. The softening of N-H vibrations and the change in intensity of the vibrations associated with the hydrogen bonding provide evidence for proton tunneling and charge-transfer interaction in phase X.",
@@ -2474,7 +2519,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2607.21849v1",
-      "page": 3,
+      "page": 4,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-07-23T22:35:18+00:00",
       "summary": "Diffusion-based generative models with property guidance have emerged as a promising paradigm for inverse materials design by enabling the generation of crystalline materials with user-specified target properties. However, despite recent advances, the effectiveness of property guidance, its influence on crystallographic symmetry, and the physical viability of generated materials remain poorly understood. To address these questions, we develop a property-guided framework based on the lightweight diffusion model DiffCrysGen using parameter-efficient adapter fine-tuning and classifier-free guidance (CFG). The resulting framework enables efficient multi-property crystal generation while preserving the knowledge learned during unconditional pre-training. Using formation energy together with saturation magnetization and Vickers hardness as representative inverse-design tasks, we systematically investigate the influence of CFG across a broad range of guidance strengths. Increasing the guidance scale progressively steers the generated property distributions toward the prescribed targets while reducing the fraction of lowest-symmetry ($P1$) structures and increasing the proportion of higher-symmetry structures. To evaluate physical viability, generated structures are geometrically prescreened and subsequently validated using a machine-learning interatomic potential (MLIP)-based workflow comprising structural relaxation and thermodynamic, dynamical, and property-specific analyses. The framework identifies thermodynamically and dynamically stable magnetic and mechanically hard materials with overall success rates of 12.3\\% and 3.9\\%, respectively. These results establish property-guided DiffCrysGen as an efficient framework for inverse materials design while providing new insights into the role of classifier-free guidance in crystal generation.",
@@ -2497,7 +2542,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2607.20880v2",
-      "page": 3,
+      "page": 4,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-07-23T03:00:54+00:00",
       "summary": "High-throughput experimentation and self-driving laboratories are drastically accelerating materials discovery, yet automated interpretation of X-ray powder diffraction (XRPD) data remains a critical rate-limiting step. Conventional search-match workflows rely heavily on expert manual intervention, while pure data-driven machine learning approaches suffer from limited generalizability across chemical systems and lack rigorous crystallographic interpretability. Here we present MatDiffract, a material-informed automated analysis platform for high-throughput XRPD characterization. Built on a first-principles density functional theory (DFT)-derived inorganic crystal structure database, Atomly, MatDiffract constructs a perturbation-augmented simulated diffraction database, embeds multi-scale diffraction features into indexable vectors, and integrates hierarchical vector retrieval with full-pattern fitting Rietveld refinement and quantitative phase fitting. Benchmarked on 875 single-phase experimental patterns, the platform achieves 91.3% Top-1 and 97.2% Top-10 identification accuracy after automated refinement. For binary and ternary multiphase mixtures, it delivers 85.0% and 70.0% Top-1 accuracy with mass fraction mean absolute errors as low as 1.2% and 1.8%, respectively. Beyond mere phase labeling, MatDiffract outputs full crystallographic results including refined structural models, fitted profiles, and quantitative compositions within tens of seconds per sample. Its modular vector-based architecture supports seamless incremental expansion to new material systems, providing an end-to-end solution to close the characterization throughput gap for autonomous materials discovery and high-throughput materials development.",
@@ -3329,7 +3374,7 @@
         "cs.IR"
       ],
       "id": "2606.22375v1",
-      "page": 4,
+      "page": 5,
       "primary_category": "cs.AI",
       "published": "2026-06-21T07:51:03+00:00",
       "summary": "Generative models have revolutionized the process of materials discovery, yet they often fail to satisfy underlying physical causality. Through an analysis of Large Language Models (LLMs) augmented with knowledge graphs derived from current literature, we uncover a phenomenon termed contextual tunneling, where models \"over-anchor\" on narrow, retrieved evidence while suppressing global physical reasoning. To address this problem, we introduce ARIA, a causal-aware framework that conditions knowledge use on mechanistic completeness. ARIA routes each query through a three-tier cascade: (i) direct causal reasoning when complete evidence chains of Process-Structure-Property (PSP) are available, (ii) physics-informed analogical transfer for sparse or novel material systems, and (iii) explicit parametric fallback when external evidence is incomplete. As a proof of concept, we construct a Knowledge Graph (KG) containing 2,839 extracted PSP relations from peer-reviewed articles in the materials literature and evaluate ARIA on forward prediction and inverse design tasks for two-dimensional (2D) materials. ARIA mitigates contextual tunneling, improves over unaugmented and naive KG-augmented baselines, and provides further gains when an online literature search is used for evidence enrichment. Crucially, ARIA produces auditable causal traces, enabling physically grounded and trustworthy AI-assisted materials discovery.",
@@ -3349,7 +3394,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2606.21395v1",
-      "page": 4,
+      "page": 5,
       "primary_category": "cs.LG",
       "published": "2026-06-19T13:01:45+00:00",
       "summary": "Atomistic structure and natural language have long been modeled separately, with language models either calling atomistic models as tools or being fine-tuned on lossy textual encodings that discard atomistic information. We introduce Atomistic Language Models (ALMs) to pursue native multimodality, in which a single language backbone understands atomistic structures, generates materials from natural language, and optimizes crystal structures as instructed by text. By unifying a pretrained atomistic encoder, large language model, and denoising diffusion model through purely continuous projectors and staged training, ALMs achieve state-of-the-art results on crystal structure prediction and de novo generation. ALMs are enabled by a continuous bridge that maps language model embeddings directly into the steering space of atomistic diffusion, and are assisted by Text-to-Crystal Feynman-Kac (T2C-FK), a particle-based sampler that scores partial denoising trajectories to enforce stoichiometric targets at inference time. To evaluate the ability of ALMs to optimize and generate materials from natural-language prompts and 3D atom-coordinate inputs, we introduce ALM Bench, the first benchmark for text-conditioned crystal generation and optimization. Code, training data, and model weights will be released soon.",
@@ -3603,12 +3648,12 @@
       "categories": [
         "cond-mat.mtrl-sci"
       ],
-      "id": "2606.10251v1",
+      "id": "2606.10251v2",
       "page": 5,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-06-08T23:37:29+00:00",
-      "summary": "Metal phosphides have diverse bonding motifs and coordination environments, making them promising for optoelectronic and thermoelectric applications, but their chemical space remains underexplored. Here we report an AI-driven high-throughput discovery workflow that combines generative materials design, machine-learning interatomic potentials, and targeted density functional theory (DFT) calculations. ICSD-derived Wyckoff-site substitution and MatterGen-based conditional structure generation are used to expand the candidate space beyond existing phosphide databases. A domain-finetuned DPA3 machine-learning potential then enables efficient prescreening of thermodynamic and dynamical stability before DFT validation. This workflow identifies 3,574 previously unreported stable phosphide structures, including 196 semiconductors with HSE06 band gaps of 0-3.0 eV. By screening these new semiconductors together with experimentally known phosphide semiconductors, we identify 30 promising optoelectronic candidates and 26 promising thermoelectric candidates, including seven newly discovered optoelectronic materials and eight newly discovered thermoelectric materials. These results provide a candidate pool for experimental synthesis and show that combining generative AI with machine-learning interatomic potentials can accelerate the discovery of functional semiconductor materials.",
-      "title": "Robust AI-Driven Discovery of Electronic Metal Phosphide Semiconductors"
+      "summary": "Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. Because DPA3 atomic descriptors naturally distinguish phosphorus bonding motifs, searching the descriptor neighborhood of known semiconductors recovers 21 additional stable semiconductors missed by the initial phonon screen and improves semiconductor yields in targeted generation. Functional screening alongside known phases identifies 31 photovoltaic and 18 thermoelectric candidates, including eight new structures each, such as direct-gap RbZnP, layered ACdP (A = K, Rb, Cs), Sr$_3$AlP$_3$, multi-valley n-type NaMg$_4$P$_3$, and low-thermal-conductivity p-type KPAu$_2$. Electronic-structure analysis traces their optical absorption and carrier transport to the asymmetric band edges of electron-balanced metal-phosphorus frameworks, providing concrete targets for synthesis.",
+      "title": "Generative AI-Driven Discovery of Metal Phosphide Semiconductors for Photovoltaics and Thermoelectrics"
     },
     {
       "anchor": "paper-2606.09266",
@@ -4186,7 +4231,7 @@
         "physics.chem-ph"
       ],
       "id": "2605.19124v2",
-      "page": 5,
+      "page": 6,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-05-18T21:22:47+00:00",
       "summary": "Chemical disorder, originating from the mixed occupation of crystallographic sites by multiple elements, is widespread in alloys, ceramics, and compositionally complex materials, where short- and long-range orderings strongly influence properties. A central obstacle is the representation gap between experiments and simulations: experiments often report disorder as partial occupancies and ensemble-averaged behaviors, whereas atomistic simulations and AI workflows usually require fully specified configurations. Tackling this gap requires computational methods that convert averaged disorder descriptions into representative configurational ensembles while balancing cost, bias, and fidelity. This challenge has become more urgent in AI-driven computational discovery, where ignoring disorder may cause AI workflows to misrank stability, misjudge novelty, and misdirect experiments with too-idealized representations. This Review highlights how conventional and AI-driven methods can bridge this representation gap. We assess the strengths and limitations of approaches spanning mean-field theories, cluster expansion, quasi-random approximations, Monte Carlo, and emerging schemes powered by universal interatomic potentials and generative models. We further highlight how AI can accelerate various computational schemes by lowering the cost of microstate evaluation, configurational exploration, and atomistic-to-thermodynamic closure. We also emphasize how AI can enable disorder-native capabilities, including workflow triage, ordering-sensitive and alchemical representations, generative models of disordered structures and distributions, and kinetics-aware disorder prediction. Together, this framework outlines a practical roadmap toward disorder-native AI, which can transform chemical disorder from a representational obstacle into a controllable variable for realistic AI-accelerated materials discovery.",
@@ -4208,7 +4253,7 @@
         "cs.AI"
       ],
       "id": "2605.17254v4",
-      "page": 5,
+      "page": 6,
       "primary_category": "cs.AI",
       "published": "2026-05-17T04:31:46+00:00",
       "summary": "Property prediction and inverse structural design of catalytic materials are typically modeled as two independent tasks: the former predicts target properties from given structures, whereas the latter generates candidate structures according to desired properties. Although the decoupled paradigm facilitates the implementation of a ``generation--evaluation--screening'' workflow, the inconsistency between the generative model and the property prediction model in terms of representation spaces and training objectives can readily introduce data distribution shifts and evaluator bias, thereby limiting the stability of closed-loop optimization.\n  In this work, we propose CatalyticMLLM, a unified graph--text multimodal large language model for catalytic materials, which integrates property prediction and \\textbf{inverse design} within the same model and shared representation space. Under this unified framework, CatalyticMLLM can not only perform reliable property prediction by leveraging three-dimensional structures and textual information, but also generate and screen physically feasible CIF candidates conditioned on target properties, thereby forming a closed-loop optimization workflow of ``inverse design--prediction--screening--redesign.'' Experimental results demonstrate that this unified paradigm outperforms decoupled baselines on both catalytic relaxed-energy prediction and inverse design tasks, validating the effectiveness of jointly modeling property prediction and structure generation within a single multimodal model.",
@@ -5042,7 +5087,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2604.20230v1",
-      "page": 6,
+      "page": 7,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-04-22T06:26:05+00:00",
       "summary": "Accurate crystal structure prediction (CSP) requires accounting for finite-temperature and nuclear quantum effects, yet first-principles evaluation of the free energy surface (FES) remains prohibitive for high-throughput searches. We observe that the self-consistent harmonic approximation (SCHA) FES, as a function of nuclear centroid positions, shares the same mathematical structure as a potential-energy surface and can therefore be directly learned by a deep neural network potential. The resulting deep free energy (DF) model, constructed via a two-level concurrent-learning workflow, evaluates free energies, forces, and stresses in a single forward pass. Applied to the La-Sc-H system at 200 GPa and 300 K, DF-based CSP reproduces the stability of the experimentally observed LaH10 and LaSc2H24, and discovers an unreported thermodynamically stable clathrate hydride: P4/mmm LaScH8. Benchmarked on the LaH10 system, the DF model achieves a 1.72*10^6-fold cost reduction relative to DFT-level SSCHA. The DF framework provides a scalable route for incorporating finite-temperature and nuclear quantum effects into high-throughput crystal structure prediction.",
@@ -5062,7 +5107,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2604.19939v1",
-      "page": 6,
+      "page": 7,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-04-21T19:30:21+00:00",
       "summary": "Resorbable magnesium (Mg) alloys are promising candidates for temporary medical devices due to their biodegradability and favorable mechanical properties. To accelerate the design of diluted Mg alloys for implants, we developed a data-driven framework to elucidate the complex relationships between composition, processing, and mechanical properties. The framework screens mechanical properties within biocompatible compositional limits, treating degradation as a design constraint rather than an explicit prediction target. Using a dataset of 410 samples, we trained six different machine learning (ML) models to predict yield strength, ultimate tensile strength, and elongation. Among them, ensemble models, particularly CatBoost, demonstrated high predictive accuracy (R2, YS = 0.950, UTS = 0.916 and El = 0.903). SHapley Additive exPlanation analysis revealed that thermomechanical processing conditions and alloying elements such as Zn, Mn and Gd are the most influential factors governing mechanical behavior in diluted Mg alloys. Validation on the experimental dataset confirmed the models' robustness and generalization capability in capturing process-property relationships. The optimized CatBoost model was further employed to generate predictive property maps visualizing the strength-ductility trade-off as a function of Zn-Mn composition. This work establishes a validated ML framework for rapid in silico screening and targeted design of next-generation resorbable Mg alloys.",
@@ -5890,7 +5935,7 @@
         "cond-mat.soft"
       ],
       "id": "2603.15312v1",
-      "page": 7,
+      "page": 8,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-03-16T14:07:39+00:00",
       "summary": "Glass formation is one of the most important and fundamental open problems in glass science. Predicting whether a liquid can be easily frozen into a glass appears simple but is far from it. In this communication, we address glass formation in inorganic nonmetallic liquids using binary classification to predict the probability that a given liquid will form a glass under typical laboratory conditions. Using a dataset of more than 50,000 examples, we trained random forest classifiers that achieved ROC-AUC values around 0.89 and PR-AUC close to 0.95 on the holdout dataset (i.e., unseen data). A rigorous model selection routine was employed, including hyperparameter tuning with cross-validation, and four different data treatment routes were evaluated. Using SHAP values, we extracted valuable insights from the trained models that both agree with established knowledge and extend it. For example, we identified that the bandgap energy of the constituent chemical elements is positively correlated with glass formation. When glass stability parameters and Jezica were added to the dataset, no performance improvement was observed, but model complexity decreased significantly. This result is particularly relevant for composition screening, especially in inverse design problems.",
@@ -5915,7 +5960,7 @@
         "cs.LG"
       ],
       "id": "2603.13920v1",
-      "page": 7,
+      "page": 8,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-03-14T12:24:24+00:00",
       "summary": "Cold metals are a class of metals with an intrinsic energy gap located close to the Fermi level, which enables cold-carrier injection for steep-slope transistors and is therefore promising for low-power electronic applications. High-throughput screening has revealed 252 three-dimensional (3D) cold metals in the Materials Project database, but database searches are inherently limited to known compounds. Here we present an inverse-design workflow that generates 3D cold metals using MatterGPT, a conditional autoregressive Transformer trained on SLICES, an invertible and symmetry-invariant crystal string representation. We curate a training set of 26,309 metallic structures labeled with energy above hull and a unified band-edge distance descriptor that merges p-type and n-type cold-metal characteristics to address severe label imbalance. Property-conditioned generation targeting thermodynamic stability and 50-500 meV band-edge distances produces 148,506 unique candidates; 92.1% are successfully reconstructed to 3D structures and down-selected by symmetry, uniqueness and novelty filters, followed by high-throughput DFT validation. We identify 257 cold metals verified as novel with respect to the Materials Project database, with gaps around the Fermi level spanning 50-500 meV. First-principles phonon, electronic-structure, and work-function calculations for representative candidates confirm dynamical stability and contact-relevant work functions. Our results demonstrate that SLICES-enabled generative transformers can expand the chemical space of cold metals beyond high-throughput screening, providing a route to low-power electronic materials discovery.",
@@ -6773,7 +6818,7 @@
         "cs.LG"
       ],
       "id": "2602.06549v2",
-      "page": 8,
+      "page": 9,
       "primary_category": "cs.LG",
       "published": "2026-02-06T09:54:47+00:00",
       "summary": "Generalizing from limited data is particularly critical for models in domains such as material science, where task-relevant features in experimental datasets are often heavily confounded by measurement noise and experimental artifacts. Standard regularization techniques fail to precisely separate meaningful features from noise, while existing adversarial adaptation methods are limited by their reliance on explicit separation labels. To address this challenge, we propose the Adversarial Information Separation Framework (AdverISF), which isolates task-relevant features from noise without requiring explicit supervision. AdverISF introduces a self-supervised adversarial mechanism to enforce statistical independence between task-relevant features and noise representations. It further employs a multi-layer separation architecture that progressively recycles noise information across feature hierarchies to recover features inadvertently discarded as noise, thereby enabling finer-grained feature extraction. Extensive experiments demonstrate that AdverISF outperforms state-of-the-art methods in data-scarce scenarios. In addition, evaluations on real-world material design tasks show that it achieves superior generalization performance.",
@@ -6796,7 +6841,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2602.04734v1",
-      "page": 8,
+      "page": 9,
       "primary_category": "cs.LG",
       "published": "2026-02-04T16:36:58+00:00",
       "summary": "The design of materials with tailored properties is crucial for technological progress. However, most deep generative models focus exclusively on perfectly ordered crystals, neglecting the important class of disordered materials. To address this gap, we introduce DMFlow, a generative framework specifically designed for disordered crystals. Our approach introduces a unified representation for ordered, Substitutionally Disordered (SD), and Positionally Disordered (PD) crystals, and employs a flow matching model to jointly generate all structural components. A key innovation is a Riemannian flow matching framework with spherical reparameterization, which ensures physically valid disorder weights on the probability simplex. The vector field is learned by a novel Graph Neural Network (GNN) that incorporates physical symmetries and a specialized message-passing scheme. Finally, a two-stage discretization procedure converts the continuous weights into multi-hot atomic assignments. To support research in this area, we release a benchmark containing SD, PD, and mixed structures curated from the Crystallography Open Database. Experiments on Crystal Structure Prediction (CSP) and De Novo Generation (DNG) tasks demonstrate that DMFlow significantly outperforms state-of-the-art baselines adapted from ordered crystal generation. We hope our work provides a foundation for the AI-driven discovery of disordered materials.",
@@ -7639,7 +7684,7 @@
         "physics.chem-ph"
       ],
       "id": "2601.04186v1",
-      "page": 9,
+      "page": 10,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2026-01-07T18:53:37+00:00",
       "summary": "To facilitate rational molecular and materials design, this research proposes an integrated computational framework that combines stochastic simulation, ab initio quantum chemistry, and molecular docking. The suggested workflow allows systematic investigation of structural stability, binding affinity, and electronic properties across biological and materials science domains by utilizing complementary tools like Avogadro for molecular construction and visualization, AutoDock for docking and interaction analysis, and ORCA for high-level electronic structure computations. Uncertainty, configurational sampling, and optimization in high-dimensional chemical spaces are addressed by combining Monte Carlo-based and annealing-inspired techniques. The work shows how materials science ideas such as polymer design, thin films, crystalline lattices, and bioelectronic systems can be applied to drug development. On-device, open-source computational methods are viable, scalable, and economical, as demonstrated by comparative platform analysis. All things considered, the findings highlight the need of an integrated, repeatable computational pipeline for speeding up de novo molecule assembly and materials architecture while lowering experimental risk and expense.",
@@ -7656,7 +7701,7 @@
         "cs.LG"
       ],
       "id": "2601.04054v1",
-      "page": 9,
+      "page": 10,
       "primary_category": "cs.LG",
       "published": "2026-01-07T16:19:11+00:00",
       "summary": "Designing mechanical linkages to achieve target end-effector trajectories presents a fundamental challenge due to the intricate coupling between continuous node placements, discrete topological configurations, and nonlinear kinematic constraints. The highly nonlinear motion-to-configuration relationship means small perturbations in joint positions drastically alter trajectories, while the combinatorially expanding design space renders conventional optimization and heuristic methods computationally intractable. We introduce an autoregressive diffusion framework that exploits the dyadic nature of linkage assembly by representing mechanisms as sequentially constructed graphs, where nodes correspond to joints and edges to rigid links. Our approach combines a causal transformer with a Denoising Diffusion Probabilistic Model (DDPM), both conditioned on target trajectories encoded via a transformer encoder. The causal transformer autoregressively predicts discrete topology node-by-node, while the DDPM refines each node's spatial coordinates and edge connectivity to previously generated nodes. This sequential generation enables adaptive trial-and-error synthesis where problematic nodes exhibiting kinematic locking or collisions can be selectively regenerated, allowing autonomous correction of degenerate configurations during design. Our graph-based, data-driven methodology surpasses traditional optimization approaches, enabling scalable inverse design that generalizes to mechanisms with arbitrary node counts. We demonstrate successful synthesis of linkage systems containing up to 20 nodes with extensibility to N-node architectures. This work advances autoregressive graph generation methodologies and computational kinematic synthesis, establishing new paradigms for scalable inverse design of complex mechanical systems.",
@@ -8534,7 +8579,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2512.04760v1",
-      "page": 10,
+      "page": 11,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-12-04T12:53:10+00:00",
       "summary": "We present a first-principles study of the nonlinear optical properties of sliding ferroelectric bilayers based on MoSe$_2$ and Janus MoSSe. Two Janus configurations are considered: i) one bilayer where the two intralayer polarizations caused by Janus chemical asymmetry cancel each other out, yielding photocurrent spectra comparable to pristine MoSe$_2$ bilayers; ii) another bilayer where the intralayer polarizations add up, for which the photoresponses are strongly enhanced. Our results show that photocurrent generation in the polar Janus structures is predominantly governed by vertical chemical asymmetry, with limited dependence on the sliding direction. These findings highlight complementary design strategies: interlayer sliding enables sensitivity to external tuning, while the Janus intralayer polarization enhances photoresponses in the visible range. The interplay between composition and stacking therefore provides a versatile platform for tailoring light-matter interactions in 2D ferroelectric materials.",
@@ -8556,7 +8601,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2512.04717v1",
-      "page": 10,
+      "page": 11,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-12-04T12:02:47+00:00",
       "summary": "Discovering nonlinear optical (NLO) materials with strong shift current response, particularly in the infrared (IR) regime, is essential for next-generation optoelectronics yet remains highly challenging in both experiments and theory, which still largely relies on case by case studies. Here, we employ a high-throughput screening strategy, applying a multi-step filter to the Materials Project database (>154,000 materials), which yielded 2,519 candidate materials for detailed first-principle evaluation. From these calculations, we identify 32 NLO materials with strong shift current response ($σ$ > 100 $μA/V^2$). Our work reveals that layered structures with $C_{3v}$ symmetry and heavy $p$-block elements (e.g. Te, Sb) exhibit apparent superiority in enhancing shift current. More importantly, 9 of these compounds show shift current response peaks in the IR region, with the strongest reaching 616 $μA/V^2$, holding significant application potential in fields such as IR photodetection, sensing, and energy harvesting. Beyond identifying promising candidates, this work establishes a comprehensive and high-quality first-principles dataset for NLO response, providing a solid foundation for future AI-driven screening and accelerated discovery of high-performance NLO materials, as demonstrated by a prototype machine-learning application.",
@@ -9420,7 +9465,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2511.21904v1",
-      "page": 11,
+      "page": 12,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-11-26T20:46:44+00:00",
       "summary": "The internal coupling of magnetic excitations (magnons) with themselves has created a new research sub-field in hybrid magnonics, i.e., magnon-magnon coupling, which focuses on materials discovery and engineering for probing and controlling magnons in a coherent manner. This is enabled by, one, the abundant mechanisms of introducing magnetic interactions, with examples of exchange coupling, dipolar coupling, RKKY coupling, and DMI coupling, and two, the vast knowledge of how to control magnon band structure, including field and wavelength dependences of frequencies, for determining the degeneracy of magnon modes with different symmetries. In particular, we discuss how magnon-magnon coupling is implemented in various materials systems, with examples of magnetic bilayers, synthetic antiferromagnets, nanomagnetic arrays, layered van der Waals magnets, and (DMI SOT materials) in magnetic multilayers. We then introduce new concept of applications for these hybrid magnonic materials systems, with examples of frequency up/down conversion and magnon-exciton coupling, and discuss what properties are desired for achieving those applications.",
@@ -9441,7 +9486,7 @@
         "cs.LG"
       ],
       "id": "2512.05979v1",
-      "page": 11,
+      "page": 12,
       "primary_category": "physics.chem-ph",
       "published": "2025-11-26T12:19:14+00:00",
       "summary": "Experimental validation of chemical processes is slow and costly, limiting exploration in materials discovery. Machine learning can prioritize promising candidates, but existing data in patents and literature is heterogeneous and difficult to use. We introduce a universal directed-tree process-graph representation that unifies unstructured text, molecular structures, and numeric measurements into a single machine-readable format. To learn from this structured data, we developed a multi-modal graph neural network with a property-conditioned attention mechanism. Trained on approximately 700,000 process graphs from nearly 9,000 diverse documents, our model learns semantically rich embeddings that generalize across domains. When fine-tuned on compact, domain-specific datasets, the pretrained model achieves strong performance, demonstrating that universal process representations learned at scale transfer effectively to specialized prediction tasks with minimal additional data.",
@@ -10354,7 +10399,7 @@
         "physics.ins-det"
       ],
       "id": "2511.13111v2",
-      "page": 12,
+      "page": 13,
       "primary_category": "hep-ex",
       "published": "2025-11-17T08:08:01+00:00",
       "summary": "Neutrino telescopes are large-scale detectors designed to observe Cherenkov radiation produced from neutrino interactions in water or ice. They exist to identify extraterrestrial neutrino sources and to probe fundamental questions pertaining to the elusive neutrino itself. A central challenge common across neutrino telescopes is to solve a series of inverse problems known as event reconstruction, which seeks to resolve properties of the incident neutrino, based on the detected Cherenkov light. In recent times, significant efforts have been made in adapting advances from deep learning research to event reconstruction, as such techniques provide several benefits over traditional methods. While a large degree of similarity in reconstruction needs and low-level data exists, cross-experimental collaboration has been hindered by a lack of diverse open-source datasets for comparing methods.\n  We present NuBench, an open benchmark for deep learning-based event reconstruction in neutrino telescopes. NuBench comprises seven large-scale simulated datasets containing nearly 130 million charged- and neutral-current muon-neutrino interactions spanning 10 GeV to 100 TeV, generated across six detector geometries inspired by existing and proposed experiments. These datasets provide pulse- and event-level information suitable for developing and comparing machine-learning reconstruction methods in both water and ice environments. Using NuBench, we evaluate four reconstruction algorithms - ParticleNeT and DynEdge, both actively used within the KM3NeT and IceCube collaborations, respectively, along with GRIT and DeepIce - on up to five core tasks: energy and direction reconstruction, topology classification, interaction vertex prediction, and inelasticity estimation.",
@@ -10376,7 +10421,7 @@
         "cs.LG"
       ],
       "id": "2511.13798v1",
-      "page": 12,
+      "page": 13,
       "primary_category": "cs.AI",
       "published": "2025-11-17T07:25:09+00:00",
       "summary": "Microbial Fuel Cells (MFCs) offer a promising pathway for sustainable energy generation by converting organic matter into electricity through microbial processes. A key factor influencing MFC performance is the anode structure, where design and material properties play a crucial role. Existing predictive models struggle to capture the complex geometric dependencies necessary to optimize these structures. To solve this problem, we propose KANGURA: Kolmogorov-Arnold Network-Based Geometry-Aware Learning with Unified Representation Attention. KANGURA introduces a new approach to three-dimensional (3D) machine learning modeling. It formulates prediction as a function decomposition problem, where Kolmogorov-Arnold Network (KAN)- based representation learning reconstructs geometric relationships without a conventional multi- layer perceptron (MLP). To refine spatial understanding, geometry-disentangled representation learning separates structural variations into interpretable components, while unified attention mechanisms dynamically enhance critical geometric regions. Experimental results demonstrate that KANGURA outperforms over 15 state-of-the-art (SOTA) models on the ModelNet40 benchmark dataset, achieving 92.7% accuracy, and excels in a real-world MFC anode structure problem with 97% accuracy. This establishes KANGURA as a robust framework for 3D geometric modeling, unlocking new possibilities for optimizing complex structures in advanced manufacturing and quality-driven engineering applications.",
@@ -11235,7 +11280,7 @@
         "physics.comp-ph"
       ],
       "id": "2511.05188v2",
-      "page": 13,
+      "page": 14,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-11-07T12:10:21+00:00",
       "summary": "Machine learning potentials (MLPs) have significantly advanced global crystal structure prediction by enabling efficient and accurate property evaluations. In this study, global structure searches are performed for 11 bismuth-based binary systems, including Na-Bi, Ca-Bi, and Eu-Bi, under pressures ranging from 0 to 20 GPa, employing polynomial MLPs developed specifically for these systems. The searches reveal numerous compounds not previously reported in the literature and identify all experimentally known compounds that are representable within the explored configurational space. These results highlight the robustness and reliability of the current MLP-based structure search. The study provides valuable insights into the discovery and design of novel bismuth-based materials under both ambient and high-pressure conditions.",
@@ -11259,7 +11304,7 @@
         "physics.chem-ph"
       ],
       "id": "2511.04936v1",
-      "page": 13,
+      "page": 14,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-11-07T02:32:57+00:00",
       "summary": "We reveal intrinsic fracture nonreciprocity, manifesting as directional asymmetry in crack resistance, in two-dimensional heterostructures engineered through lattice-mismatched interfaces. Density-functional theory combined with machine-learning molecular dynamics show that intrinsic lattice mismatch between bonded component crystals imprints asymmetric prestrain states at crack tips, governing bond-breaking thresholds through charge redistribution. The failure criterion obeys a universal exponential scaling law between normalized charge density and bond strain, insensitive to bonding chemistry and local atomic environment. The magnitude of nonreciprocity scales systematically with lattice mismatch, reaching 49% at 10% mismatch. Validation across hexagonal, square, rectangular, and oblique two-dimensional lattices confirms universality, establishing interface strain engineering as a general design principle that bridges electronic structure to nanoscale failure, enabling rational design of damage-tolerant nanostructures.",
@@ -12194,7 +12239,7 @@
         "physics.comp-ph"
       ],
       "id": "2510.24952v1",
-      "page": 14,
+      "page": 15,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-10-28T20:35:13+00:00",
       "summary": "When two-dimensional atomic layers of different materials are brought into close proximity to form van der Waals (vdW) heterostructures, interactions between adjacent layers significantly influence their physicochemical properties. These effects seem particularly pronounced when the interface exhibits local order and near-perfect structural alignment, leading to the emergence of Moiré patterns. Using quantum mechanical density functional theory calculations, we propose a prototypical bilayer heterostructure composed of hexagonal boron nitride (hBN) and silicon carbide (SiC), characterized by a lattice mismatch of 18.77\\% between their primitive unit cells. We find that the removal of boron atoms from specific lattice sites can convert the interlayer interaction from weak vdW coupling to robust localized silicon-nitrogen covalent bonding. Motivated by this, we study the binding of transition-metal adatoms and formulate design guidelines to enhance surface reactivity, thereby enabling the controlled isolation of single-metal atoms. Our machine-learning-assisted molecular dynamics simulations confirm both dynamical stability and metal anchoring feasibility at finite temperatures. Our results suggest the hBN/SiC heterostructure as a versatile platform for atomically precise transition-metal functionalization, having potential for next-generation catalytic energy-conversion technologies.",
@@ -12212,7 +12257,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2510.25788v1",
-      "page": 14,
+      "page": 15,
       "primary_category": "cs.LG",
       "published": "2025-10-28T18:48:22+00:00",
       "summary": "High-energy materials (HEMs) are critical for propulsion and defense domains, yet their discovery remains constrained by experimental data and restricted access to testing facilities. This work presents a novel approach toward high-energy molecules by combining Long Short-Term Memory (LSTM) networks for molecular generation and Attentive Graph Neural Networks (GNN) for property predictions. We propose a transformative embedding space construction strategy that integrates fixed SHA-256 embeddings with partially trainable representations. Unlike conventional regularization techniques, this changes the representational basis itself, reshaping the molecular input space before learning begins. Without recourse to pretraining, the generator achieves 67.5% validity and 37.5% novelty. The generated library exhibits a mean Tanimoto coefficient of 0.214 relative to training set signifying the ability of framework to generate a diverse chemical space. We identified 37 new super explosives higher than 9 km/s predicted detonation velocity.",
@@ -13042,7 +13087,7 @@
         "cond-mat.soft"
       ],
       "id": "2510.16126v1",
-      "page": 15,
+      "page": 16,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-10-17T18:10:30+00:00",
       "summary": "Pi-conjugated covalent organic frameworks (COFs) provide a versatile platform for the realization of designer quantum nanomaterials. Strong electron-electron correlation within these artificial lattices can give rise to exotic phases of matter. Their experimental realization however requires precise control over orbital symmetry, charge localization, and band dispersion all arising from the effective hybridization between molecular linkers and nodes. Here, we present a modular strategy for constructing diatomic Kagome lattices from aza-[3]triangulene (A[3]T) nodes, in which a D3h symmetric ground state is stabilized through resonance contributions from a cumulenenic linker. First-principles density-functional theory and scanning tunnelling spectroscopy reveal that the hybridization of a sixfold degenerate set of edge-localized Wannier functions in the unit cell gives rise to orbital-phase frustration-induced non-trivial flat bands. These results establish a general design principle for engineering orbital interactions in organic lattices and open a pathway toward programmable COF-based quantum materials with correlated electronic ground states.",
@@ -13060,7 +13105,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2510.15840v2",
-      "page": 15,
+      "page": 16,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-10-17T17:34:43+00:00",
       "summary": "Abnormal grain growth (AGG) influences the properties of polycrystalline materials; however, the underlying mechanisms, particularly the role of solute segregation at the grain boundary (GB), are difficult to quantify precisely. This study demonstrates a multiscale framework that integrates atomic-scale segregation energetics (using density functional theory) with mesoscale grain growth dynamics (using phase-field model) to investigate AGG, using $α$-Fe as an example system. Multisite segregation energies are calculated for symmetric tilt grain boundaries (STGBs) along the $\\langle 110 \\rangle$ axis for nine different solutes (Co, Cr, Mn, Mo, Nb, Ni, Ti, W, and V), encompassing three different types of coincident site lattice (CSL) boundaries: $\\sum 3 (11\\bar{2})$, $\\sum 9 (\\bar{2}21)$, and $\\sum 3 (\\bar{1}11)$. The model takes into account the effect of solute drag on GB mobility, estimated using a bulk solute concentration of 0.1 at\\%. The results demonstrate that AGG originates due to GB anisotropy, the extent of which largely depends on the type of solute atom present. Such a complex dependence necessitates using a multiscale model to understand AGG comprehensively. In general, low-energy $Σ3$ boundaries are found to have higher mobility and show preferential growth for most of the solutes, other than Co. The study reveals how the distribution of GB types significantly influences AGG. When 10-30\\% of the GBs are high-mobility type, crown-like morphologies are observed, leading to AGG. These findings underscore the critical role of GB chemistry and crystallography in governing AGG, and the model can be generalized to provide a predictive framework for controlling grain growth through strategic solute design in advanced alloys.",
@@ -13925,7 +13970,7 @@
         "cs.AI"
       ],
       "id": "2510.08647v1",
-      "page": 16,
+      "page": 17,
       "primary_category": "cs.CL",
       "published": "2025-10-09T06:34:31+00:00",
       "summary": "Recent developments have enabled advanced reasoning in Large Language Models (LLMs) via long Chain-of-Thought (CoT), while long CoT suffers from high computational costs and significant latency losses owing to the autoregressive nature of generative LLMs. CoT compression aims to improve efficiency in the reasoning process by reducing output length. Previous works trade reasoning efficiency by either laborious discrete prompt designing or the construction of external compressed CoT datasets that sacrifice key reasoning details. In this work, we propose Upfront CoT (UCoT): an efficient reasoning framework with upfront thought embedding to automate CoT compression. UCoT is a cooperative workflow involving a small model (compressor) and a large model (executor). The first stage of UCoT trains compressor to generate upfront thought embeddings rich in reasoning information for the executor, avoiding the drawbacks of manually designed prompts. The second stage optimizes executor to utilize upfront thought embeddings to derive the correct answer with short reasoning, using a reward mechanism. Extensive experiments show that UCoT maintains the powerful reasoning ability of executor while significantly reducing the length of CoT. It is worth mentioning that when applying UCoT to the Qwen2.5-7B-Instruct model, the usage of tokens on GSM8K dataset is reduced by 50\\%, while the performance is 3.08\\% higher than that of the state-of-the-art (SOTA) method. The code and dataset are in supplementary material.",
@@ -13944,7 +13989,7 @@
         "cs.AI"
       ],
       "id": "2510.07035v1",
-      "page": 16,
+      "page": 17,
       "primary_category": "cs.LG",
       "published": "2025-10-08T14:02:51+00:00",
       "summary": "Molecular representation learning plays a crucial role in advancing\napplications such as drug discovery and material design. Existing work\nleverages 2D and 3D modalities of molecular information for pre-training,\naiming to capture comprehensive structural and geometric insights. However,\nthese methods require paired 2D and 3D molecular data to train the model\neffectively and prevent it from collapsing into a single modality, posing\nlimitations in scenarios where a certain modality is unavailable or\ncomputationally expensive to generate. To overcome this limitation, we propose\nFlexMol, a flexible molecule pre-training framework that learns unified\nmolecular representations while supporting single-modality input. Specifically,\ninspired by the unified structure in vision-language models, our approach\nemploys separate models for 2D and 3D molecular data, leverages parameter\nsharing to improve computational efficiency, and utilizes a decoder to generate\nfeatures for the missing modality. This enables a multistage continuous\nlearning process where both modalities contribute collaboratively during\ntraining, while ensuring robustness when only one modality is available during\ninference. Extensive experiments demonstrate that FlexMol achieves superior\nperformance across a wide range of molecular property prediction tasks, and we\nalso empirically demonstrate its effectiveness with incomplete data. Our code\nand data are available at https://github.com/tewiSong/FlexMol.",
@@ -14772,7 +14817,7 @@
         "cs.AI"
       ],
       "id": "2509.25538v1",
-      "page": 17,
+      "page": 18,
       "primary_category": "cs.LG",
       "published": "2025-09-29T21:51:13+00:00",
       "summary": "Generative AI poses both opportunities and risks for solving inverse design\nproblems in the sciences. Generative tools provide the ability to expand and\nrefine a search space autonomously, but do so at the cost of exploring\nlow-quality regions until sufficiently fine tuned. Here, we propose a queue\nprioritization algorithm that combines generative modeling and active learning\nin the context of a distributed workflow for exploring complex design spaces.\nWe find that incorporating an active learning model to prioritize top design\ncandidates can prevent a generative AI workflow from expending resources on\nnonsensical candidates and halt potential generative model decay. For an\nexisting generative AI workflow for discovering novel molecular structure\ncandidates for carbon capture, our active learning approach significantly\nincreases the number of high-quality candidates identified by the generative\nmodel. We find that, out of 1000 novel candidates, our workflow without active\nlearning can generate an average of 281 high-performing candidates, while our\nproposed prioritization with active learning can generate an average 604\nhigh-performing candidates.",
@@ -14793,7 +14838,7 @@
         "cs.AI"
       ],
       "id": "2509.25479v2",
-      "page": 17,
+      "page": 18,
       "primary_category": "q-bio.BM",
       "published": "2025-09-29T20:33:32+00:00",
       "summary": "Recent advances in structure-based protein design have accelerated de novo binder generation, yet interfaces on large domains or spanning multiple domains remain challenging due to high computational cost and declining success with increasing target size. We hypothesized that protein folding neural networks (PFNNs) operate in a ``local-first'' manner, prioritizing local interactions while displaying limited sensitivity to global foldability. Guided by this hypothesis, we propose an epitope-only strategy that retains only the discontinuous surface residues surrounding the binding site. Compared to intact-domain workflows, this approach improves in silico success rates by up to 80% and reduces the average time per successful design by up to forty-fold, enabling binder design against previously intractable targets such as ClpP and ALS3. Building on this foundation, we further developed a tailored pipeline that incorporates a Monte Carlo-based evolution step to overcome local minima and a position-specific biased inverse folding step to refine sequence patterns. Together, these advances not only establish a generalizable framework for efficient binder design against structurally large and otherwise inaccessible targets, but also support the broader ``local-first'' hypothesis as a guiding principle for PFNN-based design.",
@@ -15664,7 +15709,7 @@
         "cs.LG"
       ],
       "id": "2509.15370v3",
-      "page": 18,
+      "page": 19,
       "primary_category": "cs.LG",
       "published": "2025-09-18T19:17:07+00:00",
       "summary": "Unfolding networks are interpretable networks emerging from iterative algorithms, incorporate prior knowledge of data structure, and are designed to solve inverse problems like compressed sensing, which deals with recovering data from noisy, missing observations. Compressed sensing finds applications in critical domains, from medical imaging to cryptography, where adversarial robustness is crucial to prevent catastrophic failures. However, a solid theoretical understanding of the performance of unfolding networks in the presence of adversarial attacks is still in its infancy. In this paper, we study the adversarial generalization of unfolding networks when perturbed with $l_2$-norm constrained attacks, generated by the fast gradient sign method. Particularly, we choose a family of state-of-the-art overaparameterized unfolding networks and deploy a new framework to estimate their adversarial Rademacher complexity. Given this estimate, we provide adversarial generalization error bounds for the networks under study, which are tight with respect to the attack level. To our knowledge, this is the first theoretical analysis on the adversarial generalization of unfolding networks. We further present a series of experiments on real-world data, with results corroborating our derived theory, consistently for all data. Finally, we observe that the family's overparameterization can be exploited to promote adversarial robustness, shedding light on how to efficiently robustify neural networks.",
@@ -15687,7 +15732,7 @@
         "cs.AI"
       ],
       "id": "2509.15193v1",
-      "page": 18,
+      "page": 19,
       "primary_category": "quant-ph",
       "published": "2025-09-18T17:50:02+00:00",
       "summary": "Variational quantum Eigensolver (VQE) is a leading candidate for harnessing quantum computers to advance quantum chemistry and materials simulations, yet its training efficiency deteriorates rapidly for large Hamiltonians. Two issues underlie this bottleneck: (i) the no-cloning theorem imposes a linear growth in circuit evaluations with the number of parameters per gradient step; and (ii) deeper circuits encounter barren plateaus (BPs), leading to exponentially increasing measurement overheads. To address these challenges, here we propose a deep learning framework, dubbed Titan, which identifies and freezes inactive parameters of a given ansatze at initialization for a specific class of Hamiltonians, reducing the optimization overhead without sacrificing accuracy. The motivation of Titan starts with our empirical findings that a subset of parameters consistently has a negligible influence on training dynamics. Its design combines a theoretically grounded data construction strategy, ensuring each training example is informative and BP-resilient, with an adaptive neural architecture that generalizes across ansatze of varying sizes. Across benchmark transverse-field Ising models, Heisenberg models, and multiple molecule systems up to 30 qubits, Titan achieves up to 3 times faster convergence and 40% to 60% fewer circuit evaluations than state-of-the-art baselines, while matching or surpassing their estimation accuracy. By proactively trimming parameter space, Titan lowers hardware demands and offers a scalable path toward utilizing VQE to advance practical quantum chemistry and materials science.",
@@ -16549,7 +16594,7 @@
         "cs.LG"
       ],
       "id": "2509.05510v1",
-      "page": 19,
+      "page": 20,
       "primary_category": "physics.comp-ph",
       "published": "2025-09-05T21:39:53+00:00",
       "summary": "Continued progress in inertial confinement fusion (ICF) requires solving inverse problems relating experimental observations to simulation input parameters, followed by design optimization. However, such high dimensional dynamic PDE-constrained optimization problems are extremely challenging or even intractable. It has been recently shown that inverse problems can be solved by only considering certain robust features. Here we consider the ICF capsule's deuterium-tritium (DT) interface, and construct a causal, dynamic, multifidelity reduced-order surrogate that maps from a time-dependent radiation temperature drive to the interface's radius and velocity dynamics. The surrogate targets an ODE embedding of DT interface dynamics, and is constructed by learning a controller for a base analytical model using low- and high-fidelity simulation training data with respect to radiation energy group structure. After demonstrating excellent accuracy of the surrogate interface model, we use machine learning (ML) models with surrogate-generated data to solve inverse problems optimizing radiation temperature drive to reproduce observed interface dynamics. For sparse snapshots in time, the ML model further characterizes the most informative times at which to sample dynamics. Altogether we demonstrate how operator learning, causal architectures, and physical inductive bias can be integrated to accelerate discovery, design, and diagnostics in high-energy-density systems.",
@@ -16574,7 +16619,7 @@
         "cs.LG"
       ],
       "id": "2509.22667v1",
-      "page": 19,
+      "page": 20,
       "primary_category": "physics.comp-ph",
       "published": "2025-09-05T19:36:44+00:00",
       "summary": "Mechanistic microstructure-informed constitutive models for the mechanical response of polycrystals are a cornerstone of computational materials science. However, as these models become increasingly more complex - often involving coupled differential equations describing the effect of specific deformation modes - their associated computational costs can become prohibitive, particularly in optimization or uncertainty quantification tasks that require numerous model evaluations. To address this challenge, surrogate constitutive models that balance accuracy and computational efficiency are highly desirable. Data-driven surrogate models, that learn the constitutive relation directly from data, have emerged as a promising solution. In this work, we develop two local surrogate models for the viscoplastic response of a steel: a piecewise response surface method and a mixture of experts model. These surrogates are designed to adapt to complex material behavior, which may vary with material parameters or operating conditions. The surrogate constitutive models are applied to creep simulations of HT-9 steel, an alloy of considerable interest to the nuclear energy sector due to its high tolerance to radiation damage, using training data generated from viscoplastic self-consistent (VPSC) simulations. We define a set of test metrics to numerically assess the accuracy of our surrogate models for predicting viscoplastic material behavior, and show that the mixture of experts model outperforms the piecewise response surface method in terms of accuracy.",
@@ -17378,7 +17423,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2508.17132v2",
-      "page": 20,
+      "page": 21,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-08-23T20:23:30+00:00",
       "summary": "A fundamental objective of materials modeling is identifying atomic structures that align with experimental observables. Conventional approaches for disordered materials involve sampling from thermodynamic ensembles and hoping for an experimental match. This process is inefficient and offers no guarantee of success. We present a method based on modified molecular dynamics, that we call molecular augmented dynamics (MAD), which identifies structures that simultaneously match multiple experimental observables and exhibit low energies as described by a machine learning interatomic potential (MLP) trained from ab-initio data. We demonstrate its feasibility by finding representative structures of glassy carbon, nanoporous carbon, ta-C, a-C:D and a-CO$_x$ that match their respective experimental observables -- X-ray diffraction, neutron diffraction, pair distribution function and X-ray photoelectron spectroscopy data -- using the same initial structure and underlying MLP. The method is general, accepting any experimental observable whose simulated counterpart can be cast as a function of differentiable atomic descriptors. This method enables a computational \"microscope\" into experimental structures.",
@@ -17399,7 +17444,7 @@
         "cond-mat.str-el"
       ],
       "id": "2508.16900v1",
-      "page": 20,
+      "page": 21,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-08-23T05:19:50+00:00",
       "summary": "Multicomponent Heusler alloys exhibit various magnetic properties arising from their diverse atomic compositions and crystal structures. Identifying the general physical principles that govern these behaviors is essential for advancing their potential in spintronic applications. In this work, we combine density functional theory with atomistic Monte Carlo simulations to investigate the magnetic ground states, finite-temperature magnetic transitions, and electronic structures of fully-ordered $L2_1$-, $XA$-type, and partially-ordered V$_2X$Al ($X=$ Cr, Mn, Fe, Co, Ni) Heusler alloys. We introduce the concept of magnetic genes, defined as V-$X$-V triangular motifs connected by the nearest-neighbor (NN) exchange interactions $J_{\\mathrm{V-}X}$. Within this framework, the magnetic ground states and transition temperatures across the V$_2X$Al family can be consistently understood. The magnetic order is primarily governed by the NN $J_{\\mathrm{V-}X}$ interactions in the triangular genes, while the transition temperatures are additionally influenced by $J_{X-X}$ couplings. Furthermore, the magnetic genes are still proven to be effective in our calculations on partially-ordered V$_2$$X$Al alloys from $L2_1$ to $XA$-type structures. Our results suggest that the concept of magnetic genes provides a unifying principle for understanding magnetic ordering in V-based Heusler alloys and could serve as a powerful guide for exploring magnetism and designing advanced spintronic materials in a broader class of Heusler systems.",
@@ -18287,7 +18332,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2508.07035v1",
-      "page": 21,
+      "page": 22,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-08-09T16:24:08+00:00",
       "summary": "Density-functional-theory (DFT) simulations with the Vienna Ab initio Simulation Package (VASP) are indispensable in computational materials science but often require extensive manual setup, monitoring, and postprocessing. Here, we introduce VASPilot, an open-source platform that fully automates VASP workflows via a multi-agent architecture built on the CrewAI framework and a standardized Model Context Protocol (MCP). VASPilot's agent suite handles every stage of a VASP study-from retrieving crystal structures and generating input files to submitting Slurm jobs, parsing error messages, and dynamically adjusting parameters for seamless restarts. A lightweight Flask-based web interface provides intuitive task submission, real-time progress tracking, and drill-down access to execution logs, structure visualizations, and plots. We validate VASPilot on both routine and advanced benchmarks: automated band-structure and density-of-states calculations (including on-the-fly symmetry corrections), plane-wave cutoff convergence tests, lattice-constant optimizations with various van der Waals corrections, and cross-material band-gap comparisons for transition-metal dichalcogenides. In all cases, VASPilot completed the missions reliably and without manual intervention. Moreover, its modular design allows easy extension to other DFT codes simply by deploying the appropriate MCP server. By offloading technical overhead, VASPilot enables researchers to focus on scientific discovery and accelerates high-throughput computational materials research.",
@@ -18314,7 +18359,7 @@
         "physics.comp-ph"
       ],
       "id": "2508.06985v2",
-      "page": 21,
+      "page": 22,
       "primary_category": "cs.LG",
       "published": "2025-08-09T13:45:18+00:00",
       "summary": "Fast and reliable validation of novel designs in complex physical systems\nsuch as batteries is critical to accelerating technological innovation.\nHowever, battery research and development remain bottlenecked by the\nprohibitively high time and energy costs required to evaluate numerous new\ndesign candidates, particularly in battery prototyping and life testing.\nDespite recent progress in data-driven battery lifetime prediction, existing\nmethods require labeled data of target designs to improve accuracy and cannot\nmake reliable predictions until after prototyping, thus falling far short of\nthe efficiency needed to enable rapid feedback for battery design. Here, we\nintroduce Discovery Learning (DL), a scientific machine-learning paradigm that\nintegrates active learning, physics-guided learning, and zero-shot learning\ninto a human-like reasoning loop, drawing inspiration from learning theories in\neducational psychology. DL can learn from historical battery designs and\nactively reduce the need for prototyping, thus enabling rapid lifetime\nevaluation for unobserved material-design combinations without requiring\nadditional data labeling. To test DL, we present 123 industrial-grade\nlarge-format lithium-ion pouch cells, spanning eight material-design\ncombinations and diverse cycling protocols. Trained solely on public datasets\nof small-capacity cylindrical cells, DL achieves 7.2% test error in predicting\nthe average cycle life under unknown device variability. This results in\nsavings of 98% in time and 95% in energy compared to industrial practices. This\nwork highlights the potential of uncovering insights from historical designs to\ninform and accelerate the development of next-generation battery technologies.\nDL represents a key advance toward efficient data-driven modeling and helps\nrealize the promise of machine learning for accelerating scientific discovery\nand engineering innovation.",
@@ -19193,7 +19238,7 @@
         "cs.LG"
       ],
       "id": "2507.19799v1",
-      "page": 22,
+      "page": 23,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-07-26T05:15:33+00:00",
       "summary": "Diffusion-based deep generative models have emerged as powerful tools for\ninverse materials design. Yet, many existing approaches overlook essential\nchemical constraints such as oxidation state balance, which can lead to\nchemically invalid structures. Here we introduce CrysVCD (Crystal generator\nwith Valence-Constrained Design), a modular framework that integrates chemical\nrules directly into the generative process. CrysVCD first employs a\ntransformer-based elemental language model to generate valence-balanced\ncompositions, followed by a diffusion model to generate crystal structures. The\nvalence constraint enables orders-of-magnitude more efficient chemical valence\nchecking, compared to pure data-driven approaches with post-screening. When\nfine-tuned on stability metrics, CrysVCD achieves 85% thermodynamic stability\nand 68% phonon stability. Moreover, CrysVCD supports conditional generation of\nfunctional materials, enabling discovery of candidates such as high thermal\nconductivity semiconductors and high-$\\kappa$ dielectric compounds. Designed as\na general-purpose plugin, CrysVCD can be integrated into diverse generative\npipeline to promote chemical validity, offering a reliable, scientifically\ngrounded path for materials discovery.",
@@ -19212,7 +19257,7 @@
         "cs.AI"
       ],
       "id": "2508.05648v1",
-      "page": 22,
+      "page": 23,
       "primary_category": "cs.IR",
       "published": "2025-07-25T20:47:01+00:00",
       "summary": "Research groups face persistent challenges in capturing, storing, and retrieving knowledge that is distributed across team members. Although structured data intended for analysis and publication is often well managed, much of a group's collective knowledge remains informal, fragmented, or undocumented--often passed down orally through meetings, mentoring, and day-to-day collaboration. This includes private resources such as emails, meeting notes, training materials, and ad hoc documentation. Together, these reflect the group's tacit knowledge--the informal, experience-based expertise that underlies much of their work. Accessing this knowledge can be difficult, requiring significant time and insider understanding. Retrieval-augmented generation (RAG) systems offer promising solutions by enabling users to query and generate responses grounded in relevant source material. However, most current RAG-LLM systems are oriented toward public documents and overlook the privacy concerns of internal research materials. We introduce AquiLLM (pronounced ah-quill-em), a lightweight, modular RAG system designed to meet the needs of research groups. AquiLLM supports varied document types and configurable privacy settings, enabling more effective access to both formal and informal knowledge within scholarly groups.",
@@ -20079,7 +20124,7 @@
         "cs.LG"
       ],
       "id": "2507.05184v1",
-      "page": 23,
+      "page": 24,
       "primary_category": "cs.CV",
       "published": "2025-07-07T16:40:35+00:00",
       "summary": "Characterizing quantum flakes is a critical step in quantum hardware\nengineering because the quality of these flakes directly influences qubit\nperformance. Although computer vision methods for identifying two-dimensional\nquantum flakes have emerged, they still face significant challenges in\nestimating flake thickness. These challenges include limited data, poor\ngeneralization, sensitivity to domain shifts, and a lack of physical\ninterpretability. In this paper, we introduce one of the first Physics-informed\nAdaptation Learning approaches to overcome these obstacles. We focus on two\nmain issues, i.e., data scarcity and generalization. First, we propose a new\nsynthetic data generation framework that produces diverse quantum flake samples\nacross various materials and configurations, reducing the need for\ntime-consuming manual collection. Second, we present $\\varphi$-Adapt, a\nphysics-informed adaptation method that bridges the performance gap between\nmodels trained on synthetic data and those deployed in real-world settings.\nExperimental results show that our approach achieves state-of-the-art\nperformance on multiple benchmarks, outperforming existing methods. Our\nproposed approach advances the integration of physics-based modeling and domain\nadaptation. It also addresses a critical gap in leveraging synthesized data for\nreal-world 2D material analysis, offering impactful tools for deep learning and\nmaterials science communities.",
@@ -20097,7 +20142,7 @@
         "cs.LG"
       ],
       "id": "2507.05024v1",
-      "page": 23,
+      "page": 24,
       "primary_category": "cond-mat.dis-nn",
       "published": "2025-07-07T14:08:10+00:00",
       "summary": "Generative models show great promise for the inverse design of molecules and\ninorganic crystals, but remain largely ineffective within more complex\nstructures such as amorphous materials. Here, we present a diffusion model that\nreliably generates amorphous structures up to 1000 times faster than\nconventional simulations across processing conditions, compositions, and data\nsources. Generated structures recovered the short- and medium-range order,\nsampling diversity, and macroscopic properties of silica glass, as validated by\nsimulations and an information-theoretical strategy. Conditional generation\nallowed sampling large structures at low cooling rates of 10$^{-2}$ K/ps to\nuncover a ductile-to-brittle transition and mesoporous silica structures.\nExtension to metallic glassy systems accurately reproduced local structures and\nproperties from both computational and experimental datasets, demonstrating how\nsynthetic data can be generated from characterization results. Our methods\nprovide a roadmap for the design and simulation of amorphous materials\npreviously inaccessible to computational methods.",
@@ -20980,7 +21025,7 @@
         "cs.AI"
       ],
       "id": "2506.19863v2",
-      "page": 24,
+      "page": 25,
       "primary_category": "physics.comp-ph",
       "published": "2025-06-10T09:28:18+00:00",
       "summary": "The AI for Nuclear Energy workshop at Oak Ridge National Laboratory evaluated\nthe potential of Large Language Models (LLMs) to accelerate fusion and fission\nresearch. Fourteen interdisciplinary teams explored diverse nuclear science\nchallenges using ChatGPT, Gemini, Claude, and other AI models over a single\nday. Applications ranged from developing foundation models for fusion reactor\ncontrol to automating Monte Carlo simulations, predicting material degradation,\nand designing experimental programs for advanced reactors. Teams employed\nstructured workflows combining prompt engineering, deep research capabilities,\nand iterative refinement to generate hypotheses, prototype code, and research\nstrategies. Key findings demonstrate that LLMs excel at early-stage\nexploration, literature synthesis, and workflow design, successfully\nidentifying research gaps and generating plausible experimental frameworks.\nHowever, significant limitations emerged, including difficulties with novel\nmaterials designs, advanced code generation for modeling and simulation, and\ndomain-specific details requiring expert validation. The successful outcomes\nresulted from expert-driven prompt engineering and treating AI as a\ncomplementary tool rather than a replacement for physics-based methods. The\nworkshop validated AI's potential to accelerate nuclear energy research through\nrapid iteration and cross-disciplinary synthesis while highlighting the need\nfor curated nuclear-specific datasets, workflow automation, and specialized\nmodel development. These results provide a roadmap for integrating AI tools\ninto nuclear science workflows, potentially reducing development cycles for\nsafer, more efficient nuclear energy systems while maintaining rigorous\nscientific standards.",
@@ -21070,7 +21115,7 @@
         "physics.ins-det"
       ],
       "id": "2506.08423v2",
-      "page": 24,
+      "page": 25,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-06-10T03:54:36+00:00",
       "summary": "Microscopy is a primary source of information on materials structure and\nfunctionality at nanometer and atomic scales. The data generated is often\nwell-structured, enriched with metadata and sample histories, though not always\nconsistent in detail or format. The adoption of Data Management Plans (DMPs) by\nmajor funding agencies promotes preservation and access. However, deriving\ninsights remains difficult due to the lack of standardized code ecosystems,\nbenchmarks, and integration strategies. As a result, data usage is inefficient\nand analysis time is extensive. In addition to post-acquisition analysis, new\nAPIs from major microscope manufacturers enable real-time, ML-based analytics\nfor automated decision-making and ML-agent-controlled microscope operation.\nYet, a gap remains between the ML and microscopy communities, limiting the\nimpact of these methods on physics, materials discovery, and optimization.\nHackathons help bridge this divide by fostering collaboration between ML\nresearchers and microscopy experts. They encourage the development of novel\nsolutions that apply ML to microscopy, while preparing a future workforce for\ninstrumentation, materials science, and applied ML. This hackathon produced\nbenchmark datasets and digital twins of microscopes to support community growth\nand standardized workflows. All related code is available at GitHub:\nhttps://github.com/KalininGroup/Mic-hackathon-2024-codes-publication/tree/1.0.0.1",
@@ -21933,7 +21978,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2505.13424v3",
-      "page": 25,
+      "page": 26,
       "primary_category": "physics.chem-ph",
       "published": "2025-05-19T17:53:45+00:00",
       "summary": "The development of semiempirical models to simplify quantum mechanical descriptions of atomistic systems is a practice that started soon after the discovery of quantum mechanics and continues to the present day. There are now many methods for atomistic simulation with many software implementations and many users, on a scale large enough to be considered as a software market. Semiempirical models occupied a large share of this market in its early days, but the research activity in atomistic simulation has steadily polarized over the last three decades towards general-purpose but expensive ab initio quantum mechanics methods and fast but special-purpose molecular mechanics methods. I offer perspective on recent trends in atomistic simulation from the middle ground of semiempirical modeling, to learn from its past success and consider its possible paths to future growth. In particular, there is a lot of ongoing research activity in combining semiempirical quantum mechanics with machine learning models and some unrealized possibilities of tighter integration between ab initio and semiempirical quantum mechanics with more flexible theoretical frameworks and more modular software components.",
@@ -21956,7 +22001,7 @@
         "cs.AI"
       ],
       "id": "2506.01994v1",
-      "page": 25,
+      "page": 26,
       "primary_category": "cond-mat.soft",
       "published": "2025-05-19T04:42:18+00:00",
       "summary": "Accurate prediction of polymer material properties through data-driven\napproaches greatly accelerates novel material development by reducing redundant\nexperiments and trial-and-error processes. However, inevitable outliers in\nempirical measurements can severely skew machine learning results, leading to\nerroneous prediction models and suboptimal material designs. To address this\nlimitation, we propose a novel approach to enhance dataset quality efficiently\nby integrating multi-algorithm outlier detection with selective\nre-experimentation of unreliable outlier cases. To validate the empirical\neffectiveness of the approach, we systematically construct a new dataset\ncontaining 701 measurements of three key mechanical properties: glass\ntransition temperature ($T_g$), tan $\\delta$ peak, and crosslinking density\n($v_{c}$). To demonstrate its general applicability, we report the performance\nimprovements across multiple machine learning models, including Elastic Net,\nSVR, Random Forest, and TPOT, to predict the three key properties. Our method\nreliably reduces prediction error (RMSE) and significantly improves accuracy\nwith minimal additional experimental work, requiring only about 5% of the\ndataset to be re-measured. These findings highlight the importance of data\nquality enhancement in achieving reliable machine learning applications in\npolymer science and present a scalable strategy for improving predictive\nreliability in materials science.",
@@ -22850,7 +22895,7 @@
         "cs.MA"
       ],
       "id": "2504.14110v1",
-      "page": 26,
+      "page": 27,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-04-18T23:54:25+00:00",
       "summary": "Generative models and machine learning promise accelerated material discovery\nin MOFs for CO2 capture and water harvesting but face significant challenges\nnavigating vast chemical spaces while ensuring synthetizability. Here, we\npresent MOFGen, a system of Agentic AI comprising interconnected agents: a\nlarge language model that proposes novel MOF compositions, a diffusion model\nthat generates crystal structures, quantum mechanical agents that optimize and\nfilter candidates, and synthetic-feasibility agents guided by expert rules and\nmachine learning. Trained on all experimentally reported MOFs and computational\ndatabases, MOFGen generated hundreds of thousands of novel MOF structures and\nsynthesizable organic linkers. Our methodology was validated through\nhigh-throughput experiments and the successful synthesis of five \"AI-dreamt\"\nMOFs, representing a major step toward automated synthesizable material\ndiscovery.",
@@ -22883,7 +22928,7 @@
         "cs.AI"
       ],
       "id": "2504.13344v1",
-      "page": 26,
+      "page": 27,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-04-17T21:26:48+00:00",
       "summary": "AI-powered autonomous experimentation (AI/AE) can accelerate materials discovery but its effectiveness for electronic materials is hindered by data scarcity from lengthy and complex design-fabricate-test-analyze cycles. Unlike experienced human scientists, even advanced AI algorithms in AI/AE lack the adaptability to make informative real-time decisions with limited datasets. Here, we address this challenge by developing and implementing an AI decision interface on our AI/AE system. The central element of the interface is an AI advisor that performs real-time progress monitoring, data analysis, and interactive human-AI collaboration for actively adapting to experiments in different stages and types. We applied this platform to an emerging type of electronic materials-mixed ion-electron conducting polymers (MIECPs) -- to engineer and study the relationships between multiscale morphology and properties. Using organic electrochemical transistors (OECT) as the testing-bed device for evaluating the mixed-conducting figure-of-merit -- the product of charge-carrier mobility and the volumetric capacitance (μC*), our adaptive AI/AE platform achieved a 150% increase in μC* compared to the commonly used spin-coating method, reaching 1,275 F cm-1 V-1 s-1 in just 64 autonomous experimental trials. A study of 10 statistically selected samples identifies two key structural factors for achieving higher volumetric capacitance: larger crystalline lamellar spacing and higher specific surface area, while also uncovering a new polymer polymorph in this material.",
@@ -23727,7 +23772,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2503.12324v2",
-      "page": 27,
+      "page": 28,
       "primary_category": "cond-mat.mes-hall",
       "published": "2025-03-16T02:39:35+00:00",
       "summary": "The 7x7 reconstruction of Si(111) surface is widely understood by the dimer-adatom-stacking-fault model (DAS), but the predicted metallicity of DAS contradicts experimental signs of insulation. It is still challenge to predict DAS-like reconstructions by traditional method to solve such a puzzle. Here, we show that low-energy reconstructions of Si(111)-7x7 surface with (DAS-d8-T12, DAS-d8-T9H3-A, DAS-d8-T9H3-B and DAS-d8-T6H6) and without (AB-d10-T12, AB-d10-T9H3, AA-d10-T12 and AA-d10-T9H3) stacking-fault can be quickly discovered by graph theory as implemented in RG2 code for crystal structure prediction. They exhibit comparable stability to the DAS (DAS-d8-T12) model and similar STM patterns, offering a plausible explanation for the observed Si(111)-7x7 reconstruction. All these reconstructions exhibit metallic behavior in the nonmagnetic (NM) state with isolated narrow bands crossing the Fermi level in varying occupancy. And they are further confirmed as ferromagnetic (FM) metals (DAS-d8-T9H3-B), half-metals (DAS-d8-T12, AB-d10-T9H3, AA-d10-T12 and AA-d10-T9H3), half-semimetals (DAS-d8-T9H3-A and DAS-d8-T6H6) and even insulators (AB-d10-T12), depending their occupancies of the NM band structures. These findings not only demonstrate the rich electromagnetic phases of reconstructed Si(111) surfaces and their potential for spintronic applications, but also provide a plausible physical explanation for the metal-insulator transition observed on the Si(111) surface.",
@@ -23744,7 +23789,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2503.12057v2",
-      "page": 27,
+      "page": 28,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-03-15T09:06:10+00:00",
       "summary": "The electromechanical response of PbZr0.52Ti0.48O3 (PZT) near the\nmorphotropic phase boundary (MPB) is strongly influenced by crystallographic\ntexture and residual stress, both of which affect domain switching behavior.\nWhile these effects are critical for optimizing sensors, actuators, and MEMS\ndevices, their combined influence remains poorly understood. We present a\ncomputational micromechanical model that captures texture- and stress-dependent\npolarization switching in MPB PZT. The framework incorporates both tetragonal\nand rhombohedral domain switching, along with interphase transformations,\nenabling accurate simulation of nonlinear electromechanical behavior. The model\nreproduces key experimental trends, including enhanced piezoelectric response\nin (001)-textured ceramics, and degradation under high in-plane stress. The\nimplementation, provided as open-source MATLAB code, offers an accessible\nplatform for experimentalists and materials designers to explore and interpret\nelectromechanical behavior. By linking microstructural orientation and stress\nstate to macroscopic response, this work provides a practical tool for\nunderstanding and designing next-generation piezoelectric materials.",
@@ -24715,7 +24760,7 @@
         "cs.LG"
       ],
       "id": "2502.06485v4",
-      "page": 28,
+      "page": 29,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2025-02-10T14:04:23+00:00",
       "summary": "Crystalline materials often exhibit a high level of symmetry. However, most generative models do not account for symmetry, but rather model each atom without any constraints on its position or element. We propose a generative model, Wyckoff Diffusion (WyckoffDiff), which generates symmetry-based descriptions of crystals. This is enabled by considering a crystal structure representation that encodes all symmetry, and we design a novel neural network architecture which enables using this representation inside a discrete generative model framework. In addition to respecting symmetry by construction, the discrete nature of our model enables fast generation. We additionally present a new metric, Fréchet Wrenformer Distance, which captures the symmetry aspects of the materials generated, and we benchmark WyckoffDiff against recently proposed generative models for crystal generation. As a proof-of-concept study, we use WyckoffDiff to find new materials below the convex hull of thermodynamical stability.",
@@ -24735,7 +24780,7 @@
         "stat.ML"
       ],
       "id": "2502.06379v3",
-      "page": 28,
+      "page": 29,
       "primary_category": "cs.LG",
       "published": "2025-02-10T11:59:02+00:00",
       "summary": "A recent line of research has exploited pre-trained generative diffusion models as priors for solving Bayesian inverse problems. We contribute to this research direction by designing a sequential Monte Carlo method for linear-Gaussian inverse problems which builds on \"decoupled diffusion\", where the generative process is designed such that larger updates to the sample are possible. The method is asymptotically exact and we demonstrate the effectiveness of our Decoupled Diffusion Sequential Monte Carlo (DDSMC) algorithm on both synthetic as well as protein and image data. Further, we demonstrate how the approach can be extended to discrete data.",
@@ -25075,7 +25120,7 @@
         "cs.LG",
         "cs.AI"
       ],
-      "id": "2502.02016v1",
+      "id": "2502.02016v2",
       "page": 29,
       "primary_category": "cs.LG",
       "published": "2025-02-04T05:07:13+00:00",
@@ -25575,7 +25620,7 @@
         "cs.LG"
       ],
       "id": "2412.20796v2",
-      "page": 29,
+      "page": 30,
       "primary_category": "cs.DC",
       "published": "2024-12-30T08:38:09+00:00",
       "summary": "Graph neural network universal interatomic potentials (GNN-UIPs) have\ndemonstrated remarkable generalization and transfer capabilities in material\ndiscovery and property prediction. These models can accelerate molecular\ndynamics (MD) simulation by several orders of magnitude while maintaining\n\\textit{ab initio} accuracy, making them a promising new paradigm in material\nsimulations. One notable example is Crystal Hamiltonian Graph Neural Network\n(CHGNet), pretrained on the energies, forces, stresses, and magnetic moments\nfrom the MPtrj dataset, representing a state-of-the-art GNN-UIP model for\ncharge-informed MD simulations. However, training the CHGNet model is\ntime-consuming(8.3 days on one A100 GPU) for three reasons: (i) requiring\nmulti-layer propagation to reach more distant atom information, (ii) requiring\nsecond-order derivatives calculation to finish weights updating and (iii) the\nimplementation of reference CHGNet does not fully leverage the computational\ncapabilities. This paper introduces FastCHGNet, an optimized CHGNet, with three\ncontributions: Firstly, we design innovative Force/Stress Readout modules to\ndecompose Force/Stress prediction. Secondly, we adopt massive optimizations\nsuch as kernel fusion, redundancy bypass, etc, to exploit GPU computation power\nsufficiently. Finally, we extend CHGNet to support multiple GPUs and propose a\nload-balancing technique to enhance GPU utilization. Numerical results show\nthat FastCHGNet reduces memory footprint by a factor of 3.59. The final\ntraining time of FastCHGNet can be decreased to \\textbf{1.53 hours} on 32 GPUs\nwithout sacrificing model accuracy.",
@@ -25600,7 +25645,7 @@
         "cs.AI"
       ],
       "id": "2412.19284v2",
-      "page": 29,
+      "page": 30,
       "primary_category": "cs.LG",
       "published": "2024-12-26T17:02:19+00:00",
       "summary": "PearSAN is a machine learning-assisted optimization algorithm applicable to inverse design problems with large design spaces, where traditional optimizers struggle. The algorithm leverages the latent space of a generative model for rapid sampling and employs a Pearson correlated surrogate model to predict the figure of merit of the true design metric. As a showcase example, PearSAN is applied to thermophotovoltaic (TPV) metasurface design by matching the working bands between a thermal radiator and a photovoltaic cell. PearSAN can work with any pretrained generative model with a discretized latent space, making it easy to integrate with VQ-VAEs and binary autoencoders. Its novel Pearson correlational loss can be used as both a latent regularization method, similar to batch and layer normalization, and as a surrogate training loss. We compare both to previous energy matching losses, which are shown to enforce poor regularization and performance, even with upgraded affine parameters. PearSAN achieves a state-of-the-art maximum design efficiency of 97%, and is at least an order of magnitude faster than previous methods, with an improved maximum figure-of-merit gain.",
@@ -26643,7 +26688,7 @@
         "cs.AI"
       ],
       "id": "2411.09429v4",
-      "page": 30,
+      "page": 31,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2024-11-14T13:25:04+00:00",
       "summary": "The discovery of advanced materials is the cornerstone of human technological\ndevelopment and progress. The structures of materials and their corresponding\nproperties are essentially the result of a complex interplay of multiple\ndegrees of freedom such as lattice, charge, spin, symmetry, and topology. This\nposes significant challenges for the inverse design methods of materials.\nHumans have long explored new materials through a large number of experiments\nand proposed corresponding theoretical systems to predict new material\nproperties and structures. With the improvement of computational power,\nresearchers have gradually developed various electronic structure calculation\nmethods, such as the density functional theory and high-throughput\ncomputational methods. Recently, the rapid development of artificial\nintelligence technology in the field of computer science has enabled the\neffective characterization of the implicit association between material\nproperties and structures, thus opening up an efficient paradigm for the\ninverse design of functional materials. A significant progress has been made in\ninverse design of materials based on generative and discriminative models,\nattracting widespread attention from researchers. Considering this rapid\ntechnological progress, in this survey, we look back on the latest advancements\nin AI-driven inverse design of materials by introducing the background, key\nfindings, and mainstream technological development routes. In addition, we\nsummarize the remaining issues for future directions. This survey provides the\nlatest overview of AI-driven inverse design of materials, which can serve as a\nuseful resource for researchers.",
@@ -26666,7 +26711,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2411.08464v3",
-      "page": 30,
+      "page": 31,
       "primary_category": "cs.AI",
       "published": "2024-11-13T09:36:50+00:00",
       "summary": "The design of crystal materials plays a critical role in areas such as new energy development, biomedical engineering, and semiconductors. Recent advances in data-driven methods have enabled the generation of diverse crystal structures. However, most existing approaches still rely on random sampling without strict constraints, requiring multiple post-processing steps to identify stable candidates with the desired physical and chemical properties. In this work, we present a new constrained generation framework that takes multiple constraints as input and enables the generation of crystal structures with specific chemical and properties. In this framework, intermediate constraints, such as symmetry information and composition ratio, are generated by a constraint generator based on large language models (LLMs), which considers the target properties. These constraints are then used by a subsequent crystal structure generator to ensure that the structure generation process is under control. Our method generates crystal structures with a probability of meeting the target properties that is more than twice that of existing approaches. Furthermore, nearly 100% of the generated crystals strictly adhere to predefined chemical composition, eliminating the risks of supply chain during production.",
@@ -27499,7 +27544,7 @@
         "cs.AI"
       ],
       "id": "2409.06756v1",
-      "page": 31,
+      "page": 32,
       "primary_category": "cs.LG",
       "published": "2024-09-10T16:28:50+00:00",
       "summary": "Materials design often relies on human-generated hypotheses, a process\ninherently limited by cognitive constraints such as knowledge gaps and limited\nability to integrate and extract knowledge implications, particularly when\nmultidisciplinary expertise is required. This work demonstrates that large\nlanguage models (LLMs), coupled with prompt engineering, can effectively\ngenerate non-trivial materials hypotheses by integrating scientific principles\nfrom diverse sources without explicit design guidance by human experts. These\ninclude design ideas for high-entropy alloys with superior cryogenic properties\nand halide solid electrolytes with enhanced ionic conductivity and formability.\nThese design ideas have been experimentally validated in high-impact\npublications in 2023 not available in the LLM training data, demonstrating the\nLLM's ability to generate highly valuable and realizable innovative ideas not\nestablished in the literature. Our approach primarily leverages materials\nsystem charts encoding processing-structure-property relationships, enabling\nmore effective data integration by condensing key information from numerous\npapers, and evaluation and categorization of numerous hypotheses for human\ncognition, both through the LLM. This LLM-driven approach opens the door to new\navenues of artificial intelligence-driven materials discovery by accelerating\ndesign, democratizing innovation, and expanding capabilities beyond the\ndesigner's direct knowledge.",
@@ -27522,7 +27567,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2409.06191v1",
-      "page": 31,
+      "page": 32,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2024-09-10T03:42:23+00:00",
       "summary": "Discovering functional crystalline materials through computational methods\nremains a formidable challenge in materials science. Here, we introduce\nVQCrystal, an innovative deep learning framework that leverages discrete latent\nrepresentations to overcome key limitations in current approaches to crystal\ngeneration and inverse design. VQCrystal employs a hierarchical VQ-VAE\narchitecture to encode global and atom-level crystal features, coupled with a\nmachine learning-based inter-atomic potential(IAP) model and a genetic\nalgorithm to realize property-targeted inverse design. Benchmark evaluations on\ndiverse datasets demonstrate VQCrystal's advanced capabilities in\nrepresentation learning and novel crystal discovery. Notably, VQCrystal\nachieves state-of-the-art performance with 91.93\\% force validity and a\nFr\\'echet Distance of 0.152 on MP-20, indicating both strong validity and high\ndiversity in the sampling process. To demonstrate real-world applicability, we\napply VQCrystal for both 3D and 2D material design. For 3D materials, the\ndensity-functional theory validation confirmed that 63.04\\% of bandgaps and\n99\\% of formation energies of the 56 filtered materials matched the target\nrange. Moreover, 437 generated materials were validated as existing entries in\nthe full database outside the training set. For the discovery of 2D materials,\n73.91\\% of 23 filtered structures exhibited high stability with formation\nenergies below -1 eV/atom. Our results highlight VQCrystal's potential to\naccelerate the discovery of novel materials with tailored properties.",
@@ -28336,7 +28381,7 @@
         "cs.LG"
       ],
       "id": "2407.08722v2",
-      "page": 32,
+      "page": 33,
       "primary_category": "cs.RO",
       "published": "2024-07-11T17:55:49+00:00",
       "summary": "Mirroring the complex structures and diverse functions of natural organisms is a long-standing challenge in robotics. Modern fabrication techniques have greatly expanded the feasible hardware, but using these systems requires control software to translate the desired motions into actuator commands. Conventional robots can easily be modeled as rigid links connected by joints, but it remains an open challenge to model and control biologically inspired robots that are often soft or made of several materials, lack sensing capabilities, and may change their material properties with use. Here, we introduce a method that uses deep neural networks to map a video stream of a robot to its visuomotor Jacobian field (the sensitivity of all 3D points to the robot's actuators). Our method enables the control of robots from only a single camera, makes no assumptions about the robots' materials, actuation, or sensing, and is trained without expert intervention by observing the execution of random commands. We demonstrate our method on a diverse set of robot manipulators that vary in actuation, materials, fabrication, and cost. Our approach achieves accurate closed-loop control and recovers the causal dynamic structure of each robot. Because it enables robot control using a generic camera as the only sensor, we anticipate that our work will broaden the design space of robotic systems and serve as a starting point for lowering the barrier to robotic automation.",
@@ -28356,7 +28401,7 @@
         "physics.optics"
       ],
       "id": "2407.07736v1",
-      "page": 32,
+      "page": 33,
       "primary_category": "physics.chem-ph",
       "published": "2024-07-10T15:06:59+00:00",
       "summary": "The frequency-dependent optical spectrum is pivotal for a broad range of applications, from material characterization to optoelectronics and energy harvesting. Data-driven surrogate models, trained on density functional theory (DFT) data, have effectively alleviated the scalability limitations of DFT while preserving its chemical accuracy, expediting material discovery. However, prevailing machine learning (ML) efforts often focus on scalar properties such as the band gap, overlooking the complexities of optical spectra. In this work, we employ deep graph neural networks (GNNs) to predict the frequency-dependent complex-valued dielectric function across the infrared, visible, and ultraviolet spectra directly from crystal structures. We explore multiple architectures for multi-output spectral representation of the dielectric function and utilize various multi-fidelity learning strategies, such as transfer learning and fidelity embedding, to address the challenges associated with the scarcity of high-fidelity DFT data. Additionally, we model key solar cell absorption efficiency metrics, demonstrating that learning these parameters is enhanced when integrated through a learning bias within the learning of the frequency-dependent absorption coefficient. This study demonstrates that leveraging multi-output and multi-fidelity ML techniques enables accurate predictions of optical spectra from crystal structures, providing a versatile tool for rapidly screening materials for optoelectronics, optical sensing, and solar energy applications across an extensive frequency spectrum.",
@@ -29242,7 +29287,7 @@
         "cs.CE"
       ],
       "id": "2405.13964v4",
-      "page": 33,
+      "page": 34,
       "primary_category": "cs.LG",
       "published": "2024-05-22T20:00:19+00:00",
       "summary": "Offline model-based optimization (MBO) aims to maximize a black-box objective\nfunction using only an offline dataset of designs and scores. These tasks span\nvarious domains, such as robotics, material design, and protein and molecular\nengineering. A common approach involves training a surrogate model using\nexisting designs and their corresponding scores, and then generating new\ndesigns through gradient-based updates with respect to the surrogate model.\nThis method suffers from the out-of-distribution issue, where the surrogate\nmodel may erroneously predict high scores for unseen designs. To address this\nchallenge, we introduce a novel method, Design Editing for Offline Model-based\nOptimization (DEMO), which leverages a diffusion prior to calibrate overly\noptimized designs. DEMO first generates pseudo design candidates by performing\ngradient ascent with respect to a surrogate model. While these pseudo design\ncandidates contain information beyond the offline dataset, they might be\ninvalid or have erroneously high predicted scores. Therefore, to address this\nchallenge while utilizing the information provided by pseudo design candidates,\nwe propose an editing process to refine these pseudo design candidates. We\nintroduce noise to the pseudo design candidates and subsequently denoise them\nwith a diffusion prior trained on the offline dataset, ensuring they align with\nthe distribution of valid designs. Empirical evaluations on seven offline MBO\ntasks show that, with properly tuned hyperparameters, DEMOs score is\ncompetitive with the best previously reported scores in the literature.",
@@ -29272,7 +29317,7 @@
         "cs.SE"
       ],
       "id": "2405.13930v2",
-      "page": 33,
+      "page": 34,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2024-05-22T18:59:39+00:00",
       "summary": "The recent advent of autonomous laboratories, coupled with algorithms for\nhigh-throughput screening and active learning, promises to accelerate materials\ndiscovery and innovation. As these autonomous systems grow in complexity, the\ndemand for robust and efficient workflow management software becomes\nincreasingly critical. In this paper, we introduce AlabOS, a general-purpose\nsoftware framework for orchestrating experiments and managing resources, with\nan emphasis on automated laboratories for materials synthesis and\ncharacterization. AlabOS features a reconfigurable experiment workflow model\nand a resource reservation mechanism, enabling the simultaneous execution of\nvaried workflows composed of modular tasks while eliminating conflicts between\ntasks. To showcase its capability, we demonstrate the implementation of AlabOS\nin a prototype autonomous materials laboratory, A-Lab, with around 3,500\nsamples synthesized over 1.5 years.",
@@ -30118,7 +30163,7 @@
         "cs.CL"
       ],
       "id": "2403.11996v3",
-      "page": 34,
+      "page": 35,
       "primary_category": "cs.LG",
       "published": "2024-03-18T17:30:27+00:00",
       "summary": "Leveraging generative Artificial Intelligence (AI), we have transformed a\ndataset comprising 1,000 scientific papers into an ontological knowledge graph.\nThrough an in-depth structural analysis, we have calculated node degrees,\nidentified communities and connectivities, and evaluated clustering\ncoefficients and betweenness centrality of pivotal nodes, uncovering\nfascinating knowledge architectures. The graph has an inherently scale-free\nnature, is highly connected, and can be used for graph reasoning by taking\nadvantage of transitive and isomorphic properties that reveal unprecedented\ninterdisciplinary relationships that can be used to answer queries, identify\ngaps in knowledge, propose never-before-seen material designs, and predict\nmaterial behaviors. We compute deep node embeddings for combinatorial node\nsimilarity ranking for use in a path sampling strategy links dissimilar\nconcepts that have previously not been related. One comparison revealed\nstructural parallels between biological materials and Beethoven's 9th Symphony,\nhighlighting shared patterns of complexity through isomorphic mapping. In\nanother example, the algorithm proposed a hierarchical mycelium-based composite\nbased on integrating path sampling with principles extracted from Kandinsky's\n'Composition VII' painting. The resulting material integrates an innovative set\nof concepts that include a balance of chaos/order, adjustable porosity,\nmechanical strength, and complex patterned chemical functionalization. We\nuncover other isomorphisms across science, technology and art, revealing a\nnuanced ontology of immanence that reveal a context-dependent heterarchical\ninterplay of constituents. Graph-based generative AI achieves a far higher\ndegree of novelty, explorative capacity, and technical detail, than\nconventional approaches and establishes a widely useful framework for\ninnovation by revealing hidden connections.",
@@ -30141,7 +30186,7 @@
         "physics.comp-ph"
       ],
       "id": "2403.10846v2",
-      "page": 34,
+      "page": 35,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2024-03-16T07:54:19+00:00",
       "summary": "Recent advances in deep learning generative models (GMs) have created high\ncapabilities in accessing and assessing complex high-dimensional data, allowing\nsuperior efficiency in navigating vast material configuration space in search\nof viable structures. Coupling such capabilities with physically significant\ndata to construct trained models for materials discovery is crucial to moving\nthis emerging field forward. Here, we present a universal GM for crystal\nstructure prediction (CSP) via a conditional crystal diffusion variational\nautoencoder (Cond-CDVAE) approach, which is tailored to allow user-defined\nmaterial and physical parameters such as composition and pressure. This model\nis trained on an expansive dataset containing over 670,000 local minimum\nstructures, including a rich spectrum of high-pressure structures, along with\nambient-pressure structures in Materials Project database. We demonstrate that\nthe Cond-CDVAE model can generate physically plausible structures with high\nfidelity under diverse pressure conditions without necessitating local\noptimization, accurately predicting 59.3% of the 3,547 unseen ambient-pressure\nexperimental structures within 800 structure samplings, with the accuracy rate\nclimbing to 83.2% for structures comprising fewer than 20 atoms per unit cell.\nThese results meet or exceed those achieved via conventional CSP methods based\non global optimization. The present findings showcase substantial potential of\nGMs in the realm of CSP.",
@@ -30985,7 +31030,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2401.11768v1",
-      "page": 35,
+      "page": 36,
       "primary_category": "cs.LG",
       "published": "2024-01-22T09:03:16+00:00",
       "summary": "Property prediction is a fundamental task in crystal material research. To model atoms and structures, structures represented as graphs are widely used and graph learning-based methods have achieved significant progress. Bond angles and bond distances are two key structural information that greatly influence crystal properties. However, most of the existing works only consider bond distances and overlook bond angles. The main challenge lies in the time cost of handling bond angles, which leads to a significant increase in inference time. To solve this issue, we first propose a crystal structure modeling based on dual scale neighbor partitioning mechanism, which uses a larger scale cutoff for edge neighbors and a smaller scale cutoff for angle neighbors. Then, we propose a novel Atom-Distance-Angle Graph Neural Network (ADA-GNN) for property prediction tasks, which can process node information and structural information separately. The accuracy of predictions and inference time are improved with the dual scale modeling and the specially designed architecture of ADA-GNN. The experimental results validate that our approach achieves state-of-the-art results in two large-scale material benchmark datasets on property prediction tasks.",
@@ -31003,7 +31048,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2401.11234v3",
-      "page": 35,
+      "page": 36,
       "primary_category": "cond-mat.soft",
       "published": "2024-01-20T14:07:32+00:00",
       "summary": "Most approaches for designing self-assembled materials focus on the\nthermodynamic stability of a target structure or crystal polymorph. Yet in\npractice, the outcome of a self-assembly process is often controlled by kinetic\npathways. Here we present an efficient machine learning-guided design algorithm\nto identify globally optimal interaction potentials that maximize both the\nthermodynamic yield and kinetic accessibility of a target polymorph. We show\nthat optimal potentials exist along a Pareto front, indicating the possibility\nof a trade-off between the thermodynamic and kinetic objectives. Although the\nextent of this trade-off depends on the target polymorph and the assembly\nconditions, we generically find that the trade-off arises from a competition\namong alternative polymorphs: The most kinetically optimal potentials, which\nfavor the target polymorph on short timescales, tend to stabilize a competing\npolymorph at longer times. Our work establishes a general-purpose approach for\nmulti-objective self-assembly optimization, reveals fundamental trade-offs\nbetween crystallization speed and defect formation in the presence of competing\npolymorphs, and suggests guiding principles for materials design algorithms\nthat optimize for kinetic accessibility.",
@@ -31872,7 +31917,7 @@
         "cs.LG"
       ],
       "id": "2311.09891v2",
-      "page": 36,
+      "page": 37,
       "primary_category": "cond-mat.other",
       "published": "2023-11-16T13:38:00+00:00",
       "summary": "It stands to reason that the amount and the quality of data is of key\nimportance for setting up accurate AI-driven models. Among others, a\nfundamental aspect to consider is the bias introduced during sample selection\nin database generation. This is particularly relevant when a model is trained\non a specialized dataset to predict a property of interest, and then applied to\nforecast the same property over samples having a completely different genesis.\nIndeed, the resulting biased model will likely produce unreliable predictions\nfor many of those out-of-the-box samples. Neglecting such an aspect may hinder\nthe AI-based discovery process, even when high quality, sufficiently large and\nhighly reputable data sources are available. In this regard, with\nsuperconducting and thermoelectric materials as two prototypical case studies\nin the field of energy material discovery, we present and validate a new method\n(based on a classification strategy) capable of detecting, quantifying and\ncircumventing the presence of cross-domain data bias.",
@@ -31890,7 +31935,7 @@
         "cs.AI"
       ],
       "id": "2311.07361v2",
-      "page": 36,
+      "page": 37,
       "primary_category": "cs.CL",
       "published": "2023-11-13T14:26:12+00:00",
       "summary": "In recent years, groundbreaking advancements in natural language processing\nhave culminated in the emergence of powerful large language models (LLMs),\nwhich have showcased remarkable capabilities across a vast array of domains,\nincluding the understanding, generation, and translation of natural language,\nand even tasks that extend beyond language processing. In this report, we delve\ninto the performance of LLMs within the context of scientific discovery,\nfocusing on GPT-4, the state-of-the-art language model. Our investigation spans\na diverse range of scientific areas encompassing drug discovery, biology,\ncomputational chemistry (density functional theory (DFT) and molecular dynamics\n(MD)), materials design, and partial differential equations (PDE). Evaluating\nGPT-4 on scientific tasks is crucial for uncovering its potential across\nvarious research domains, validating its domain-specific expertise,\naccelerating scientific progress, optimizing resource allocation, guiding\nfuture model development, and fostering interdisciplinary research. Our\nexploration methodology primarily consists of expert-driven case assessments,\nwhich offer qualitative insights into the model's comprehension of intricate\nscientific concepts and relationships, and occasionally benchmark testing,\nwhich quantitatively evaluates the model's capacity to solve well-defined\ndomain-specific problems. Our preliminary exploration indicates that GPT-4\nexhibits promising potential for a variety of scientific applications,\ndemonstrating its aptitude for handling complex problem-solving and knowledge\nintegration tasks. Broadly speaking, we evaluate GPT-4's knowledge base,\nscientific understanding, scientific numerical calculation abilities, and\nvarious scientific prediction capabilities.",
@@ -32727,7 +32772,7 @@
         "cs.LG"
       ],
       "id": "2309.00993v2",
-      "page": 37,
+      "page": 38,
       "primary_category": "cs.LG",
       "published": "2023-09-02T17:18:53+00:00",
       "summary": "The reason behind the remarkable properties of High-Entropy Alloys (HEAs) is rooted in the diverse phases and the crystal structures they contain. In the realm of material informatics, employing machine learning (ML) techniques to classify phases and crystal structures of HEAs has gained considerable significance. In this study, we assembled a new collection of 1345 HEAs with varying compositions to predict phases. Within this collection, there were 705 sets of data that were utilized to predict the crystal structures with the help of thermodynamics and electronic configuration. Our study introduces a methodical framework i.e., the Pearson correlation coefficient that helps in selecting the strongly co-related features to increase the prediction accuracy. This study employed five distinct boosting algorithms to predict phases and crystal structures, offering an enhanced guideline for improving the accuracy of these predictions. Among all these algorithms, XGBoost gives the highest accuracy of prediction (94.05%) for phases and LightGBM gives the highest accuracy of prediction of crystal structure of the phases (90.07%). The quantification of the influence exerted by parameters on the model's accuracy was conducted and a new approach was made to elucidate the contribution of individual parameters in the process of phase prediction and crystal structure prediction.",
@@ -32750,7 +32795,7 @@
         "cs.LG"
       ],
       "id": "2308.16886v1",
-      "page": 37,
+      "page": 38,
       "primary_category": "physics.chem-ph",
       "published": "2023-08-31T17:45:34+00:00",
       "summary": "A machine learning approach is presented to accelerate the computation of\nblock polymer morphology evolution for large domains over long timescales. The\nstrategy exploits the separation of characteristic times between coarse-grained\nparticle evolution on the monomer scale and slow morphological evolution over\nmesoscopic scales. In contrast to empirical continuum models, the proposed\napproach learns stochastically driven defect annihilation processes directly\nfrom particle-based simulations. A UNet architecture that respects different\nboundary conditions is adopted, thereby allowing periodic and fixed substrate\nboundary conditions of arbitrary shape. Physical concepts are also introduced\nvia the loss function and symmetries are incorporated via data augmentation.\nThe model is validated using three different use cases. Explainable artificial\nintelligence methods are applied to visualize the morphology evolution over\ntime. This approach enables the generation of large system sizes and long\ntrajectories to investigate defect densities and their evolution under\ndifferent types of confinement. As an application, we demonstrate the\nimportance of accessing late-stage morphologies for understanding particle\ndiffusion inside a single block. This work has implications for directed\nself-assembly and materials design in micro-electronics, battery materials, and\nmembranes.",
@@ -33705,7 +33750,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2306.05344v2",
-      "page": 38,
+      "page": 39,
       "primary_category": "cs.LG",
       "published": "2023-06-08T16:46:11+00:00",
       "summary": "Crystal property prediction is a crucial aspect of developing novel materials. However, there are two technical challenges to be addressed for speeding up the investigation of crystals. First, labeling crystal properties is intrinsically difficult due to the high cost and time involved in physical simulations or lab experiments. Second, crystals adhere to a specific quantum chemical principle known as periodic invariance, which is often not captured by existing machine learning methods. To overcome these challenges, we propose the crystal-specific pre-training framework for learning crystal representations with self-supervision. The framework designs a mutex mask strategy for enhancing representation learning so as to alleviate the limited labels available for crystal property prediction. Moreover, we take into account the specific periodic invariance in crystal structures by developing a periodic invariance multi-graph module and periodic attribute learning within our framework. This framework has been tested on eight different tasks. The experimental results on these tasks show that the framework achieves promising prediction performance and is able to outperform recent strong baselines.",
@@ -33725,7 +33770,7 @@
         "cs.LG"
       ],
       "id": "2307.05380v1",
-      "page": 38,
+      "page": 39,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2023-06-07T15:30:03+00:00",
       "summary": "Graph neural networks are widely used in machine learning applied to\nchemistry, and in particular for material science discovery. For crystalline\nmaterials, however, generating graph-based representation from geometrical\ninformation for neural networks is not a trivial task. The periodicity of\ncrystalline needs efficient implementations to be processed in real-time under\na massively parallel environment. With the aim of training graph-based\ngenerative models of new material discovery, we propose an efficient tool to\ngenerate cutoff graphs and k-nearest-neighbours graphs of periodic structures\nwithin GPU optimization. We provide pyMatGraph a Pytorch-compatible framework\nto generate graphs in real-time during the training of neural network\narchitecture. Our tool can update a graph of a structure, making generative\nmodels able to update the geometry and process the updated graph during the\nforward propagation on the GPU side. Our code is publicly available at\nhttps://github.com/aklipf/mat-graph.",
@@ -34575,7 +34620,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2303.04872v1",
-      "page": 39,
+      "page": 40,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2023-03-08T20:25:39+00:00",
       "summary": "Using the first-principles calculations and La3Te4 as an example of an n-type\ngapped metal, we demonstrate that gapped metals can develop spontaneous defect\nformation resulting in off-stoichiometric compounds. Importantly, these\ncompounds have different free carrier concentrations and can be realized by\noptimizing synthesis conditions. The ability to manipulate the free carrier\nconcentration allows to tailor intraband and interband transitions, thus\ncontrolling the optoelectronic properties of materials in general.\nSpecifically, by realizing different off-stochiometric La3-xTe4 compounds, it\nis possible to reach specific crossings of the real part of the dielectric\nfunction with the zero line, reduce plasma frequency contribution to absorption\nspectra, or, more generally, induce metal-to-insulator transition. This is\nparticularly important in the context of optoelectronic, plasmonic, and\nepsilon-near-zero materials, as it enables materials design with a target\nfunctionality. While this work is limited to the specific gapped metal, we\ndemonstrate that the fundamental physics is transferable to other gapped metals\nand can be generally used to design a wide class of new\noptoelectronic/plasmonic materials.",
@@ -34595,7 +34640,7 @@
         "cond-mat.dis-nn"
       ],
       "id": "2303.03000v1",
-      "page": 39,
+      "page": 40,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2023-03-06T09:56:06+00:00",
       "summary": "Graph neural networks trained on large crystal structure databases are extremely effective in replacing ab initio calculations in the discovery and characterization of materials. However, crystal structure datasets comprising millions of materials exist only for the Perdew-Burke-Ernzerhof (PBE) functional. In this work, we investigate the effectiveness of transfer learning to extend these models to other density functionals. We show that pre-training significantly reduces the size of the dataset required to achieve chemical accuracy and beyond. We also analyze in detail the relationship between the transfer-learning performance and the size of the datasets used for the initial training of the model and transfer learning. We confirm a linear dependence of the error on the size of the datasets on a log-log scale, with a similar slope for both training and the pre-training datasets. This shows that further increasing the size of the pre-training dataset, i.e. performing additional calculations with a low-cost functional, is also effective, through transfer learning, in improving machine-learning predictions with the quality of a more accurate, and possibly computationally more involved functional. Lastly, we compare the efficacy of interproperty and intraproperty transfer learning.",
@@ -35415,7 +35460,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2211.04977v2",
-      "page": 40,
+      "page": 41,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2022-11-09T15:47:39+00:00",
       "summary": "This chapter illustrates the use of defect physics as a conceptual and\ntheoretical framework for understanding and designing battery materials. It\nstarts with a methodology for first-principles studies of defects in complex\ntransition-metal oxides. The chapter then considers defects that are activated\nin a cathode material during synthesis, during measurements, and during battery\nuse. Through these cases, it discusses possible defect landscapes in the\nmaterial and their implications, guidelines for materials design via\ndefect-controlled synthesis, mechanisms for electronic and ionic conduction and\nfor electrochemical extraction and (re-)insertion, and effects of doping.\nAlthough specific examples are taken from studies of battery cathode materials,\nthe computational approach and discussions are general and applicable to any\nionic, electronic, or mixed ionic-electronic conducting materials.",
@@ -35440,7 +35485,7 @@
         "q-bio.QM"
       ],
       "id": "2211.04257v1",
-      "page": 40,
+      "page": 41,
       "primary_category": "cs.LG",
       "published": "2022-11-05T17:48:59+00:00",
       "summary": "There is an increasing need in our society to achieve faster advances in\nScience to tackle urgent problems, such as climate changes, environmental\nhazards, sustainable energy systems, pandemics, among others. In certain\ndomains like chemistry, scientific discovery carries the extra burden of\nassessing risks of the proposed novel solutions before moving to the\nexperimental stage. Despite several recent advances in Machine Learning and AI\nto address some of these challenges, there is still a gap in technologies to\nsupport end-to-end discovery applications, integrating the myriad of available\ntechnologies into a coherent, orchestrated, yet flexible discovery process.\nSuch applications need to handle complex knowledge management at scale,\nenabling knowledge consumption and production in a timely and efficient way for\nsubject matter experts (SMEs). Furthermore, the discovery of novel functional\nmaterials strongly relies on the development of exploration strategies in the\nchemical space. For instance, generative models have gained attention within\nthe scientific community due to their ability to generate enormous volumes of\nnovel molecules across material domains. These models exhibit extreme\ncreativity that often translates in low viability of the generated candidates.\nIn this work, we propose a workbench framework that aims at enabling the\nhuman-AI co-creation to reduce the time until the first discovery and the\nopportunity costs involved. This framework relies on a knowledge base with\ndomain and process knowledge, and user-interaction components to acquire\nknowledge and advise the SMEs. Currently,the framework supports four main\nactivities: generative modeling, dataset triage, molecule adjudication, and\nrisk assessment.",
@@ -36302,7 +36347,7 @@
         "cs.SE"
       ],
       "id": "2207.03928v4",
-      "page": 41,
+      "page": 42,
       "primary_category": "cs.LG",
       "published": "2022-07-08T14:28:13+00:00",
       "summary": "With the growing availability of data within various scientific domains,\ngenerative models hold enormous potential to accelerate scientific discovery.\nThey harness powerful representations learned from datasets to speed up the\nformulation of novel hypotheses with the potential to impact material discovery\nbroadly. We present the Generative Toolkit for Scientific Discovery (GT4SD).\nThis extensible open-source library enables scientists, developers, and\nresearchers to train and use state-of-the-art generative models to accelerate\nscientific discovery focused on material design.",
@@ -36319,7 +36364,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2206.14948v1",
-      "page": 41,
+      "page": 42,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2022-06-29T23:28:34+00:00",
       "summary": "During the reversible insertion of ions, lattices in intercalation materials undergo structural transformations. These lattice transformations generate misfit strains and volume changes that, in turn, contribute to the structural decay of intercalation materials and limit their reversible cycling. In this paper, we draw on insights from shape-memory alloys, another class of phase transformation materials, that also undergo large lattice transformations but do so with negligible macroscopic volume changes and internal stresses. We develop a theoretical framework to predict structural transformations in intercalation compounds and establish crystallographic design rules necessary for forming shape-memory-like microstructures in intercalation materials. We use our framework to systematically screen open-source structural databases comprising n > 5000 pairs of intercalation compounds. We identify candidate compounds, such as Li$_x$Mn$_2$O$_4$ (Spinel), Li$_x$Ti$_2$(PO$_4$)$_3$ (NASICON), that approximately satisfy the crystallographic design rules and can be precisely doped to form shape-memory-like microstructures. Throughout, we compare our analytical results with experimental measurements of intercalation compounds. We find a direct correlation between structural transformations, microstructures, and increased capacity retention in these materials. These results, more generally, show that crystallographic designing of intercalation materials could be a novel route to discovering compounds that do not decay with continuous usage.",
@@ -37164,7 +37209,7 @@
         "physics.chem-ph"
       ],
       "id": "2202.07476v1",
-      "page": 42,
+      "page": 43,
       "primary_category": "cs.LG",
       "published": "2022-02-14T14:33:33+00:00",
       "summary": "The ultimate goal of various fields is to directly generate molecules with\ndesired properties, such as finding water-soluble molecules in drug development\nand finding molecules suitable for organic light-emitting diode (OLED) or\nphotosensitizers in the field of development of new organic materials. In this\nrespect, this study proposes a molecular graph generative model based on the\nautoencoder for de novo design. The performance of molecular graph conditional\nvariational autoencoder (MGCVAE) for generating molecules having specific\ndesired properties is investigated by comparing it to molecular graph\nvariational autoencoder (MGVAE). Furthermore, multi-objective optimization for\nMGCVAE was applied to satisfy two selected properties simultaneously. In this\nstudy, two physical properties -- logP and molar refractivity -- were used as\noptimization targets for the purpose of designing de novo molecules, especially\nin drug discovery. As a result, it was confirmed that among generated\nmolecules, 25.89% optimized molecules were generated in MGCVAE compared to\n0.66% in MGVAE. Hence, it demonstrates that MGCVAE effectively produced\ndrug-like molecules with two target properties. The results of this study\nsuggest that these graph-based data-driven models are one of the effective\nmethods of designing new molecules that fulfill various physical properties,\nsuch as drug discovery.",
@@ -37182,7 +37227,7 @@
         "cond-mat.str-el"
       ],
       "id": "2202.02251v3",
-      "page": 42,
+      "page": 43,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2022-02-04T17:34:12+00:00",
       "summary": "With the discovery of topological semimetals, it has been found that the band touching points near the Fermi level are of great importance. They give rise to many exciting phenomena in these materials. Moreover, these points, commonly known as nodes, are related to several properties of these semimetals. Thus, the proper estimation of their coordinates is extremely needed for better understanding of the properties of these materials. We have designed a Python 3 based code named PY-Nodes for efficiently finding the nodes present in a given material using first-principle approach. The present version of the code is interfaced with the WIEN2k package. For benchmarking the code, it has been tested on some famous materials which possess characteristic nodes. These include - TaAs, a well-known Weyl semimetal, Na$_3$Bi, which is categorized as Dirac semimetal, CaAgAs, classified as a nodal-line semimetal and YAuPb, which is claimed to be non-trivial topological semimetal. In case of TaAs, 24 nodes are obtained from our calculations. On computing their chiralities, it is found that 12 pairs of nodes having equal and opposite chirality are obtained. Furthermore, for Na$_3$Bi, a pair of nodes are obtained on the either side of $Γ$-point in the $\\boldsymbol{k_3}$ direction. In case of CaAgAs, several nodes are obtained in the $k_z$=0 plane. These nodes, when plotted in the $k_x$-$k_y$ plane, form a closed loop which is generally referred to as nodal-line. Finally, in the case of YAuPb, large number of nodes are obtained in the vicinity of $Γ$-point. The results obtained for these materials are in good match with the previous works carried out by different research groups. This assures the reliability and the efficiency of the PY-Nodes code for estimating the nodes present in a given material.",
@@ -37984,7 +38029,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2110.00997v3",
-      "page": 43,
+      "page": 44,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2021-10-03T13:02:34+00:00",
       "summary": "With the growth of computational resources, the scope of electronic structure\nsimulations has increased greatly. Artificial intelligence and robust data\nanalysis hold the promise to accelerate large-scale simulations and their\nanalysis to hitherto unattainable scales. Machine learning is a rapidly growing\nfield for the processing of such complex datasets. It has recently gained\ntraction in the domain of electronic structure simulations, where density\nfunctional theory takes the prominent role of the most widely used electronic\nstructure method. Thus, DFT calculations represent one of the largest loads on\nacademic high-performance computing systems across the world. Accelerating\nthese with machine learning can reduce the resources required and enables\nsimulations of larger systems. Hence, the combination of density functional\ntheory and machine learning has the potential to rapidly advance electronic\nstructure applications such as in-silico materials discovery and the search for\nnew chemical reaction pathways. We provide the theoretical background of both\ndensity functional theory and machine learning on a generally accessible level.\nThis serves as the basis of our comprehensive review including research\narticles up to December 2020 in chemistry and materials science that employ\nmachine-learning techniques. In our analysis, we categorize the body of\nresearch into main threads and extract impactful results. We conclude our\nreview with an outlook on exciting research directions in terms of a citation\nanalysis.",
@@ -38004,7 +38049,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2109.15290v1",
-      "page": 43,
+      "page": 44,
       "primary_category": "cs.CL",
       "published": "2021-09-30T17:35:02+00:00",
       "summary": "An overwhelmingly large amount of knowledge in the materials domain is\ngenerated and stored as text published in peer-reviewed scientific literature.\nRecent developments in natural language processing, such as bidirectional\nencoder representations from transformers (BERT) models, provide promising\ntools to extract information from these texts. However, direct application of\nthese models in the materials domain may yield suboptimal results as the models\nthemselves may not be trained on notations and jargon that are specific to the\ndomain. Here, we present a materials-aware language model, namely, MatSciBERT,\nwhich is trained on a large corpus of scientific literature published in the\nmaterials domain. We further evaluate the performance of MatSciBERT on three\ndownstream tasks, namely, abstract classification, named entity recognition,\nand relation extraction, on different materials datasets. We show that\nMatSciBERT outperforms SciBERT, a language model trained on science corpus, on\nall the tasks. Further, we discuss some of the applications of MatSciBERT in\nthe materials domain for extracting information, which can, in turn, contribute\nto materials discovery or optimization. Finally, to make the work accessible to\nthe larger materials community, we make the pretrained and finetuned weights\nand the models of MatSciBERT freely accessible.",
@@ -38893,7 +38938,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "2104.10242v1",
-      "page": 44,
+      "page": 45,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2021-04-20T20:37:00+00:00",
       "summary": "Machine learning (ML) models utilizing structure-based features provide an efficient means for accurate property predictions across diverse chemical spaces. However, obtaining equilibrium crystal structures typically requires expensive density functional theory (DFT) calculations, which limits ML-based exploration to either known crystals or a small number of hypothetical crystals. Here, we demonstrate that the application of Bayesian optimization with symmetry constraints using a graph deep learning energy model can be used to perform \"DFT-free\" relaxations of crystal structures. Using this approach to significantly improve the accuracy of ML-predicted formation energies and elastic moduli of hypothetical crystals, two novel ultra-incompressible hard materials MoWC2 (P63/mmc) and ReWB (Pca21) were identified and successfully synthesized via in-situ reactive spark plasma sintering from a screening of 399,960 transition metal borides and carbides. This work addresses a critical bottleneck to accurate property predictions for hypothetical materials, paving the way to ML-accelerated discovery of new materials with exceptional properties.",
@@ -38915,7 +38960,7 @@
         "cond-mat.str-el"
       ],
       "id": "2104.09873v2",
-      "page": 44,
+      "page": 45,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2021-04-20T10:09:55+00:00",
       "summary": "The electronic properties of transition-metal oxides with highly correlated electrons are of central importance in modern condensed matter physics and chemistry, both for their fundamental scientific interest, and for their potential for advanced electronic applications. The design of materials with tailored properties has been, however, restricted by the limited understanding of their structure-property relationships, which are particularly complex in the proximity of the regime where localized electrons become gradually mobile. RENiO3 perovskites, characterized by the presence of spontaneous metal to insulator transitions, are one of the most widely used model materials for the investigation of this region in theoretical studies. However, crucial experimental information needed to validate theoretical predictions is still lacking due to their challenging high-pressure synthesis, which has prevented to date the growth of sizable bulk single crystals with RE different than La, Pr and Nd. Here we report the first successful growth of single crystals with RE = Nd, Sm, Gd, Dy, Y, Ho, Er and Lu and sizes up to ~75 μm, grown from molten salts in temperature gradient under 2000 bar oxygen gas pressure. The crystals display regular prismatic shapes with flat facets, and their crystal structures, metal-insulator and antiferromagnetic order transition temperatures are in excellent agreement with previously reported values obtained from polycrystalline samples. The availability of such crystals opens access to measurements that have hitherto been impossible to conduct. This should contribute to a better understanding of the fascinating properties of materials with highly correlated electrons, and guide future efforts to engineer transition metal oxides with tailored functional properties.",
@@ -39793,7 +39838,7 @@
         "cond-mat.str-el"
       ],
       "id": "2009.00620v3",
-      "page": 45,
+      "page": 46,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2020-09-01T18:00:01+00:00",
       "summary": "New developments in the field of topological matter are often driven by materials discovery, including novel topological insulators, Dirac semimetals and Weyl semimetals. In the last few years, large efforts have been performed to classify all known inorganic materials with respect to their topology. Unfortunately, a large number of topological materials suffer from non-ideal band structures. For example, topological bands are frequently convoluted with trivial ones, and band structure features of interest can appear far below the Fermi level. This leaves just a handful of materials that are intensively studied. Finding strategies to design new topological materials is a solution. Here we introduce a new mechanism that is based on charge density waves and non-symmorphic symmetry to design an idealized Dirac semimetal. We then show experimentally that the antiferromagnetic compound GdSb$_{0.46}$Te$_{1.48}$ is a nearly ideal Dirac semimetal based on the proposed mechanism, meaning that most interfering bands at the Fermi level are suppressed. Its highly unusual transport behavior points to a thus far unknown regime, in which Dirac carriers with Fermi energy very close to the node seem to gradually localize in the presence of lattice and magnetic disorder.",
@@ -39815,7 +39860,7 @@
         "physics.chem-ph"
       ],
       "id": "2008.08793v1",
-      "page": 45,
+      "page": 46,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2020-08-20T06:19:39+00:00",
       "summary": "New Nd-Fe-B crystal structures can be formed via the elemental substitution of LATX host structures, including lanthanides LA, transition metals T, and light elements X as B, C, N, and O. The 5967 samples of ternary LATX materials that are collected are then used as the host structures. For each host crystal structure, a substituted crystal structure is created by substituting all lanthanide sites with Nd, all transition metal sites with Fe, and all light element sites with B. High throughput first-principles calculations are applied to evaluate the phase stability of the newly created crystal structures, and 20 of them are found to be potentially formable. A data driven approach based on supervised and unsupervised learning techniques is applied to estimate the stability and analyze the structure stability relationship of the newly created NdFeB crystal structures. For predicting the stability for the newly created NdFeB structures, three supervised learning models, kernel ridge regression, logistic classification, and decision tree model, are learned from the LATX host crystal structures; the models achieve the maximum accuracy and recall scores of 70.4 and 68.7 percent, respectively. On the other hand, our proposed unsupervised learning model based on the integration of descriptor-relevance analysis and a Gaussian mixture model achieves accuracy and recall score of 72.9 and 82.1 percent, respectively, which are significantly better than those of the supervised models. While capturing and interpreting the structure stability relationship of the NdFeB crystal structures, the unsupervised learning model indicates that the average atomic coordination number and coordination number of the Fe sites are the most important factors in determining the phase stability of the new substituted NdFeB crystal structures.",
@@ -40689,7 +40734,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "1911.02375v1",
-      "page": 46,
+      "page": 47,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2019-11-06T13:34:04+00:00",
       "summary": "Since the discovery of the TTF-TCNQ charge transfer complex as the first metallic material composed of molecules, many other molecular metals were reported. It was however only recently that the first metal-free single-component organic metal was characterized by Kobayashi et al. Although the measured properties of a poorly crystalline sample clearly showed metallic behavior, the crystal structure itself could not be solved, so that the conduction mechanism in this material is still unknown. Here, we present the results of theoretical crystal structure prediction calculations for the TED molecule, accompanied by electronic DOS and band structure calculations which indicate band transport.",
@@ -40719,7 +40764,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "1910.13412v4",
-      "page": 46,
+      "page": 47,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2019-10-29T17:16:51+00:00",
       "summary": "Crystalline symmetries have played a central role in the identification of topological materials. The use of symmetry indicators and band representations have enabled a classification scheme for crystalline topological materials, leading to large scale topological materials discovery. In this work we address whether amorphous topological materials, which lie beyond this classification due to the lack of long-range structural order, exist in the solid state. We study amorphous Bi$_2$Se$_3$ thin films, which show a metallic behavior and an increased bulk resistance. The observed low field magnetoresistance due to weak antilocalization demonstrates a significant number of two dimensional surface conduction channels. Our angle-resolved photoemission spectroscopy data is consistent with a dispersive two-dimensional surface state that crosses the bulk gap. Spin resolved photoemission spectroscopy shows this state has an anti-symmetric spin texture resembling that of the surface state of crystalline Bi$_2$Se$_3$. These experimental results are consistent with theoretical photoemission spectra obtained with an amorphous tight-binding model that utilizes a realistic amorphous structure. This discovery of amorphous materials with topological properties uncovers an overlooked subset of topological matter outside the current classification scheme, enabling a new route to discover materials that can enhance the development of scalable topological devices.",
@@ -41564,7 +41609,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "1812.01025v1",
-      "page": 47,
+      "page": 48,
       "primary_category": "physics.app-ph",
       "published": "2018-11-25T06:29:23+00:00",
       "summary": "Accelerating the experimental cycle for new materials development is vital for addressing the grand energy challenges of the 21st century. We fabricate and characterize 75 unique halide perovskite-inspired solution-based thin-film materials within a two-month period, with 87% exhibiting band gaps between 1.2 eV and 2.4 eV that are of interest for energy-harvesting applications. This increased throughput is enabled by streamlining experimental workflows, developing a set of precursors amenable to high-throughput synthesis, and developing machine-learning assisted diagnosis. We utilize a deep neural network to classify compounds based on experimental X-ray diffraction data into 0D, 2D, and 3D structures more than 10 times faster than human analysis and with 90% accuracy. We validate our methods using lead-halide perovskites and extend the application to novel lead-free compositions. The wider synthesis window and faster cycle of learning enables three noteworthy scientific findings: (1) we realize four inorganic layered perovskites, A3B2Br9 (A = Cs, Rb; B = Bi, Sb) in thin-film form via one-step liquid deposition; (2) we report a multi-site lead-free alloy series that was not previously described in literature, Cs3(Bi1-xSbx)2(I1-xBrx)9; and (3) we reveal the effect on bandgap (reduction to <2 eV) and structure upon simultaneous alloying on the B-site and X-site of Cs3Bi2I9 with Sb and Br. This study demonstrates that combining an accelerated experimental cycle of learning and machine-learning based diagnosis represents an important step toward realizing fully-automated laboratories for materials discovery and development.",
@@ -41584,7 +41629,7 @@
         "stat.ML"
       ],
       "id": "1811.08871v2",
-      "page": 47,
+      "page": 48,
       "primary_category": "cs.LG",
       "published": "2018-11-21T18:32:33+00:00",
       "summary": "Active search is a learning paradigm for actively identifying as many members of a given class as possible. A critical target scenario is high-throughput screening for scientific discovery, such as drug or materials discovery. In this paper, we approach this problem in Bayesian decision framework. We first derive the Bayesian optimal policy under a natural utility, and establish a theoretical hardness of active search, proving that the optimal policy can not be approximated for any constant ratio. We also study the batch setting for the first time, where a batch of $b>1$ points can be queried at each iteration. We give an asymptotic lower bound, linear in batch size, on the adaptivity gap: how much we could lose if we query $b$ points at a time for $t$ iterations, instead of one point at a time for $bt$ iterations. We then introduce a novel approach to nonmyopic approximations of the optimal policy that admits efficient computation. Our proposed policy can automatically trade off exploration and exploitation, without relying on any tuning parameters. We also generalize our policy to batch setting, and propose two approaches to tackle the combinatorial search challenge. We evaluate our proposed policies on a large database of drug discovery and materials science. Results demonstrate the superior performance of our proposed policy in both sequential and batch setting; the nonmyopic behavior is also illustrated in various aspects.",
@@ -42399,7 +42444,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "1703.10286v1",
-      "page": 48,
+      "page": 49,
       "primary_category": "physics.chem-ph",
       "published": "2017-03-30T02:20:33+00:00",
       "summary": "Methylammonium lead iodide (CH3NH3PbI3) perovskite solar cell has produced a remarkable breakthrough in the photovoltaic history of solar cell technology because of its outstanding device based performance as a light-harvesting semiconductor. Whereas the experimental and theoretical studies of this system in the solid state have been numerously reported in the last 4 years, its fundamental cluster physics is yet to be exploited. To this end, this study has performed theoretical investigations using DFT-M06-2X/ADZP to examine the principal geometrical, electronic, topological, and orbital properties of the CH3NH3PbI3 nanocluster blocks. These clusters are found to be unusually strongly bound, with binding energies lying between 93.53 and 125.11 kcal mol-1 (beyond the covalent limit, 40 kcal mol-1), enabling us to characterize the underlying interactions as ultra-strong type. Based on this, together with the unusually high charge transfers, strong hyperconjugative interactions, sophisticated topologies of the charge density, and short intermolecular distances uncovered, we have characterized the CH3NH3PbI3 as Mulliken inner complexes. Additionally, the consequences of these, as well as of the ultra-strong interactions, in designing novel functional nanomaterials are briefly discussed. The various new results obtained in this study are not in perfect agreement with those already reported experimentally (Nat. Commun. 2015, 6, 7124), and computationally (Chem. Commun., 2015, 51, 6434; Sci. Rep. 2016, doi:10.1038/srep21687; Chem. Mater. 2016, 28, 4259; J. Mat. Chem A 2016, 4, 4728; J. Phys. Chem. Lett. 2016, 7, 1596).",
@@ -42419,7 +42464,7 @@
         "cond-mat.mtrl-sci"
       ],
       "id": "1703.07583v1",
-      "page": 48,
+      "page": 49,
       "primary_category": "cond-mat.mtrl-sci",
       "published": "2017-03-22T09:48:33+00:00",
       "summary": "Employing ab initio calculations, we discuss chemical, mechanical, and dynamical stability of MoN-TaN solid solutions together with cubic-like MoN/TaN superlattices, as another materials design concept. Hexagonal-type structures based on low-energy modifications of MoN and TaN are the most stable ones over the whole composition range. Despite being metastable, disordered cubic polymorphs are energetically significantly preferred over their ordered counterparts. An in-depth analysis of atomic environments in terms of bond lengths and angles reveals that the chemical disorder results in (partially) broken symmetry, i.e., the disordered cubic structure relaxes towards a hexagonal NiAs-type phase, the ground state of MoN. Surprisingly, also the superlattice architecture is clearly favored over the ordered cubic solid solution. We show that the bi-axial coherency stresses in superlattices break the cubic symmetry beyond simple tetragonal distortions and lead to a new tetragonal $ζ$-phase (space group P4/nmm), which exhibits a more negative formation energy than the symmetry-stabilized cubic structures of MoN and TaN. Unlike cubic TaN, the $ζ\\text{-TaN}$ is elastically and vibrationally stable, while $ζ$-MoN is stabilized only by the superlattice structure. To map compositional trends in elasticity, we establish mechanical stability of various Mo$_{1-x}$Ta$_x$N systems and find the closest high-symmetry approximants of the corresponding elastic tensors. According to the estimated polycrystalline moduli, the hexagonal polymorphs are predicted to be extremely hard, however, less ductile than the cubic phases and superlattices. The trends in stability based on energetics and elasticity are corroborated by density of electronic states.",
@@ -43211,5 +43256,5 @@
       "title": "Simulation of structural phase transitions by metadynamics"
     }
   ],
-  "total": 1958
+  "total": 1960
 }

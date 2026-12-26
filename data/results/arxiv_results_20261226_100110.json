@@ -1,0 +1,151 @@
+[
+  {
+    "authors": [
+      "Jiaqi Wan",
+      "Zhennan Zhang",
+      "Haoting Zhang",
+      "Junjie Wang",
+      "Jian Sun"
+    ],
+    "base_id": "2612.33361",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.LG",
+      "physics.comp-ph"
+    ],
+    "comment": "34 pages, 4 main figures, 2 supplementary figures. v2: Added stage-wise bottleneck attribution, conditional flow-matching lattice head (StageCrystal-Flow), zero-retraining coordinate SWA, multi-scale perturbation, and updated Materials Project (2026.09.28) novelty verification. Code: https://github.com/Ky0Price/StageCrystal",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.33361v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.33361v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-20T15:03:19+00:00",
+    "short_id": "2612.33361v2",
+    "status": "update",
+    "summary": "Crystal structure prediction and property-guided materials discovery rely on generating plausible crystal candidates, yet chemical composition, lattice parameters, and atomic coordinates have distinct representations and conditional dependencies. Monolithic sequence models require large parameter counts and struggle to propagate structural conditions accurately across variables. Here we present StageCrystal, a staged framework decoupling crystal generation into conditionally linked composition, lattice, and fractional-coordinate modules connected by feature-wise linear modulation (FiLM) and cross-attention, enabling targeted single-module upgrades across tasks. Bottleneck analysis shows that lattice prediction is the primary factor limiting structure recovery; replacing the lattice head with conditional flow matching yields StageCrystal-Flow (68.10 M parameters, roughly one-third the size of 200 M-scale baselines), exceeding an 82% 20-candidate match rate on MP-20 with markedly lower geometric error. For 3.0 eV wide-band-gap design, a 41.89 M configuration achieves a 6.3% yield of stability-, novelty-, and first-principles-verified candidates.",
+    "title": "Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery",
+    "updated": "2026-12-24T14:47:48+00:00",
+    "url": "https://arxiv.org/abs/2612.33361v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Hanyu Gao",
+      "Bin Cao",
+      "Chenlin Chai",
+      "Qiang Liu"
+    ],
+    "base_id": "2612.41067",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "cs.AI"
+    ],
+    "comment": "27 pages, 12 figures, 8 tables",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.41067v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.41067v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-24T14:43:06+00:00",
+    "short_id": "2612.41067v1",
+    "status": "new",
+    "summary": "De novo crystal generation asks which structures could form, yet materials discovery often demands knowing which structure actually formed. We present DiffraCSP, a continuous-flow framework that unifies de novo generation with diffraction-based structure determination. Its dual-stream Transformer reconstructs 3D crystal structures directly from full 1D powder X-ray diffraction (PXRD) profiles and compositional constraints, without prior indexing or space-group assignment. On PXRD-Bench profiles with known element counts and unseen structural prototypes, DiffraCSP recovers 51.46% of structures within 20 candidates, compared with 11.12% for a composition-only model and 35.89% for the strongest PXRD baseline. Without PXRD, the same model generates 1,000 crystals de novo on MP-20 in 6.4 seconds, with 42.68% satisfying all three criteria of stability, uniqueness, and novelty. DiffraCSP thus bridges predictive and experimental materials discovery by proposing novel structures before synthesis and revealing unknown structures after synthesis.",
+    "title": "DiffraCSP: Asynchronous Dual-Stream Flows for Crystal Generation and Diffraction Inversion",
+    "updated": "2026-12-24T14:43:06+00:00",
+    "url": "https://arxiv.org/abs/2612.41067v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Gianluca Balestra",
+      "Sergio Balestrieri",
+      "Laura Polimeno",
+      "David Maria Tobaldi",
+      "Iolena Tarantini",
+      "Massimo Cuscunà",
+      "Gianluigi Zito",
+      "Marco Esposito"
+    ],
+    "base_id": "2612.40808",
+    "categories": [
+      "physics.optics",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "Main paper: 19 pages and 6 main figures; Supporting Information: 28 pages and 13 supporting figures",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.40808v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.40808v1",
+    "primary_category": "physics.optics",
+    "published": "2026-12-24T11:25:02+00:00",
+    "short_id": "2612.40808v1",
+    "status": "new",
+    "summary": "Helicity-selective radiation zeros associated with quasi-bound states in the continuum (qBICs) are often engineered in particular geometries, whereas predictive control over their momentum-space trajectories and the extent of chiral radiation remains challenging. Here, we develop a symmetry-guided analytical inverse-design framework based on the simple radiation zeros and the momentum- and asymmetry-dependent leakage laws of parent BIC states. Crossing a simple zero reverses the complex radiation phase by \\ensuremathπ; in a phase-compatible common-pole TE/TM pair, this enables opposite quadrature relations at reciprocal momenta. In-plane asymmetry controls radiative-amplitude balance, while out-of-plane slant shifts the zero and thereby displaces the helicity-selective points. We implement this strategy in a monolithic silver metasurface containing three-dimensional nanohelical apertures. The geometry hybridizes otherwise polarization-separated resonances, producing common-pole radiation amplitudes and extended regions of complementary circular radiation. A multimode Hamiltonian and complex radiation operator, tested against full-wave simulations, Jones-matrix analysis and angle-resolved spectroscopy, separate photonic band hybridization from coherent leakage interference. Spectral alignment with the A-exciton of monolayer WS\\ensuremath{_2} transfers the engineered helicity--momentum texture to room-temperature photoluminescence, producing momentum-locked circular emission with local dissymmetry approaching the theoretical limit of 2. These results establish symmetry-derived radiation laws as a route to controlling chiral-domain extent, radiative loss and valley-linked light--matter interactions over extended energy--momentum regions.",
+    "title": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission",
+    "updated": "2026-12-24T11:25:02+00:00",
+    "url": "https://arxiv.org/abs/2612.40808v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Hanlin Wu",
+      "Yuxuan Song",
+      "Jingjing Gong",
+      "Ziyao Cao",
+      "Yawen Ouyang",
+      "Jianbing Zhang",
+      "Hao Zhou",
+      "Wei-Ying Ma",
+      "Jingjing Liu"
+    ],
+    "base_id": "2502.02016",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "comment": "Accepted to ICLR25. Corrected the institutional affiliation on the title page",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2502.02016v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2502.02016v2",
+    "primary_category": "cs.LG",
+    "published": "2025-02-04T05:07:13+00:00",
+    "short_id": "2502.02016v2",
+    "status": "update",
+    "summary": "Generative modeling of crystal data distribution is an important yet challenging task due to the unique periodic physical symmetry of crystals. Diffusion-based methods have shown early promise in modeling crystal distribution. More recently, Bayesian Flow Networks were introduced to aggregate noisy latent variables, resulting in a variance-reduced parameter space that has been shown to be advantageous for modeling Euclidean data distributions with structural constraints (Song et al., 2023). Inspired by this, we seek to unlock its potential for modeling variables located in non-Euclidean manifolds e.g. those within crystal structures, by overcoming challenging theoretical issues. We introduce CrysBFN, a novel crystal generation method by proposing a periodic Bayesian flow, which essentially differs from the original Gaussian-based BFN by exhibiting non-monotonic entropy dynamics. To successfully realize the concept of periodic Bayesian flow, CrysBFN integrates a new entropy conditioning mechanism and empirically demonstrates its significance compared to time-conditioning. Extensive experiments over both crystal ab initio generation and crystal structure prediction tasks demonstrate the superiority of CrysBFN, which consistently achieves new state-of-the-art on all benchmarks. Surprisingly, we found that CrysBFN enjoys a significant improvement in sampling efficiency, e.g., ~100x speedup 10 v.s. 2000 steps network forwards) compared with previous diffusion-based methods on MP-20 dataset. Code is available at https://github.com/wu-han-lin/CrysBFN.",
+    "title": "A Periodic Bayesian Flow for Material Generation",
+    "updated": "2026-12-24T07:39:12+00:00",
+    "url": "https://arxiv.org/abs/2502.02016v2",
+    "version": 2
+  },
+  {
+    "authors": [
+      "Benhao Zhu",
+      "Muhammad Faizan",
+      "Zewei Li",
+      "Wenshuo Li",
+      "Feifei Ren",
+      "Jiahao Xie",
+      "Lijun Zhang"
+    ],
+    "base_id": "2606.10251",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "77 pages, 5 main figures; Supporting Information included. Revised manuscript: updated title and abstract; expanded stability validation against all experimentally reported phases, DPA3 descriptor-guided semiconductor recovery and conditioned generation, lattice thermal conductivity and dopability screening, and LOBSTER bonding analysis",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2606.10251v2",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2606.10251v2",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-06-08T23:37:29+00:00",
+    "short_id": "2606.10251v2",
+    "status": "update",
+    "summary": "Metal phosphides span diverse crystal structures and bonding motifs for energy conversion, yet stability-driven crystal generation overwhelmingly yields metals rather than semiconductors. Here we combine prototype substitution, MatterGen generation, a fine-tuned DPA3 potential, and density functional theory validation against all experimentally known phases across about 137,000 metal phosphides spanning 76 elements. Among 1,754 stable crystals (726 absent from existing databases), only 137 (8%) are semiconductors, concentrated in electron-balanced Zintl phosphides combining alkali or alkaline-earth metals with d$^{10}$ or p-block elements. Because DPA3 atomic descriptors naturally distinguish phosphorus bonding motifs, searching the descriptor neighborhood of known semiconductors recovers 21 additional stable semiconductors missed by the initial phonon screen and improves semiconductor yields in targeted generation. Functional screening alongside known phases identifies 31 photovoltaic and 18 thermoelectric candidates, including eight new structures each, such as direct-gap RbZnP, layered ACdP (A = K, Rb, Cs), Sr$_3$AlP$_3$, multi-valley n-type NaMg$_4$P$_3$, and low-thermal-conductivity p-type KPAu$_2$. Electronic-structure analysis traces their optical absorption and carrier transport to the asymmetric band edges of electron-balanced metal-phosphorus frameworks, providing concrete targets for synthesis.",
+    "title": "Generative AI-Driven Discovery of Metal Phosphide Semiconductors for Photovoltaics and Thermoelectrics",
+    "updated": "2026-12-24T05:07:48+00:00",
+    "url": "https://arxiv.org/abs/2606.10251v2",
+    "version": 2
+  }
+]
