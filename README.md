@@ -138,7 +138,7 @@ arXiv's API access and attribution requirements.
 
 _No new papers were found in the latest check; showing the most recent additions._
 
-*Last checked: 2026-12-27 09:10:14 (SGT)*
+*Last checked: 2026-12-28 09:56:31 (SGT)*
 
 ### 1. Staged Crystal Generation for Structure Prediction and Bandgap-Guided Discovery
 
