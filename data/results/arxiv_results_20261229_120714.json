@@ -1,0 +1,59 @@
+[
+  {
+    "authors": [
+      "Canhui Li",
+      "Caiyuan Ye",
+      "Hanyu Gao",
+      "Ziyan Chen",
+      "Quansheng Wu",
+      "Liwei Wang",
+      "Chenlin Chai"
+    ],
+    "base_id": "2612.42133",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "33 pages, 4 figures, 26 tables",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.42133v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.42133v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-25T13:29:12+00:00",
+    "short_id": "2612.42133v1",
+    "status": "new",
+    "summary": "Deep generative models show growing promise in inorganic crystal design, yet remain divided into separate specialists for isolated tasks. We present FieldForge-2, a conditional rectified-flow generator that consolidates multi-property inverse design, crystal structure prediction (CSP), and de novo generation (DNG) in one shared model via two lightweight conditioning modules. Pairing single-stage hybrid pretraining on a large-scale language-crystal corpus with joint post-training, FieldForge-2 boosts discovery yield across conditional and unconditional regimes. We also establish a standardised unified benchmark across public crystal datasets to measure conditional generation quality. Under this protocol, a single FieldForge-2 model matches or outperforms state-of-the-art (SOTA) task-specific baselines across diverse conditional generation tasks, while achieving competitive performance on DNG and CSP benchmarks. Combined with a natural-language interface, our flow-based crystal generator highlights its potential as a core component of general-purpose systems for complex crystal inverse design.",
+    "title": "FieldForge-2: Conditional Crystal Flows Are Multi-Task Materials Designers",
+    "updated": "2026-12-25T13:29:12+00:00",
+    "url": "https://arxiv.org/abs/2612.42133v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Zhenzhong Wang",
+      "Lu Qiu",
+      "Jon Garibaldi",
+      "Min Jiang"
+    ],
+    "base_id": "2612.41922",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.41922v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.41922v1",
+    "primary_category": "cs.AI",
+    "published": "2026-12-25T08:14:25+00:00",
+    "short_id": "2612.41922v1",
+    "status": "new",
+    "summary": "Crystalline materials underpin technological advances in numerous fields, yet discovering candidates that simultaneously satisfy multiple desired properties remains challenging. Deep generative models can learn from massive material data, but they are typically trained for a single property objective or a fixed weighted combination of objectives. As a result, they struggle to balance multiple property trade-offs. Multi-objective optimization algorithms, in contrast, promote diversity along the Pareto front, but they lack physics-informed or data-driven priors, leading to low search efficiency and structurally invalid candidates. To mitigate this gap, we propose a learning-enhanced multi-objective optimization framework for crystal material discovery, in which a flow-based generative model is devised as an offspring-generation operator that is injected with data and physical priors. Specifically, a preference-conditioned hypernetwork is developed to map property preference vectors to flow-model weights, enabling a single model to adapt to diverse property trade-offs without training separate models for each preference. In addition, we incorporate physical priors (crystallographic symmetry) into the search strategy to enforce symmetry constraints, thereby enhancing structural validity. Extensive experiments on multi-property optimization, structural and compositional constraints, and supply-chain risk minimization demonstrate that our framework generates crystal structures with high validity and novelty while maintaining controllability under physical constraints and multiple property targets.",
+    "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
+    "updated": "2026-12-25T08:14:25+00:00",
+    "url": "https://arxiv.org/abs/2612.41922v1",
+    "version": 1
+  }
+]
