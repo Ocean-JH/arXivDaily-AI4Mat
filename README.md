@@ -134,55 +134,39 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (3)
+## New Papers (2)
 
-*Last checked: 2026-12-30 10:26:10 (SGT)*
+*Last checked: 2026-12-31 10:08:24 (SGT)*
 
-### 1. Inversion of Characterization Data for Mixtures and Disordered Materials
+### 1. MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design
 
-**Authors:** Yannah J. U. Melle, Xiangrui Li, Jiawei Guo, Kumar Sundaram, Jazmyn Lu, Everett Grethel, Joshua Huang, Daniel Schwalbe-Koda
+**Authors:** Aditya Chopra, Nikolai Silkin, Ajay Kumar, Yaroslav Mudryk, Anis Biswas, Prashant Singh
 
-**Published:** 2026-12-28
-
-**Category:** cond-mat.mtrl-sci
-
-**ID:** 2612.45522v1
-
-**Link:** [https://arxiv.org/abs/2612.45522v1](https://arxiv.org/abs/2612.45522v1)
-
-**Summary:** Recovering atomic-scale models from diffraction, scattering, or spectroscopy data is an ill-posed inverse problem that becomes increasingly degenerate as materials become more disordered. At the same time, advances in self-driving laboratories and computational materials design require computational models capable of handling increasingly complex, real-world datasets with little to no human supervision. Here, we review how computational methods have been developed to tackle this inversion in an increasingly automated fashion. First, we frame the problem as the inference of a posterior over structures, in which the likelihood relates candidate structures to the measurement and the prior selects among structures indistinguishable by a particular measurement. Then, we survey methods from classical crystallographic solution and refinement to generative models conditioned on characterization data, specifically across mixtures and disordered materials, where learned priors carry a growing share of the inversion. Finally, we discuss the limitations of each method, the gap between simulated and experimental data, the theoretical limits imposed by degenerate observables, and the benchmarks needed to evaluate inversion methods. Addressing these challenges may extend automation toward materials whose properties are governed by disorder and processing history rather than by a single idealized structure.
-
----
-
-### 2. ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation
-
-**Authors:** Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai, Boxiao Wang, Zhaoran Feng, Yaning Cui, Hanzheng Li, Peng Jin, Fanjie Xu, Xiaohong Ji, Tianci Yangfeng, Junjie Wang, Yongqi Jin, Zheng Zhang, Hongshuai Wang, Muhao Ge, Dongxu Cui, Qi Wen, Zexu Xiao, Kun Liu, Jiankun Wang, Jinbo Hu, Wenbo Shen, Baoshuo Jia, Ye Li, Ruoxue Liao, Linfeng Zhang, Weinan E, Guojiang Zhao, Zhifeng Gao
-
-**Published:** 2026-12-28
-
-**Category:** cs.LG
-
-**ID:** 2612.44685v1
-
-**Link:** [https://arxiv.org/abs/2612.44685v1](https://arxiv.org/abs/2612.44685v1)
-
-**Summary:** A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.
-
----
-
-### 3. Crystal Topology as a Prior for Generative Materials Design
-
-**Authors:** Rundong Yao, Hang Xiao, Yan Chen, Xiaobin Deng, Yujie Ke, Xi Chen, Lei Wang, Siqi Shi
-
-**Published:** 2026-12-27
+**Published:** 2026-12-30
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.43229v1
+**ID:** 2612.47541v1
 
-**Link:** [https://arxiv.org/abs/2612.43229v1](https://arxiv.org/abs/2612.43229v1)
+**Link:** [https://arxiv.org/abs/2612.47541v1](https://arxiv.org/abs/2612.47541v1)
 
-**Summary:** The network of contacts between atoms shapes a crystal's stability and properties. Known crystals record such networks, yet most generative models have to infer them while placing atoms. Here we turn these coordination networks into an explicit prior. We introduce symSLICES, an encoding that compresses them by crystallographic symmetry without losing any connection. To let models read this encoding, we extend self-attention to handle multiple periodic contacts per atom pair. Without element labels, a network becomes a topology template, around which our diffusion model CryWeave generates elements and geometry. Trained only on MP20, CryWeave yields 33.40% stable or metastable, unique and novel crystals, the highest on LeMat-GenBench among open-source models without reinforcement learning. Choosing templates from crystals near a target bandgap or bulk modulus steers generation without fine-tuning and outperforms property-fine-tuned MatterGen. Templates also improve Chemeleon2 and MatterGen. Crystal databases thus become libraries of reusable coordination networks for inverse design.
+**Summary:** Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.
+
+---
+
+### 2. Continuous invariant-based asymmetries of periodic crystals quantify deviations from higher symmetry
+
+**Authors:** Surya Majumder, Daniel Widdowson, Yury Elkin, Olga Anosova, Andrew I Cooper, Graeme M Day, Vitaliy Kurlin
+
+**Published:** 2025-10-15
+
+**Category:** math.MG
+
+**ID:** 2510.13746v4
+
+**Link:** [https://arxiv.org/abs/2510.13746v4](https://arxiv.org/abs/2510.13746v4)
+
+**Summary:** Ideal symmetry is known to break down under almost any noise. One measure of asymmetry in a periodic crystal is the relative multiplicity Z' of geometrically non-equivalent units. However, Z' discontinuously changes under almost any displacement of atoms, which can arbitrarily scale up a primitive cell. This discontinuity was recently resolved by a hierarchy of invariant descriptors that continuously change under all small perturbations. We introduce a Continuous Invariant-based Asymmetry (CIA) to quantify (in physically meaningful Angstroms) the deviation of a periodic crystal from a higher symmetry form. Our experiments on several Crystal Structure Prediction datasets show that about a half of simulated crystals have high values of CIA, while all experimental structures in these datasets have CIA=0. On the other hand, many crystals with high values Z' in the Cambridge Structural Database (CSD) turned out to be close to more symmetric forms with Z'&lt;=1 due to low values of CIAs.
 
 ---
 

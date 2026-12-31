@@ -1,0 +1,60 @@
+[
+  {
+    "authors": [
+      "Aditya Chopra",
+      "Nikolai Silkin",
+      "Ajay Kumar",
+      "Yaroslav Mudryk",
+      "Anis Biswas",
+      "Prashant Singh"
+    ],
+    "base_id": "2612.47541",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "20 page; 5 figures",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.47541v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.47541v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-30T01:10:11+00:00",
+    "short_id": "2612.47541v1",
+    "status": "new",
+    "summary": "Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.",
+    "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+    "updated": "2026-12-30T01:10:11+00:00",
+    "url": "https://arxiv.org/abs/2612.47541v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Surya Majumder",
+      "Daniel Widdowson",
+      "Yury Elkin",
+      "Olga Anosova",
+      "Andrew I Cooper",
+      "Graeme M Day",
+      "Vitaliy Kurlin"
+    ],
+    "base_id": "2510.13746",
+    "categories": [
+      "math.MG",
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": "The paper has been published in IUCr journal, v.13(4), p.456-470 (2026). The latest version is maintained at http://kurlin.org/projects/periodic-geometry/continuous-asymmetry.pdf",
+    "doi": "10.1107/S2052252526002988",
+    "id": "https://arxiv.org/abs/2510.13746v4",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2510.13746v4",
+    "primary_category": "math.MG",
+    "published": "2025-10-15T16:52:43+00:00",
+    "short_id": "2510.13746v4",
+    "status": "update",
+    "summary": "Ideal symmetry is known to break down under almost any noise. One measure of asymmetry in a periodic crystal is the relative multiplicity Z' of geometrically non-equivalent units. However, Z' discontinuously changes under almost any displacement of atoms, which can arbitrarily scale up a primitive cell. This discontinuity was recently resolved by a hierarchy of invariant descriptors that continuously change under all small perturbations. We introduce a Continuous Invariant-based Asymmetry (CIA) to quantify (in physically meaningful Angstroms) the deviation of a periodic crystal from a higher symmetry form. Our experiments on several Crystal Structure Prediction datasets show that about a half of simulated crystals have high values of CIA, while all experimental structures in these datasets have CIA=0. On the other hand, many crystals with high values Z' in the Cambridge Structural Database (CSD) turned out to be close to more symmetric forms with Z'<=1 due to low values of CIAs.",
+    "title": "Continuous invariant-based asymmetries of periodic crystals quantify deviations from higher symmetry",
+    "updated": "2026-12-29T18:59:04+00:00",
+    "url": "https://arxiv.org/abs/2510.13746v4",
+    "version": 4
+  }
+]
