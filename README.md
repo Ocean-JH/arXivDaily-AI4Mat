@@ -134,9 +134,11 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## New Papers (2)
+## Latest Papers (2)
 
-*Last checked: 2026-12-31 10:08:24 (SGT)*
+_No new papers were found in the latest check; showing the most recent additions._
+
+*Last checked: 2027-01-01 10:26:39 (SGT)*
 
 ### 1. MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design
 
