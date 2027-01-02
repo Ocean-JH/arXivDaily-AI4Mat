@@ -134,41 +134,39 @@ arXiv's API access and attribution requirements.
 
 <!-- ARXIV_PAPERS_START -->
 
-## Latest Papers (2)
+## New Papers (2)
 
-_No new papers were found in the latest check; showing the most recent additions._
+*Last checked: 2027-01-02 10:25:05 (SGT)*
 
-*Last checked: 2027-01-01 10:26:39 (SGT)*
+### 1. Machine Learning for Materials Property Prediction: A Critical Survey
 
-### 1. MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design
+**Authors:** Jianjun Hu
 
-**Authors:** Aditya Chopra, Nikolai Silkin, Ajay Kumar, Yaroslav Mudryk, Anis Biswas, Prashant Singh
-
-**Published:** 2026-12-30
+**Published:** 2026-12-31
 
 **Category:** cond-mat.mtrl-sci
 
-**ID:** 2612.47541v1
+**ID:** 2612.50460v1
 
-**Link:** [https://arxiv.org/abs/2612.47541v1](https://arxiv.org/abs/2612.47541v1)
+**Link:** [https://arxiv.org/abs/2612.50460v1](https://arxiv.org/abs/2612.50460v1)
 
-**Summary:** Predictive design of magnetic materials requires models that connect composition and crystal structure to magnetic performance while accounting for the variability of experimental data. We present MagLM, a domain-adapted framework built on an open-weight large language model, for magnetic-property prediction and inverse design. Four open-weight LLM configurations were evaluated on 22,597 observation-property records, with test partitions grouped by composition and measurement source. On test records yielding valid predictions from both models, multitask fine-tuning reduced mean absolute error (MAE) by 63.6-95.4% relative to the pretrained model. MAEs were 83.15 K for Curie temperature ($R^2 = 0.729$), 22.13 A m$^2$/kg for mass-specific saturation magnetization ($R^2 = 0.584$), and 47.75 kJ/m$^3$ for maximum energy product ($R^2 = 0.570$). Structural conditioning produced no statistically resolved improvement over composition-only specialists, whereas multitask learning lowered the maximum-energy-product MAE by 20 kJ/m$^3$ relative to the structure-enriched specialist (95% CI: 4.45-35.78 kJ/m$^3$). For synthesized Er$_{2-x}$Yb$_x$In ($x = 0, 0.5, 1.0$), predicted Curie temperatures were 54, 18, and 1.7 K, compared with measured values of 47, 16, and 4 K, reproducing the suppression of magnetic ordering with Yb substitution. In inverse design targeting a Curie temperature of 600 K, all evaluated formulas were valid, and 139 of 140 draws satisfied the requested crystal system. MagLM thus provides a framework for quantitative property inference and constrained candidate generation, although phase stability and target-property attainment of generated candidates require independent validation.
+**Summary:** Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several recurring patterns that have important implications for materials discovery. Random-split evaluations on redundant databases often overestimate predictive performance on unexplored materials, while benchmark design can substantially alter model rankings. For complex properties, learning physically meaningful intermediate quantities, such as spectral functions, migration barriers, and force constants, can improve generalization over direct property regression. We further highlight the importance of integrating physical knowledge, exploiting heterogeneous data, and quantifying uncertainty under distribution shift. We argue that advancing machine learning for materials discovery requires a broader focus on reliable extrapolation, uncertainty calibration, and experimental synthesizability. To facilitate future research, we release https://github.com/usccolumbia/awesome-materials-property-prediction, a curated collection of 600 verified resources accompanied by a comprehensive compilation of materials property datasets.
 
 ---
 
-### 2. Continuous invariant-based asymmetries of periodic crystals quantify deviations from higher symmetry
+### 2. The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery
 
-**Authors:** Surya Majumder, Daniel Widdowson, Yury Elkin, Olga Anosova, Andrew I Cooper, Graeme M Day, Vitaliy Kurlin
+**Authors:** Alfonso Amayuelas, Andy Xu, Shuyi Jia, Stephen D. Wilson, William Yang Wang
 
-**Published:** 2025-10-15
+**Published:** 2026-12-31
 
-**Category:** math.MG
+**Category:** cs.LG
 
-**ID:** 2510.13746v4
+**ID:** 2612.50434v1
 
-**Link:** [https://arxiv.org/abs/2510.13746v4](https://arxiv.org/abs/2510.13746v4)
+**Link:** [https://arxiv.org/abs/2612.50434v1](https://arxiv.org/abs/2612.50434v1)
 
-**Summary:** Ideal symmetry is known to break down under almost any noise. One measure of asymmetry in a periodic crystal is the relative multiplicity Z' of geometrically non-equivalent units. However, Z' discontinuously changes under almost any displacement of atoms, which can arbitrarily scale up a primitive cell. This discontinuity was recently resolved by a hierarchy of invariant descriptors that continuously change under all small perturbations. We introduce a Continuous Invariant-based Asymmetry (CIA) to quantify (in physically meaningful Angstroms) the deviation of a periodic crystal from a higher symmetry form. Our experiments on several Crystal Structure Prediction datasets show that about a half of simulated crystals have high values of CIA, while all experimental structures in these datasets have CIA=0. On the other hand, many crystals with high values Z' in the Cambridge Structural Database (CSD) turned out to be close to more symmetric forms with Z'&lt;=1 due to low values of CIAs.
+**Summary:** Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets, it finds up to $7\\times$ more S.U.N. wide-gap materials than a state-of-the-art language model for crystal generation. With Gemini 4 Argon as the teacher, the same model surpasses Gemini 3.1 Pro on composition-conditioned tasks. We also show how the agent can be used to search for lead-free perovskites for solar cells.
 
 ---
 

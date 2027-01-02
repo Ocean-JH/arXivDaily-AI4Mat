@@ -1,0 +1,53 @@
+[
+  {
+    "authors": [
+      "Jianjun Hu"
+    ],
+    "base_id": "2612.50460",
+    "categories": [
+      "cond-mat.mtrl-sci"
+    ],
+    "comment": null,
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.50460v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.50460v1",
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-31T13:23:31+00:00",
+    "short_id": "2612.50460v1",
+    "status": "new",
+    "summary": "Machine learning has become a cornerstone of inorganic materials property prediction, enabling high-throughput screening, generative design, and autonomous discovery. This survey traces the evolution of the field from hand-crafted descriptors and classical machine learning to equivariant neural networks and universal foundation models. Building on nearly forty previous reviews, we provide a unified perspective on materials representations, learning paradigms, property-specific applications, small-data learning, out-of-distribution generalization, and benchmarking. By synthesizing evidence across diverse property domains, we identify several recurring patterns that have important implications for materials discovery. Random-split evaluations on redundant databases often overestimate predictive performance on unexplored materials, while benchmark design can substantially alter model rankings. For complex properties, learning physically meaningful intermediate quantities, such as spectral functions, migration barriers, and force constants, can improve generalization over direct property regression. We further highlight the importance of integrating physical knowledge, exploiting heterogeneous data, and quantifying uncertainty under distribution shift. We argue that advancing machine learning for materials discovery requires a broader focus on reliable extrapolation, uncertainty calibration, and experimental synthesizability. To facilitate future research, we release https://github.com/usccolumbia/awesome-materials-property-prediction, a curated collection of 600 verified resources accompanied by a comprehensive compilation of materials property datasets.",
+    "title": "Machine Learning for Materials Property Prediction: A Critical Survey",
+    "updated": "2026-12-31T13:23:31+00:00",
+    "url": "https://arxiv.org/abs/2612.50460v1",
+    "version": 1
+  },
+  {
+    "authors": [
+      "Alfonso Amayuelas",
+      "Andy Xu",
+      "Shuyi Jia",
+      "Stephen D. Wilson",
+      "William Yang Wang"
+    ],
+    "base_id": "2612.50434",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "comment": "Accepted to the Fifteenth International Conference on Learning Representations (ICLR 2027)",
+    "doi": null,
+    "id": "https://arxiv.org/abs/2612.50434v1",
+    "journal_ref": null,
+    "pdf_url": "https://arxiv.org/pdf/2612.50434v1",
+    "primary_category": "cs.LG",
+    "published": "2026-12-31T13:05:57+00:00",
+    "short_id": "2612.50434v1",
+    "status": "new",
+    "summary": "Discovering new inorganic crystals can be seen as a search problem, where the evaluation reveals if a candidate is stable, but not how to improve it. For this purpose, we develop an LLM-based agent and train a 4B model to do targeted materials search. We give the model computational tools, have it propose candidates in a Wyckoff representation, check their novelty, and evaluate their stability and properties over multiple turns. To stop the agent from resubmitting one good material, we score a group of attempts together and split credit between repeated structures. We evaluate on in-domain compositions from MP-20, out-of-domain from WBM, and band-gap targets, judging every structure with held-out MLIPs. Reinforcement learning nearly doubles the rate of stable, unique, and novel (S.U.N.) structures over supervised fine-tuning, on known and unknown compositions, and the resulting 4B agent outperforms GLM-5.3 Flash and nearly matches Gemini 3.1 Pro, the teacher model. For band-gap targets, it finds up to $7\\times$ more S.U.N. wide-gap materials than a state-of-the-art language model for crystal generation. With Gemini 4 Argon as the teacher, the same model surpasses Gemini 3.1 Pro on composition-conditioned tasks. We also show how the agent can be used to search for lead-free perovskites for solar cells.",
+    "title": "The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery",
+    "updated": "2026-12-31T13:05:57+00:00",
+    "url": "https://arxiv.org/abs/2612.50434v1",
+    "version": 1
+  }
+]
